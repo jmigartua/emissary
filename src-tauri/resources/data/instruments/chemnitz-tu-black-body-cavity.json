@@ -1,0 +1,140 @@
+{
+  "instrument_key": "chemnitz-tu-black-body-cavity",
+  "name": "TU Chemnitz black body cavity (BBC) apparatus with ImageIR 8380 infrared camera",
+  "institution": "Applied Thermodynamics, Chemnitz University of Technology",
+  "city": "Chemnitz",
+  "country": "DE",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1007/s10765-024-03433-0",
+      "year": 2024,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1007/s10765-024-03433-0": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "other"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "polished aluminium 1100",
+        "NiTi shape-memory alloy Ni42.5Ti49.9Cu7.5Cr0.1 (two rough, one polished)"
+      ],
+      "page": 7
+    },
+    "domain": {
+      "value": [
+        "other",
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "named, proprietary",
+      "note": "LabVIEW (thermostat control, PID heater), InfraTec IRBIS 3.1 (camera control and image analysis), XILab 1.19.1 (xy-stage); all proprietary. 'Code Availability Not applicable.'",
+      "page": 5
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 6
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "tables in the paper",
+      "page": 13
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 10
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.02,
+      "k": 2,
+      "relative": false,
+      "wavelength_um": "1.5 to 5.2 (camera band)",
+      "temperature_K": "313 to 423",
+      "page": 1
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "yes",
+      "page": 1
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "literature",
+      "page": 1
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 9
+    },
+    "V10": {
+      "value": "air",
+      "page": 6
+    },
+    "V11": {
+      "largest_mm": 10,
+      "spot_mm": 3,
+      "shape": "disc",
+      "page": 7
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "band-integrated",
+      "page": 8
+    },
+    "V15": {
+      "value": "other or several",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/s10765-024-03433-0",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

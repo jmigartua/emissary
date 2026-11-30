@@ -14,7 +14,7 @@
   },
   "instrument": {
     "detection_method": [
-      "Hg-Cd-Te detector with monochromator"
+      "Hg-Cd-Te detector (Infrared Associates, liquid-nitrogen cooled) with a Perkin-Elmer Model 98 sodium chloride prism monochromator"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -23,14 +23,19 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "pyrometer"
+      "optical pyrometer (Pyro Automatic Optical Pyrometer, radiation thermometer at 0.65 µm sighting the heating tube and its cavity)"
     ],
-    "temperature_control_method": [],
-    "temperature_range_K": null
+    "temperature_control_method": [
+      "direct current through a thin-walled metallic heating tube (regulated dc power supplies)"
+    ],
+    "temperature_range_K": [
+      1300.0,
+      3100.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -51,8 +56,25 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "US",
@@ -82,5 +104,89 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "west-lafayette-purdue-integral-blackbody-tube",
+  "scope": {
+    "value": "in scope",
+    "reason": "Upgrades the Purdue integral-blackbody spectral emissometer to nonconducting samples and reports measurements with it."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "silicon carbide (Carborundum, Ceradyne, General Electric)",
+        "silicon nitride (Airesearch, Kawecki-Berylco, Kyocera, Norton)",
+        "boron carbide",
+        "graphite composite",
+        "tantalum (conducting trial)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "upgrade",
+    "role": "upgrade",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "Hg-Cd-Te detector with monochromator"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "pyrometer"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": [],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

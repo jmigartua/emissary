@@ -14,7 +14,7 @@
   },
   "instrument": {
     "detection_method": [
-      "Scanning spectrometer"
+      "single-beam monochromator (infrared spectrometer) with a sodium chloride prism and a thermocouple detector, beam chopped at 10 cps, ten-cycle thermocouple amplifier; bandwidth about 0.15 µm"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -35,7 +35,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -52,13 +52,78 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "flagged as a duplicate of noid-maki1960emissivity (same paper entered twice; kept for id stability, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "citations": {
     "total": null,
     "total_updated": null,
     "cites": [],
     "cited_by": []
+  },
+  "duplicate_of": "noid-maki1960emissivity",
+  "instrument_key": "washington-nbs-maki-spectroradiometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "Duplicate database entry of noid-maki1960emissivity: the same 1960 NBS emissometer paper."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "thermopile"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "platinum (commercial grade, annealed strips)",
+        "oxidized Inconel (sandblasted, oxidized in air 6 h)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "Scanning spectrometer"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

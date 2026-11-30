@@ -1,0 +1,143 @@
+{
+  "instrument_key": "harbin-hit-nicolet-mct-tc4",
+  "name": "HIT self-constructed spectral radiance apparatus (Nicolet iS-50 with MCT, ISDC IR-564 blackbody, sample heater, rotating mirror)",
+  "institution": "School of Instrumentation Science and Engineering, Harbin Institute of Technology",
+  "city": "Harbin",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1016/j.measurement.2024.115591",
+      "year": 2025,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1016/j.measurement.2024.115591": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "TC-4 (Ti-6Al-4V) alloy thermally oxidized at 973 K for 1, 5, 10 and 20 h",
+        "electrochemically oxidized aluminium",
+        "Inconel 718 thermally oxidized at 1100 K for 20 h"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "A control computer drives acquisition and temperature control; no software is named. The Loess smoothing and AMPD peak detection algorithms are named, not their code.",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "note": "Set temperatures 473-973 K in 100 K steps and a 5 min stabilisation (blackbody, and sample heater «set to the same stabilization period») are given; the controller type is not.",
+      "page": 5
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "on request",
+      "page": 10
+    },
+    "V05": {
+      "value": "a single number",
+      "note": "Accuracy is a comparison with the energy method using a welded thermocouple and repeatability is a standard deviation of ten runs; no uncertainty budget.",
+      "page": 10
+    },
+    "V06": {
+      "stated": "yes",
+      "U": null,
+      "k": null,
+      "relative": false,
+      "wavelength_um": "2 to 14",
+      "temperature_K": "473 to 973",
+      "note": "Only a comparison error and a repeatability are stated, so U is left null.",
+      "page": 1
+    },
+    "V07": {
+      "value": "regression over several temperatures",
+      "traceability_stated": "unclear",
+      "reference_emissivity_stated": "no",
+      "page": 3
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "unclear",
+      "page": 8
+    },
+    "V09": {
+      "value": "not mentioned",
+      "page": null
+    },
+    "V10": {
+      "value": "not stated",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": 30,
+      "spot_mm": 15,
+      "shape": "disc",
+      "page": 4
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 5
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.measurement.2024.115591",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

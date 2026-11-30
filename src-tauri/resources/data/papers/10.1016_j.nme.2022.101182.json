@@ -39,7 +39,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -61,7 +61,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -114,5 +115,47 @@
     "cited_by": [
       "10.1016/j.ijthermalsci.2024.109454"
     ]
+  },
+  "instrument_key": "hefei-hfut-ir-camera-graphite",
+  "scope": {
+    "value": "in scope",
+    "reason": "New infrared-camera emissometer calibrated on a blackbody, sample temperature by thermocouple."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "other"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "graphite (four surface roughness grades, Ra 1.41 to 6.907 µm)"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "nuclear"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
   }
 }

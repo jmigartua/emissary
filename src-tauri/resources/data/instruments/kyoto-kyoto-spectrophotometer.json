@@ -1,0 +1,146 @@
+{
+  "instrument_key": "kyoto-kyoto-spectrophotometer",
+  "name": "Kyoto high-speed spectrophotometer system (four grating spectrographs with Si, Ge, InSb, HgCdTe arrays, 0.30-11 um, reflection and emission)",
+  "institution": "Department of Engineering Physics and Mechanics, Kyoto University",
+  "city": "Kyoto",
+  "country": "JP",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1088/0957-0233/12/12/312",
+      "year": 2001,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Makino, Sotokawa and Iwata 1988 (ref. 5, the authors' earlier high-speed spectrophotometer, 0.35-7.0 µm, reflection only)"
+    ]
+  },
+  "scope": {
+    "10.1088/0957-0233/12/12/312": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "Si",
+        "photodiode",
+        "InSb",
+        "MCT"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "nickel polycrystalline plate (99.99 %, oxidising in air at 1100 K)",
+        "thymol-blue solution (transmittance demonstration)"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "fundamental",
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "No software is named; the authors' own control program is described as a seven-element sequence (figure 3) on an i80386 personal computer with multiplexers and 12-bit ADCs.",
+      "page": 2
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 5
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "a single number",
+      "note": "Two sources are quantified separately (wavelength inaccuracy per band; temperature inhomogeneity and instability ±0.2 K, i.e. less than ±0.1 % in the radiation characteristics) but no combination is shown; the overall figure is stated as one number.",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.2,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "0.30 to 11",
+      "temperature_K": 1100,
+      "page": 4
+    },
+    "V07": {
+      "value": "regression over several temperatures",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "page": 4
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "nothing",
+      "page": null
+    },
+    "V09": {
+      "value": "mentioned, not quantified",
+      "page": 3
+    },
+    "V10": {
+      "value": "air",
+      "page": 5
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": 1,
+      "shape": "plate",
+      "page": 5
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 3
+    }
+  },
+  "coding": {
+    "coded_on": "10.1088/0957-0233/12/12/312",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

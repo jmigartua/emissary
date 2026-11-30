@@ -1,0 +1,147 @@
+{
+  "instrument_key": "beijing-tipc-cryogenic-mct-radiometer",
+  "name": "TIPC cryogenic direct radiometric emissometer (G-M cryocooler, VIGO PVM-10.6 MCT, rotating off-axis parabolic mirror, in-vacuum optics)",
+  "institution": "State Key Laboratory of Technologies in Space Cryogenic Propellants, Technical Institute of Physics and Chemistry, Chinese Academy of Sciences",
+  "city": "Beijing",
+  "country": "CN",
+  "lab_type": "research centre or agency",
+  "records": [
+    {
+      "id": "10.1016/j.cryogenics.2023.103671",
+      "year": 2023,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1016/j.cryogenics.2023.103671": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "Nextel 811-21 coating on aluminium",
+        "polished 304 stainless steel",
+        "polished G10 fibreglass-epoxy laminate"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "named, proprietary",
+      "page": 4
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "note": "Lake Shore 336 controller, resistor heaters, setpoints, fluctuations within 5 mK; cool-down 18 h (sample plate) and 22 h (system).",
+      "page": 5
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "Results as figures only (Fig. 6) with a few values in the text; the data-availability statement says no data was used.",
+      "page": 6
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "note": "Four components (thermometry with a 4ΔT/T sensitivity, voltmeter, blackbody emissivity, mirror reflectance) combined in quadrature (Eq. 3, Table 1 at 240 K).",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.0204,
+      "k": null,
+      "relative": null,
+      "wavelength_um": "2 to 12",
+      "temperature_K": 240,
+      "note": "Called expanded but no coverage factor; Table 1 gives 0.0204 while the text writes 2.040 %, so whether it is absolute (emissivity units, as the components are) or relative is left null.",
+      "page": 4
+    },
+    "V07": {
+      "value": "other",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "note": "Sample, cavity blackbody (ray-traced emissivity 0.996) and gold mirror (reflectance above 0.98) sit on the same plate at the same temperature; ε = (Ls − Lm)/(Lb − Lm), the mirror cancelling surroundings and detector-surround radiation.",
+      "page": 6
+    },
+    "V08": {
+      "value": "NEXTEL or another black coating",
+      "compared_against": "literature",
+      "note": "Literature value from PTB (Adibekyan et al. 2017); also a room-temperature FTIR check (Bruker INVENIO S, 0.955), and 304 stainless steel at 300 K against FTIR (0.190).",
+      "page": 5
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "note": "Eq. (1) carries (1 − εs)L_e1(Te) for reflected surroundings and L_e2(Te) for the detector's surroundings; both cancel with the gold mirror in Eq. (2); cold shields at under 64 K.",
+      "page": 3
+    },
+    "V10": {
+      "value": "vacuum",
+      "page": 3
+    },
+    "V11": {
+      "largest_mm": 25.4,
+      "spot_mm": null,
+      "shape": "disc",
+      "page": 3
+    },
+    "V12": {
+      "value": "research centre or agency",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "band-integrated",
+      "page": 1
+    },
+    "V15": {
+      "value": "cooling (cryogenic or fluid)",
+      "page": 1
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.cryogenics.2023.103671",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

@@ -17,8 +17,9 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR",
-      "Bruker Vertex 70v"
+      "FTIR Bruker 70V (Vertex 70v) with KBr beam splitter",
+      "DTGLaS (DLaTGS) pyroelectric detector",
+      "two ZnSe wire-grid polarizers (Thorlabs WP50H-Z)"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -27,16 +28,20 @@
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "thermocouple"
+      "S-type thermocouple in the ceramic plate behind the sample",
+      "surface temperature calculated iteratively from the heat-flux balance (calculated)"
     ],
     "temperature_control_method": [
       "electric heater"
     ],
-    "temperature_range_K": null
+    "temperature_range_K": [
+      573.0,
+      973.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -57,8 +62,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -129,5 +147,81 @@
       "10.1063/1.4819635",
       "10.1088/1742-6596/13/1/015"
     ]
+  },
+  "instrument_key": "xinxiang-hnu-dpse-kanthal-ftir",
+  "scope": {
+    "value": "in scope",
+    "reason": "New directional polarized FTIR emissometer with a reference blackbody and thermostatic shutter."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "SiC ceramic (smooth, 50 mm diameter, 2 mm)",
+        "high-emissivity coating F952 (the shutter)"
+      ],
+      "page": 6
+    },
+    "domain": {
+      "value": [
+        "fundamental",
+        "metrology",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "FTIR",
+        "Bruker Vertex 70v"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": null,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

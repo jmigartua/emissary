@@ -27,11 +27,12 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "calculated"
+      "spectrometer used as a monochromatic pyrometer at the Christiansen point (dielectrics) or at the X point (platinum)",
+      "an embedded thermocouple as an option at moderate temperatures"
     ],
     "temperature_control_method": [
-      "laser",
-      "500W"
+      "CO2 laser 500 W (Coherent K500), beam split in two onto both sides of the sample",
+      "standard resistive ceramic plate heater (T < 1200 K), exchangeable by a quick lock"
     ],
     "temperature_range_K": [
       null,
@@ -40,7 +41,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -61,8 +62,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "FR",
@@ -116,5 +126,77 @@
       "10.1088/1681-7575/ab84ff",
       "10.1088/1742-6596/13/1/015"
     ]
+  },
+  "instrument_key": "orleans-cemhti-turntable-emissometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new FTIR emissometer with blackbody reference from far infrared to visible, with validation measurements."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "bolometer",
+        "DTGS",
+        "InGaAs",
+        "Si"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "ruby (Al2O3:Cr)",
+        "NdGaO3",
+        "platinum",
+        "Al2O3 crystal (laser-heating stability test)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "materials processing",
+        "fundamental"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "laser",
+        "500W"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

@@ -14,7 +14,7 @@
   },
   "instrument": {
     "detection_method": [
-      "InGaAs detector photodiode"
+      "custom radiation thermometer: extended InGaAs photodiode (Hamamatsu G12183-010K) behind a 2.1-2.5 µm bandpass filter and a 60 mm singlet lens, custom amplifier"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -23,10 +23,10 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "thermocouple"
+      "type K class 1 thermocouple (TC Direct 408-053) in a hole 2 mm beneath the surface, Fluke T3000 FC readout"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "laboratory hot plate (SCILOGEX MS7-H550-Pro)"
     ],
     "temperature_range_K": [
       473.0,
@@ -35,7 +35,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -56,8 +56,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "GB",
@@ -98,5 +111,82 @@
       "10.1016/j.measurement.2016.04.006",
       "10.3390/s25020487"
     ]
+  },
+  "instrument_key": "sheffield-eee-gold-black-cup-instrument",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new single-band radiometric emissometer (direct black-cup and indirect gold-cup methods)."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "InGaAs"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "stainless steel 304 (rough and polished)",
+        "aluminium alloy 6082 (rough and polished)",
+        "HiE-Coat 840M paint on Al6082"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "materials processing"
+      ],
+      "page": 2
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "InGaAs detector photodiode"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

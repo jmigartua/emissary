@@ -15,7 +15,8 @@
   },
   "instrument": {
     "detection_method": [
-      "array spectrometer"
+      "array spectrometer (Instrument Systems CAS140 CT with TOP200 optics, crossed Czerny-Turner, back-illuminated CCD 1044 × 128 pixel)",
+      "specially developed fast radiation thermometer at 1064 nm for the laser-flash step"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -24,18 +25,21 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "pyrometer",
-      "calculated",
-      "iterative method"
+      "specially developed fast radiation thermometer at the laser wavelength 1064 nm",
+      "temperature derived with the emissivity at 1064 nm determined dynamically by the laser-flash method",
+      "spectral radiance camera for the temperature homogeneity"
     ],
     "temperature_control_method": [
       "induction heating"
     ],
-    "temperature_range_K": null
+    "temperature_range_K": [
+      1000.0,
+      1700.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -56,8 +60,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -99,5 +116,79 @@
     "cited_by": [
       "10.1016/j.expthermflusci.2021.110379"
     ]
+  },
+  "instrument_key": "braunschweig-ptb-laser-flash",
+  "scope": {
+    "value": "marginal",
+    "reason": "Hybrid: the absolute scale is still the calorimetric laser-flash value at 1064 nm, and the array spectrometer only extends it spectrally by radiance normalised at that point; borderline, see report."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "Si"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "graphite (isostatically pressed, SGL Carbon R6650)"
+      ],
+      "page": 9
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "upgrade",
+    "role": "upgrade",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "array spectrometer"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "pyrometer",
+        "calculated",
+        "iterative method"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

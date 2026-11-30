@@ -1,0 +1,140 @@
+{
+  "instrument_key": "hamburg-hsu-ftir-isothermal-cavity",
+  "name": "Universität der Bundeswehr Hamburg FTIR spectral directional emissivity and polarisation apparatus with isothermal cavity",
+  "institution": "Institut für Thermodynamik, Universität der Bundeswehr Hamburg",
+  "city": "Hamburg",
+  "country": "DE",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1023/A:1012817726103",
+      "year": 2001,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1023/A:1012817726103": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 1
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 7
+    },
+    "materials_measured": {
+      "value": [
+        "glass-coated amorphous silicon solar cell (glass protective layer)"
+      ],
+      "page": 14
+    },
+    "domain": {
+      "value": [
+        "solar"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "Neither the FTIR spectrometer nor any acquisition or control software is named.",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 7
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "a single number",
+      "page": 7
+    },
+    "V06": {
+      "stated": "yes",
+      "U": null,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "4.0 to 20.0",
+      "temperature_K": "373.15 to 473.15",
+      "note": "A «smaller than» bound, so U is left null per the guide; the degree-of-polarization measurements carry up to 15 %.",
+      "page": 7
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "page": 7
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "nothing",
+      "page": null
+    },
+    "V09": {
+      "value": "mentioned, not quantified",
+      "page": 7
+    },
+    "V10": {
+      "value": "not stated",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": 150,
+      "spot_mm": 20,
+      "shape": "disc",
+      "page": 7
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 7
+    },
+    "V15": {
+      "value": "not stated",
+      "note": "Recoded 29 Nov 2026 when «not stated» entered the list; first pass had «electric furnace or heater» because the list had no silence value: the heating method is not described in the text.",
+      "page": null
+    }
+  },
+  "coding": {
+    "coded_on": "10.1023/A:1012817726103",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

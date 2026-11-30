@@ -27,15 +27,21 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "no",
-      "calculated"
+      "calculated (sample temperature estimated by the Bayesian radiative-transfer model)",
+      "thermocouple attached to the sample with refractory cement (validation)",
+      "pyrometer OPTIX PT 50 and FLIR T640 camera as control devices"
     ],
-    "temperature_control_method": [],
-    "temperature_range_K": null
+    "temperature_control_method": [
+      "electric furnace (Nabertherm LH 15/12) heating the sample to 1100 °C; measured while cooling on the sample stage"
+    ],
+    "temperature_range_K": [
+      823.0,
+      1123.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -56,8 +62,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 11 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "ES",
@@ -103,5 +122,77 @@
     "cited_by": [
       "10.1088/1681-7575/ab84ff"
     ]
+  },
+  "instrument_key": "derio-tecnalia-remote-multispectrometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "New radiometric spectral-emissivity instrument (calibrated fibre spectrometers, temperature-emissivity separation) validated against HAIRL, not only an algorithm."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "InGaAs"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "alumina (α-Al2O3, 99.8 %)",
+        "hexagonal boron nitride (hot-pressed)"
+      ],
+      "page": 10
+    },
+    "domain": {
+      "value": [
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 5,
+      "v1": [
+        "no",
+        "calculated"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 11,
+      "v1": [],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

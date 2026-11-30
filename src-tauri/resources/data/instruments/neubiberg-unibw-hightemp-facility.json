@@ -1,0 +1,145 @@
+{
+  "instrument_key": "neubiberg-unibw-hightemp-facility",
+  "name": "UniBw München high-temperature normal spectral emissivity facility (SolarTII MS 2704 grating monochromator, SSiC reference cavity, Si/InGaAs/InSb/HgCdTe detectors)",
+  "institution": "Institute for Thermodynamics, Bundeswehr University of Munich",
+  "city": "Neubiberg",
+  "country": "DE",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1007/s10765-013-1531-y",
+      "year": 2013,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Braun, Lippig, Straub and Waibel 1983 (Thermodynamikkolloquium Würzburg; the earlier measurement principle)"
+    ]
+  },
+  "scope": {
+    "10.1007/s10765-013-1531-y": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "Si",
+        "InGaAs",
+        "InSb",
+        "MCT"
+      ],
+      "page": 6
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 5
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 6
+    },
+    "materials_measured": {
+      "value": [
+        "sintered silicon carbide (SSiC) disk",
+        "SSiC cavity against a stainless steel DIN ISO EN 1.743 cavity"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 2
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "A «computer-based data acquisition» and a «computer-controlled stepper motor» are mentioned; no software is named.",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 6
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "qualitative discussion of sources",
+      "note": "Sect. 6 quantifies each source (thermocouples 3.4 K or 0.25 %, cavity emissivity within 2 %, lock-in 1.5 %, sample temperature under 6 K) but never combines them into an emissivity uncertainty.",
+      "page": 11
+    },
+    "V06": {
+      "stated": "no",
+      "U": null,
+      "k": null,
+      "relative": null,
+      "wavelength_um": null,
+      "temperature_K": null,
+      "page": 12
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "page": 3
+    },
+    "V08": {
+      "value": "silicon carbide",
+      "compared_against": "literature",
+      "page": 3
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 4
+    },
+    "V10": {
+      "value": "air",
+      "page": 1
+    },
+    "V11": {
+      "largest_mm": 25,
+      "spot_mm": 10,
+      "shape": "disc",
+      "page": 5
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/s10765-013-1531-y",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

@@ -25,7 +25,9 @@
       1000.0
     ],
     "direction": "directional",
-    "temperature_measurement_method": [],
+    "temperature_measurement_method": [
+      "Christiansen-point pyrometry (the spectrometer used as a pyrometer at the Christiansen wave number)"
+    ],
     "temperature_control_method": [
       "laser"
     ],
@@ -36,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -57,8 +59,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "FR",
@@ -100,5 +107,64 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "orleans-crmht-laser-ftir-emissometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "First description of the CRMHT FTIR emissometer with blackbody reference and CO2-laser heating."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "bolometer",
+        "DTGS",
+        "InSb",
+        "Si"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "silica (SiO2, 162 µm thick)",
+        "magnesia (MgO) single crystal",
+        "alumina (Al2O3) single crystal and ceramic"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "materials processing",
+        "aerospace",
+        "fundamental"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": [],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

@@ -1,0 +1,146 @@
+{
+  "instrument_key": "west-lafayette-purdue-integral-blackbody-tube",
+  "name": "Purdue integral-blackbody emissometer on the multiproperty apparatus (direct-heated tantalum tube, nonconducting-sample extension)",
+  "institution": "Purdue University, Thermophysical Properties Research Laboratory, School of Mechanical Engineering",
+  "city": "West Lafayette",
+  "country": "US",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.2514/3.50929",
+      "year": 1981,
+      "role": "upgrade",
+      "is_new_apparatus": "upgrade",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "DeWitt, Taylor and Riddle 1977 (ref. 6, the conducting-sample emissometer)",
+      "Taylor et al. 1969, 1970, 1972 (refs. 12-14, the multiproperty apparatus)"
+    ]
+  },
+  "scope": {
+    "10.2514/3.50929": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "silicon carbide (Carborundum, Ceradyne, General Electric)",
+        "silicon nitride (Airesearch, Kawecki-Berylco, Kyocera, Norton)",
+        "boron carbide",
+        "graphite composite",
+        "tantalum (conducting trial)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "No program is named; the paper describes what the minicomputer's own routine does (target selection, wavelength drum stepping, averaging, emissivity and standard deviation, gain warnings, live plot).",
+      "page": 2
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "note": "A 1981 error analysis, not a GUM budget by name: sample temperature depression (modelled), tube temperature distribution (measured), cavity quality with sample and with hole size (measured), veiling glare and wavelength calibration (negligible), combined into an overall limit.",
+      "page": 5
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 4,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "1.5 to 15",
+      "temperature_K": "1300 to 1900",
+      "page": 5
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "page": 2
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "literature",
+      "page": 3
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 2
+    },
+    "V10": {
+      "value": "controlled or several",
+      "page": 2
+    },
+    "V11": {
+      "largest_mm": 9.53,
+      "spot_mm": 1.57,
+      "shape": "other",
+      "page": 2
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "Joule (current through the sample)",
+      "page": 1
+    }
+  },
+  "coding": {
+    "coded_on": "10.2514/3.50929",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

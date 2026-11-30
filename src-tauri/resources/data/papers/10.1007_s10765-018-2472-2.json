@@ -17,8 +17,8 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR",
-      "ThermoFisher Nicolet Is50"
+      "FTIR Thermo Scientific Nicolet iS50",
+      "internal DTGS pyroelectric detector (1.28–28.6 µm)"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -27,10 +27,12 @@
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "thermocouple"
+      "K-type thermocouple embedded in the steel frame 1 mm from the sample",
+      "front-surface temperature corrected by COMSOL simulation (2.2 K)"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "electric ceramic heater (2000 W) in an AISI 310S steel frame",
+      "PID temperature controller"
     ],
     "temperature_range_K": [
       null,
@@ -39,7 +41,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,8 +62,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 6 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 6 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -132,5 +147,82 @@
       "10.1088/1674-1056/25/4/047801",
       "10.1115/1.4006088"
     ]
+  },
+  "instrument_key": "harbin-hit-directional-nicolet-r970",
+  "scope": {
+    "value": "in scope",
+    "reason": "New directional FTIR emissometer with a reference blackbody."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 5
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "6H-SiC wafer (n-type doped)"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "solar",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "FTIR",
+        "ThermoFisher Nicolet Is50"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 6,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 6,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

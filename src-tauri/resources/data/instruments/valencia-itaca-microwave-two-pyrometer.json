@@ -1,0 +1,148 @@
+{
+  "instrument_key": "valencia-itaca-microwave-two-pyrometer",
+  "name": "ITACA/UPV microwave-reactor two-pyrometer emissivity procedure (2.45 GHz TE111 cavity, quartz holder, Optris 2MH-CF4 and CT Laser LT)",
+  "institution": "ITACA Institute, Universitat Politècnica de València (microwave set-up); Università Politecnica delle Marche; Politecnico di Milano; eCampus University",
+  "city": "Valencia",
+  "country": "ES",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.3390/s25020487",
+      "year": 2025,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Catalá-Civera et al. 2015, IEEE Trans. Microw. Theory Tech. 63, 2905 (the microwave set-up)",
+      "García-Baños et al. 2019, Sci. Rep. 9, 10809 (bulk-temperature calibration)"
+    ]
+  },
+  "scope": {
+    "10.3390/s25020487": "marginal"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "quartz holder (1 mm wall, Vidrasa EN09)",
+        "HiE-Coat 840-C high-emissivity paint",
+        "HiE-Coat 840-CM high-emissivity paint"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "materials processing",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "Only the electromagnetic simulator used to design the field (Quickwave-3D, QWED) is named; the acquisition and the Monte Carlo code are not.",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "on request",
+      "page": 16
+    },
+    "V05": {
+      "value": "Monte Carlo propagation",
+      "note": "10^6 iterations; the input is the manufacturer's uncertainty of the reference paint's emissivity; other experimental factors are assumed to be inside that input.",
+      "page": 11
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.02,
+      "k": 2,
+      "relative": false,
+      "wavelength_um": "total",
+      "temperature_K": "673 to 773",
+      "note": "Absolute (emissivity units); temperature converted from 400-500 °C.",
+      "page": 14
+    },
+    "V07": {
+      "value": "other",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "note": "No blackbody: the emissivity is the ratio of the two pyrometers' radiated powers (Stefan-Boltzmann assumed for both) times the reference paint's datasheet emissivity, holder and paint assumed at the same temperature; the paint's emissivity and standard deviation come from the manufacturer.",
+      "page": 1
+    },
+    "V08": {
+      "value": "NEXTEL or another black coating",
+      "compared_against": "literature",
+      "note": "Validation on a second high-emissivity paint (AREMCO HiE-Coat 840-CM) against its datasheet; the quartz holder against Petrov and Reznik 1972.",
+      "page": 14
+    },
+    "V09": {
+      "value": "mentioned, not quantified",
+      "page": 4
+    },
+    "V10": {
+      "value": "air",
+      "page": 15
+    },
+    "V11": {
+      "largest_mm": 15,
+      "spot_mm": 1.5,
+      "shape": "other",
+      "page": 4
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "total",
+      "page": 10
+    },
+    "V15": {
+      "value": "other or several",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.3390/s25020487",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

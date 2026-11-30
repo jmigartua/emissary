@@ -24,8 +24,9 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "calculated",
-      "christiansen"
+      "calculated (radiance / emittance from reflectance closure matched to Planck curves)",
+      "christiansen",
+      "surface-bonded thermocouple (validation)"
     ],
     "temperature_control_method": [
       "torch"
@@ -37,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -58,8 +59,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "US",
@@ -89,5 +95,69 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "east-hartford-afr-rotating-table-ftir",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new FT-IR instrument measuring emission together with directional-hemispherical reflection and transmission of heated materials."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 1
+    },
+    "materials_measured": {
+      "value": [
+        "silicon nitride",
+        "fused quartz",
+        "synthetic sapphire",
+        "aluminium 6061 (sandblasted, oxidised)",
+        "sintered alumina",
+        "stainless steel",
+        "anodised aluminium",
+        "silicon carbide",
+        "coal ash and slag deposits"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "energy",
+        "materials processing"
+      ],
+      "page": 8
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "calculated",
+        "christiansen"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

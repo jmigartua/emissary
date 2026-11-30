@@ -16,16 +16,19 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR",
-      "Bruker Vertex 70v"
+      "FTIR Bruker Vertex 70V in step-scan mode",
+      "MCT detector (InfraRed Associates), liquid-nitrogen cooled",
+      "chopper (330 Hz) and lock-in amplifier"
     ],
     "spectral": true,
     "spectral_range_um": [
-      8.0,
-      14.0
+      2.0,
+      20.0
     ],
     "direction": "normal",
-    "temperature_measurement_method": [],
+    "temperature_measurement_method": [
+      "silicon diode thermometers (DT64-BO) on the back of the sample holder, one for the sample part and one for the blackbody part"
+    ],
     "temperature_control_method": [
       "refrigerator (ULCAC CRYOGENICS",
       "Kanagawa",
@@ -41,7 +44,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -62,8 +65,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -119,5 +135,80 @@
       "10.1088/1681-7575/ab84ff",
       "10.1088/1742-6596/13/1/015"
     ]
+  },
+  "instrument_key": "shanghai-siccas-low-temperature-step-scan",
+  "scope": {
+    "value": "in scope",
+    "reason": "New low-temperature FTIR emissometer with built-in blackbody."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 1
+    },
+    "materials_measured": {
+      "value": [
+        "quartz",
+        "stainless steel"
+      ],
+      "page": 9
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 5,
+      "v1": [
+        "FTIR",
+        "Bruker Vertex 70v"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.spectral_range_um": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        8.0,
+        14.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": [],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

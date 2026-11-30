@@ -1,0 +1,149 @@
+{
+  "instrument_key": "beijing-nim-biam-integrated-blackbody",
+  "name": "BIAM and NIM modified integrated blackbody facility (graphite-cavity furnace, linear-motor sample push, Bruker Vertex 70, LP4 radiation thermometer)",
+  "institution": "National Institute of Metrology (NIM) with the Beijing Institute of Aeronautical Materials (BIAM)",
+  "city": "Beijing",
+  "country": "CN",
+  "lab_type": "mixed",
+  "records": [
+    {
+      "id": "10.3390/ma15010235",
+      "year": 2022,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Song et al. 2021, J. Infrared Millim. Waves 40, 204 (graphite emissivity by the integrated blackbody principle at NIM, 1000-1500 °C)",
+      "Song et al. 2020, Infrared Phys. Technol. 109, 103416 and 2021, J. Phys. Conf. Ser. 1775, 012014 (linearity of the NIM FTIR emissivity facility)",
+      "Postlethwait et al. 1994, J. Thermophys. Heat Transf. 8, 412 (the integrated blackbody method)"
+    ]
+  },
+  "scope": {
+    "10.3390/ma15010235": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "ZrO2 (CeO2-doped) thermal barrier coating artefacts, about 60 µm, on Ni-based superalloy"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "Bruker Vertex 70 and LP4 are hardware; no acquisition, synchronisation or control software is named although the push, the rapid scan and the trigger are synchronised.",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "note": "Precision and stability figures; no controller type or period.",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "Emissivity given as curves (Figure 5) and as «near 0.95»; the only table of numbers is the uncertainty budget.",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "note": "Four factors (effective emissivity, observation factor, radiance ratio, temperature-drop correction) broken into type A and B components, combined by the transfer equation; the effective emissivity itself comes from Monte Carlo ray tracing.",
+      "page": 16
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 6.68,
+      "k": 2,
+      "relative": true,
+      "wavelength_um": "8 to 14",
+      "temperature_K": "1273 and 1473",
+      "page": 16
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "yes",
+      "note": "The reference is the integrated blackbody formed by the sample and the graphite cavity; a standard heat-pipe blackbody serves only the size-of-source measurement.",
+      "page": 10
+    },
+    "V08": {
+      "value": "alumina or other ceramic",
+      "compared_against": "an NMI",
+      "note": "The ZrO2 artefacts themselves were re-measured on NIM's own 50-1000 °C standard facility (direct method), agreement within 0.02 at 1000 °C; in-house at the same NMI, not an external comparison.",
+      "page": 7
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 6
+    },
+    "V10": {
+      "value": "inert gas",
+      "page": 4
+    },
+    "V11": {
+      "largest_mm": 29,
+      "spot_mm": 2,
+      "shape": "other",
+      "page": 3
+    },
+    "V12": {
+      "value": "mixed",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "note": "The CCT-S1 supplementary comparison is cited as reference 1 but no participation is claimed.",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 2
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.3390/ma15010235",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

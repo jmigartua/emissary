@@ -1,0 +1,145 @@
+{
+  "instrument_key": "shanghai-sitp-remote-ft-spectrometer",
+  "name": "SITP self-developed remote Fourier transform spectrometer (200 mm telescope, InGaAs and InSb/MCT, 0.8-15 um)",
+  "institution": "Key Laboratory of Space Active Opto-electronic Technology, Shanghai Institute of Technical Physics, Chinese Academy of Sciences",
+  "city": "Shanghai",
+  "country": "CN",
+  "lab_type": "research centre or agency",
+  "records": [
+    {
+      "id": "10.1364/OE.547412",
+      "year": 2025,
+      "role": "application",
+      "is_new_apparatus": "reuse",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1364/OE.547412": "marginal"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "InGaAs",
+        "InSb",
+        "MCT"
+      ],
+      "page": 12
+    },
+    "reference_type": {
+      "value": "none",
+      "page": 8
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 12
+    },
+    "materials_measured": {
+      "value": [
+        "HGH RCN1250N1 standard blackbody at 105 and 325 °C (test target)",
+        "steel plate welded on a graphite square, remote target at 500 m, 617 °C"
+      ],
+      "page": 13
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "The own algorithm (LSO with a Cauchy inverse-cumulative mutation, three weighted objective functions) is described with its parameters but not released; the atmospheric transmittance comes from the CART software of the Anhui Institute of Optics and Fine Mechanics (named, not open).",
+      "page": 1
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 15
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "on request",
+      "page": 18
+    },
+    "V05": {
+      "value": "none",
+      "note": "Only errors against true values: temperature errors (under 3 K in simulation, 1.17–2.98 °C in the experiments) and emissivity relative errors (6.1 % and 4.8 %); no uncertainty analysis.",
+      "page": null
+    },
+    "V06": {
+      "stated": "no",
+      "U": null,
+      "k": null,
+      "relative": null,
+      "wavelength_um": null,
+      "temperature_K": null,
+      "note": "Relative errors of the inverted emissivity against the NMI values: 6.1 % at 2.0 µm and 4.8 % at 2.1 µm (Table 6); not an uncertainty.",
+      "page": null
+    },
+    "V07": {
+      "value": "other",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "note": "Emissivity is the measured radiance over Planck's radiance at the inverted temperature; no reference blackbody enters the measurement and the spectrometer's radiometric calibration is not described.",
+      "page": 8
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "an NMI",
+      "page": 16
+    },
+    "V09": {
+      "value": "mentioned, not quantified",
+      "page": 16
+    },
+    "V10": {
+      "value": "air",
+      "page": 16
+    },
+    "V11": {
+      "largest_mm": 750,
+      "spot_mm": null,
+      "shape": "square",
+      "page": 15
+    },
+    "V12": {
+      "value": "research centre or agency",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 16
+    },
+    "V15": {
+      "value": "not stated",
+      "page": null
+    }
+  },
+  "coding": {
+    "coded_on": "10.1364/OE.547412",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

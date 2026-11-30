@@ -21,16 +21,19 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "pyrometer"
+      "optical pyrometer sighting the black radiation of a hole in the tubular filament (the hole's brightness temperature taken as the true temperature), standardized at the palladium point with a standard lamp and calibrated sectored disks"
     ],
     "temperature_control_method": [
       "current through sample"
     ],
-    "temperature_range_K": null
+    "temperature_range_K": [
+      null,
+      3200.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -51,8 +54,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 19 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "location corrected: Cleveland (Nela Research Laboratory, General Electric) (v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "US",
@@ -60,7 +76,7 @@
       {
         "name": "General Electric Company",
         "country": "US",
-        "city": "Cincinnati",
+        "city": "Cleveland",
         "author_position": "corresponding"
       }
     ]
@@ -70,5 +86,74 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "cleveland-nela-hollow-filament",
+  "scope": {
+    "value": "in scope",
+    "reason": "Radiometric (pyrometric) emissivity method in which the tungsten specimen carries its own blackbody (sight holes), compared with the surface by an optical pyrometer."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "other"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "tungsten (squirted-paste tubular filaments, polished and unpolished)",
+        "tungsten (polished filament and molten arc-terminal mirrors, at room temperature, by reflection)"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "fundamental"
+      ],
+      "page": 19
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "pyrometer"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 19,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "location": {
+      "verdict": "corrected",
+      "v1": "Cincinnati",
+      "note": "Cleveland (Nela Research Laboratory, General Electric)",
+      "source": "lineage review, 30 Nov 2026"
+    }
   }
 }

@@ -14,20 +14,28 @@
   },
   "instrument": {
     "detection_method": [
-      "infrared camera"
+      "fast thermographic camera (1.5-5 µm, 64 × 64 pixels, 1910 fps) reading the temperature response of the graphite-coated back surface; the emissivity is the absorbed share of a Nd:YAG laser pulse found by an inverse heat-conduction fit, not a measurement of the sample's own emission"
     ],
-    "spectral": null,
-    "spectral_range_um": null,
+    "spectral": true,
+    "spectral_range_um": [
+      1.064,
+      1.064
+    ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "infrared camera"
+      "thermographic camera on the graphite-coated back surface, calibrated from 295 to 350 K against a K-type thermocouple on a graphite-coated, electrically heated aluminium specimen"
     ],
-    "temperature_control_method": [],
-    "temperature_range_K": null
+    "temperature_control_method": [
+      "laser pulse (Nd:YAG, 1064 nm, 0.37 J, 0.5 ms), from room temperature"
+    ],
+    "temperature_range_K": [
+      300.0,
+      450.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -48,8 +56,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "SI",
@@ -79,5 +112,102 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "ljubljana-ul-laser-pulse-transient",
+  "scope": {
+    "value": "marginal",
+    "reason": "Photothermal/laser-absorption method: emissivity at 1064 nm as the absorbed share of a laser pulse via inverse heat conduction, not a measurement of the sample's own emission."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "nickel (99.5 %, polished)",
+        "AISI 304 stainless steel (as received; sanded P1000; sanded P1000 then P220)"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": [
+        "infrared camera"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.spectral": {
+      "verdict": "corrected",
+      "page": 5,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.spectral_range_um": {
+      "verdict": "corrected",
+      "page": 5,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "infrared camera"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": [],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 5,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

@@ -1,0 +1,143 @@
+{
+  "instrument_key": "ljubljana-ul-laser-pulse-transient",
+  "name": "University of Ljubljana laser pulse transient emissivity set-up (Nd:YAG pulse, fast thermographic camera, inverse heat conduction)",
+  "institution": "Laboratory of Synergetics, Faculty of Mechanical Engineering, University of Ljubljana",
+  "city": "Ljubljana",
+  "country": "SI",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1007/s00339-008-4601-4",
+      "year": 2008,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1007/s00339-008-4601-4": "marginal"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "nickel (99.5 %, polished)",
+        "AISI 304 stainless steel (as received; sanded P1000; sanded P1000 then P220)"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "The own code is the axisymmetric heat-conduction simulation and the iterative nonlinear least-squares estimation of ε, K_R and t_syn (Table 2 gives the discretisation); no acquisition software named.",
+      "page": 4
+    },
+    "V02": {
+      "value": "not described",
+      "page": null
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "The four averaged emissivities (Ni 0.251 ± 0.045; AISI 304 areas A, B, C 0.319, 0.369, 0.353) are given in the text only; no table of results, no file.",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "note": "Seven contributors as relative standard deviations, combined to an expanded uncertainty with k = 2; sensitivities are shown as sensitivity-coefficient functions (Figs. 8-10) for the fitted parameters, not as coefficients in the budget.",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 18,
+      "k": 2,
+      "relative": true,
+      "wavelength_um": 1.064,
+      "temperature_K": "300 to 450",
+      "page": 4
+    },
+    "V07": {
+      "value": "other",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "note": "No blackbody: the emissivity is taken equal to the absorptivity at 1064 nm (detailed balance) and computed as absorbed over incident pulse energy; the camera is calibrated in temperature against a thermocouple.",
+      "page": 2
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "literature",
+      "note": "Polished nickel (r_a = 13 nm) is the test specimen, compared with a Fresnel value from handbook optical constants.",
+      "page": 5
+    },
+    "V09": {
+      "value": "not mentioned",
+      "page": null
+    },
+    "V10": {
+      "value": "not stated",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": 162,
+      "spot_mm": 3,
+      "shape": "plate",
+      "page": 2
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "monochromatic",
+      "page": 5
+    },
+    "V15": {
+      "value": "laser",
+      "page": 1
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/s00339-008-4601-4",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

@@ -38,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,7 +60,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -98,5 +99,49 @@
       "10.1007/s10765-022-03129-3"
     ],
     "cited_by": []
+  },
+  "instrument_key": "harbin-hit-nicolet-mct-tc4",
+  "scope": {
+    "value": "in scope",
+    "reason": "Self-built FTIR emissometer with a blackbody, used to validate an in-situ temperature and emissivity method."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "TC-4 (Ti-6Al-4V) alloy thermally oxidized at 973 K for 1, 5, 10 and 20 h",
+        "electrochemically oxidized aluminium",
+        "Inconel 718 thermally oxidized at 1100 K for 20 h"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
   }
 }

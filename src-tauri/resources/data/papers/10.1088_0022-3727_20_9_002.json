@@ -13,17 +13,17 @@
   },
   "instrument": {
     "detection_method": [
-      "Golay cell"
+      "Golay cell",
+      "Cathodeon IR-50"
     ],
     "spectral": false,
     "spectral_range_um": null,
     "direction": "directional",
     "temperature_measurement_method": [
-      "Thermocouple",
-      "calculated"
+      "thermocouple (matched calibrated type K, clamped to the sample surface)"
     ],
     "temperature_control_method": [
-      "electic heater"
+      "electric heater (heaters in a copper sample heater block, driven by a Comark 6400 microprocessor thermometer)"
     ],
     "temperature_range_K": [
       368.0,
@@ -32,7 +32,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -53,8 +53,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "GB",
@@ -78,5 +91,90 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "milton-keynes-ou-golay-emissometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes the Open University Golay-cell directional-total emissometer and reports measurements with it."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "Golay"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "glass",
+        "aluminium",
+        "copper",
+        "brass",
+        "Nextel-2010 black velvet paint",
+        "Solarcoat-50",
+        "Maxorb",
+        "Cusorb",
+        "Skysorb",
+        "Solarcoat-100"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "solar",
+        "fundamental"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "Golay cell"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 3,
+      "v1": [
+        "Thermocouple",
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 3,
+      "v1": [
+        "electic heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

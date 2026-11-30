@@ -22,16 +22,22 @@
       1.27,
       20.0
     ],
-    "direction": null,
+    "direction": "normal",
     "temperature_measurement_method": [
-      "calculated"
+      "calculated (multitemperature least-squares fit of the spectra)",
+      "thermocouple (calibrated, in a hole at the sample edge; ambient reference)"
     ],
-    "temperature_control_method": [],
-    "temperature_range_K": null
+    "temperature_control_method": [
+      "electric heater (electrically heated aluminium block regulated by a controller)"
+    ],
+    "temperature_range_K": [
+      296.0,
+      478.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -52,8 +58,25 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "direction corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 8 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DK",
@@ -83,5 +106,85 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "roskilde-riso-ftir-multitemperature",
+  "scope": {
+    "value": "in scope",
+    "reason": "FTIR emission setup with a multitemperature method that yields sample temperature and spectral emissivity radiometrically."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS",
+        "InSb"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "lightly oxidised brass",
+        "lightly oxidised nickel (NPL specimen)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.direction": {
+      "verdict": "corrected",
+      "page": 5,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": [
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": [],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 8,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

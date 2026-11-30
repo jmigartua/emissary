@@ -1,0 +1,70 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "instrument.schema.json",
+ "title": "Radiometric emissometer instrument, v2.0.0",
+ "type": "object",
+ "required": [
+  "instrument_key",
+  "name",
+  "records",
+  "lineage",
+  "meta"
+ ],
+ "properties": {
+  "instrument_key": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "year"
+    ]
+   }
+  },
+  "lineage": {
+   "type": "object",
+   "properties": {
+    "state": {
+     "enum": [
+      "confirmed",
+      "probable",
+      "single",
+      null
+     ]
+    }
+   }
+  },
+  "lab_type": {
+   "enum": [
+    "national metrology institute",
+    "university",
+    "research centre or agency",
+    "industry",
+    "mixed",
+    null
+   ]
+  },
+  "layers": {
+   "type": "object"
+  },
+  "hardware": {
+   "type": "object"
+  },
+  "coding": {
+   "type": "object"
+  },
+  "scope": {
+   "type": "object"
+  },
+  "meta": {
+   "type": "object"
+  }
+ }
+}

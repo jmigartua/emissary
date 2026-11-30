@@ -1,0 +1,141 @@
+{
+  "instrument_key": "roskilde-riso-ftir-multitemperature",
+  "name": "Risø FT-IR multitemperature emissivity setup (Bomem MB155, off-axis paraboloid on the emission port, heated aluminium block)",
+  "institution": "Risø National Laboratory, Department of Optics and Fluid Dynamics (with the Technical University of Denmark)",
+  "city": "Roskilde",
+  "country": "DK",
+  "lab_type": "mixed",
+  "records": [
+    {
+      "id": "10.1364/AO.35.005683",
+      "year": 1996,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1364/AO.35.005683": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "DTGS",
+        "InSb"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "lightly oxidised brass",
+        "lightly oxidised nickel (NPL specimen)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "Own least-squares program (algorithm given in Section 3) written in Array Basic under the proprietary Spectra Calc / GRAMS/386 host from Galactic Industries.",
+      "page": 4
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "qualitative discussion of sources",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.02,
+      "k": null,
+      "relative": false,
+      "wavelength_um": "3.18 to 5.06 (3145 and 1976 cm⁻¹)",
+      "temperature_K": "296 to 389",
+      "note": "The ± is given without a coverage factor or the word uncertainty; for brass the figure is a maximum variation between calculations (a repeatability).",
+      "page": 8
+    },
+    "V07": {
+      "value": "regression over several temperatures",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "yes",
+      "page": 7
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "an NMI",
+      "page": 7
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 2
+    },
+    "V10": {
+      "value": "air",
+      "page": 4
+    },
+    "V11": {
+      "largest_mm": 25.0,
+      "spot_mm": 6.4,
+      "shape": "square",
+      "page": 4
+    },
+    "V12": {
+      "value": "mixed",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1364/AO.35.005683",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

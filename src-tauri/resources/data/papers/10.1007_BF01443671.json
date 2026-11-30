@@ -12,13 +12,10 @@
   },
   "instrument": {
     "detection_method": [
-      "pyrometer LP2"
+      "thermopile (compensated vacuum thermopile, Hilger & Watts, used as the broadband total-radiation detector); the photoelectric spectral pyrometer measures only the bore temperature; no «LP2» appears in the text"
     ],
-    "spectral": true,
-    "spectral_range_um": [
-      0.5,
-      8.3
-    ],
+    "spectral": false,
+    "spectral_range_um": null,
     "direction": "directional",
     "temperature_measurement_method": [
       "pyrometer"
@@ -33,7 +30,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -54,8 +51,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method corrected from the paper's text, p. 11 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -73,5 +83,81 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "stuttgart-ike-neuer-electron-gun",
+  "scope": {
+    "value": "in scope",
+    "reason": "First description of a radiation-comparison emissometer for total emittance (thermopile against a calibrated reference) at 1200-2400 K."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "thermopile"
+      ],
+      "page": 11
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 14
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 12
+    },
+    "materials_measured": {
+      "value": [
+        "graphite (electrographite)",
+        "molybdenum",
+        "tantalum",
+        "tungsten"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "fundamental"
+      ],
+      "page": 2
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "corrected",
+      "page": 11,
+      "v1": [
+        "pyrometer LP2"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.spectral": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": true,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.spectral_range_um": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": [
+        0.5,
+        8.3
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

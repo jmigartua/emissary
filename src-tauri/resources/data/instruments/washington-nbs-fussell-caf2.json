@@ -1,0 +1,39 @@
+{
+  "instrument_key": "washington-nbs-fussell-caf2",
+  "name": "Fussell and Geist 1967 CaF2 emissivity measurements (NBS; apparatus not identified, no text)",
+  "institution": null,
+  "city": null,
+  "country": null,
+  "lab_type": null,
+  "records": [
+    {
+      "id": "noid-fussell1967approximatenormalemissivitycaf2",
+      "year": 1967,
+      "role": null,
+      "is_new_apparatus": null,
+      "coded_on": false
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": null
+  },
+  "scope": {
+    "noid-fussell1967approximatenormalemissivitycaf2": "in scope"
+  },
+  "hardware": {},
+  "layers": {},
+  "coding": {
+    "coded_on": null,
+    "coder": null,
+    "date": "None",
+    "verified_by": null,
+    "state": "not coded (no text on this Mac)"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

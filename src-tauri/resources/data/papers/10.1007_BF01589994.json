@@ -31,13 +31,13 @@
       "furnace"
     ],
     "temperature_range_K": [
-      null,
+      700.0,
       2073.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -58,8 +58,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "direction completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -95,5 +104,76 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "neubiberg-unibw-direct-setup-1991",
+  "scope": {
+    "value": "in scope",
+    "reason": "Reports normal spectral emissivity measurements made with an identified direct-method emissometer (probe against a thermostatic cavity, grating monochromator); the flame spectra are a side use of the same set-up."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "InSb"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "tungsten",
+        "niobium",
+        "Pt-10Rh (natural, and plated with Si3N4 on NiCr)",
+        "polished steel",
+        "CrNi steel V2A",
+        "Haynes and Nimonic alloys",
+        "sintered metal IN 100",
+        "thermocolour coatings",
+        "propane flame (emission spectrum)"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "reuse",
+    "role": "application",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.direction": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": "normal",
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        null,
+        2073.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

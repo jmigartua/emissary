@@ -1,0 +1,155 @@
+{
+  "instrument_key": "xinxiang-hnu-reflector-modulating-disk-1p5um",
+  "name": "Liu/Shi single-wavelength (1.5 um, 20 nm filter, photodiode) emissometer with a reflector and 1200 r/min modulating disk, Pt-Rh thermocouples spot-welded on the sample (Henan Normal University / BIT)",
+  "institution": "School of Optoelectronics, Beijing Institute of Technology, with Henan Normal University and Xingyi Normal University for Nationalities",
+  "city": "Beijing",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1109/ICEOE.2011.6013317",
+      "year": 2011,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    },
+    {
+      "id": "10.1016/j.ijheatmasstransfer.2012.02.055",
+      "year": 2012,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": false
+    },
+    {
+      "id": "10.1016/j.infrared.2014.07.004",
+      "year": 2014,
+      "role": "application",
+      "is_new_apparatus": "unclear",
+      "coded_on": false
+    }
+  ],
+  "lineage": {
+    "state": "probable",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1109/ICEOE.2011.6013317": "in scope",
+    "10.1016/j.ijheatmasstransfer.2012.02.055": "in scope",
+    "10.1016/j.infrared.2014.07.004": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "photodiode"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "SUS 201 stainless steel"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "A microprocessor control unit with a touch-panel display processes and displays temperature and emissivity; no software is named.",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "a single number",
+      "page": 2
+    },
+    "V06": {
+      "stated": "yes",
+      "U": null,
+      "k": null,
+      "relative": true,
+      "wavelength_um": 1.5,
+      "temperature_K": "773 to 1373",
+      "note": "A «better than» figure only, so U is left null as the guide asks; the paper says the uncertainty of the apparatus will be analysed in later work.",
+      "page": 2
+    },
+    "V07": {
+      "value": "two blackbodies (two-temperature method)",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "page": 3
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "another instrument",
+      "page": 3
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 1
+    },
+    "V10": {
+      "value": "not stated",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": 100,
+      "spot_mm": 10,
+      "shape": "disc",
+      "page": 2
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "monochromatic",
+      "page": null
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 2
+    }
+  },
+  "coding": {
+    "coded_on": "10.1109/ICEOE.2011.6013317",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

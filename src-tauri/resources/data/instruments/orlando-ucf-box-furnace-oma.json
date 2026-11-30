@@ -1,0 +1,146 @@
+{
+  "instrument_key": "orlando-ucf-box-furnace-oma",
+  "name": "UCF box-furnace emission spectroscopy apparatus (SpectraPro-300i OMA, fibre, SiC blackbody in the furnace)",
+  "institution": "Laser-Advanced Materials Processing Laboratory, CREOL, University of Central Florida",
+  "city": "Orlando",
+  "country": "US",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1088/0022-3727/42/15/155412",
+      "year": 2009,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1088/0022-3727/42/15/155412": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "other"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "free-standing YSZ TBC (ZrO2-8 wt% Y2O3, plasma sprayed)",
+        "YSZ TBC on Inconel 718 without bond coat",
+        "YSZ TBC on Inconel 718 with NiCoCrAlY bond coat",
+        "Ni-based superalloy Inconel 718"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "energy"
+      ],
+      "page": 2
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "The OMA (SpectraPro-300i with CCD) is the only named instrument; its software and the furnace controller are not named.",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "note": "Ramp rate and soak time are given; no controller type, setpoint or period.",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "tables in the paper",
+      "note": "One table with one wavelength and one temperature; the spectra are curves (figures 8, 9 and 12).",
+      "page": 15
+    },
+    "V05": {
+      "value": "none",
+      "note": "No measurement uncertainty is discussed; the standard deviations given (0.071, 8.55e-5) are those of empirical curve fits.",
+      "page": null
+    },
+    "V06": {
+      "stated": "no",
+      "U": null,
+      "k": null,
+      "relative": null,
+      "wavelength_um": null,
+      "temperature_K": null,
+      "page": null
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "page": 4
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "nothing",
+      "note": "No reference material validates the apparatus; the YSZ results are set against Alaruri et al. [17] and against Drude and Lorentz models, with poor agreement.",
+      "page": null
+    },
+    "V09": {
+      "value": "mentioned, not quantified",
+      "page": 4
+    },
+    "V10": {
+      "value": "not stated",
+      "note": "A box furnace with «the gas present between the fibre head and sample surface» and a remark that the superalloy «might be oxidized», but the atmosphere is never named.",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": 25.47,
+      "spot_mm": null,
+      "shape": "disc",
+      "page": null
+    },
+    "V12": {
+      "value": "university",
+      "page": 2
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 13
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 3
+    }
+  },
+  "coding": {
+    "coded_on": "10.1088/0022-3727/42/15/155412",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

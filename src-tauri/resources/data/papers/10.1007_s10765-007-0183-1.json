@@ -26,19 +26,21 @@
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "platinum resistance thermometer"
+      "radiometric (filter radiometers at 905 and 1550 nm, with the sample emittance from a sphere reflectometer)",
+      "thermocouple in a cavity drilled into the side of the disc (contact comparison)",
+      "platinum resistance thermometer (control sensor of the heat-pipe heaters, not of the sample)"
     ],
     "temperature_control_method": [
       "Heat-pipe heaters"
     ],
     "temperature_range_K": [
-      793.0,
-      1943.0
+      573.0,
+      1373.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -59,8 +61,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "US",
@@ -127,5 +138,73 @@
       "10.1115/1.4006088",
       "10.1117/12.542224"
     ]
+  },
+  "instrument_key": "gaithersburg-nist-ises",
+  "scope": {
+    "value": "in scope",
+    "reason": "Upgrades the NIST emittance facility (sphere reflectometer for radiometric sample temperature) and reports SiC and Pt-10Rh spectral emissivity."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS",
+        "Si",
+        "InGaAs"
+      ],
+      "page": 6
+    },
+    "reference_type": {
+      "value": "heat-pipe blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 6
+    },
+    "materials_measured": {
+      "value": [
+        "beta-SiC (pressureless sintered silicon carbide)",
+        "Pt-10Rh (zirconia-grain-stabilised)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "upgrade",
+    "role": "upgrade",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": [
+        "platinum resistance thermometer"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": [
+        793.0,
+        1943.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

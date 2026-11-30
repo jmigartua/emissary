@@ -23,7 +23,8 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "thermocouple"
+      "thermocouple (R-type, in a 20 mm deep hole drilled into the side of the sample)",
+      "Christiansen wavelength method (for heteropolar dielectric samples)"
     ],
     "temperature_control_method": [
       "electric heater"
@@ -35,7 +36,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -56,8 +57,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -102,5 +108,61 @@
       "10.1088/1742-6596/13/1/015",
       "10.1364/AO.54.008700"
     ]
+  },
+  "instrument_key": "xinxiang-hnu-assisted-blackbody-sphere-ftir",
+  "scope": {
+    "value": "in scope",
+    "reason": "New high-temperature FTIR emissometer with main and assisted blackbodies."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "silicon carbide (95 wt%)"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "solar",
+        "metrology",
+        "nuclear"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

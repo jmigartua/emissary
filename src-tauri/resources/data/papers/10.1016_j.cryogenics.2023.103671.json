@@ -26,7 +26,7 @@
       "MCT detector",
       "VIGO PVM-10.6"
     ],
-    "spectral": true,
+    "spectral": false,
     "spectral_range_um": [
       2.0,
       12.0
@@ -36,7 +36,8 @@
       "resistance thermometer"
     ],
     "temperature_control_method": [
-      "cryocooler"
+      "two-stage G-M cryocooler (Sumitomo RDK-415D) cooling the sample plate through OFHC braids",
+      "eight 5 Ω resistor heaters on the sample plate under a Lake Shore 336 temperature controller"
     ],
     "temperature_range_K": [
       240.0,
@@ -45,7 +46,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -66,8 +67,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -153,5 +163,70 @@
       "10.1088/0026-1394/49/6/737"
     ],
     "cited_by": []
+  },
+  "instrument_key": "beijing-tipc-cryogenic-mct-radiometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "New cryogenic direct radiometric emissometer with a cavity blackbody."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "Nextel 811-21 coating on aluminium",
+        "polished 304 stainless steel",
+        "polished G10 fibreglass-epoxy laminate"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.spectral": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": true,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "cryocooler"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

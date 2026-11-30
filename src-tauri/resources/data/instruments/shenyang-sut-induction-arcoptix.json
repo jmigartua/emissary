@@ -1,0 +1,138 @@
+{
+  "instrument_key": "shenyang-sut-induction-arcoptix",
+  "name": "Shenyang induction-heated steel emissivity apparatus (water-cooled sealed chamber, circular track, Arcoptix FT-MIR Rocket fibre FTIR)",
+  "institution": "Shenyang University of Technology (College of Mechanical Engineering) and Northeastern University (College of Information Science and Engineering)",
+  "city": "Shenyang",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1063/1.5007225",
+      "year": 2018,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1063/1.5007225": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "stainless steel 304 (polished, and oxidised in situ)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "A PID device and the spectrometer are named as hardware; no control software, environment or bus is named.",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 6
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.0303,
+      "k": null,
+      "relative": false,
+      "wavelength_um": 3,
+      "temperature_K": 1273,
+      "page": 6
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "page": 4
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "nothing",
+      "page": null
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 2
+    },
+    "V10": {
+      "value": "controlled or several",
+      "page": 1
+    },
+    "V11": {
+      "largest_mm": 30,
+      "spot_mm": 2,
+      "shape": "square",
+      "page": 4
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "induction",
+      "page": 1
+    }
+  },
+  "coding": {
+    "coded_on": "10.1063/1.5007225",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

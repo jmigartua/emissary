@@ -40,7 +40,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -61,8 +61,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K completed from the paper's text, p. 2 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "KR",
@@ -121,5 +126,65 @@
       "10.1088/1674-1056/25/4/047801"
     ],
     "cited_by": []
+  },
+  "instrument_key": "daejeon-kriss-ftir-tsm",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new FT-IR normal and directional spectral emittance device and the two-substrate method for semi-transparent samples."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "alumina (99.8 %, McDanel, 2 mm)",
+        "gold substrate",
+        "black-paint substrate"
+      ],
+      "page": 10
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "materials processing",
+        "aerospace",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_range_K": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        null,
+        1473.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

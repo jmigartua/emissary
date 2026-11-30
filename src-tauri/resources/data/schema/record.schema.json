@@ -1,0 +1,192 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "record.schema.json",
+ "title": "Radiometric emissometer record, v2.0.0",
+ "type": "object",
+ "required": [
+  "id",
+  "bibliographic",
+  "instrument",
+  "meta"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "bibliographic": {
+   "type": "object",
+   "required": [
+    "title",
+    "year"
+   ],
+   "properties": {
+    "doi": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "scopus_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "title": {
+     "type": "string"
+    },
+    "authors": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "year": {
+     "type": "integer"
+    },
+    "venue": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "instrument": {
+   "type": "object",
+   "required": [
+    "detection_method",
+    "spectral",
+    "spectral_range_um",
+    "direction",
+    "temperature_measurement_method",
+    "temperature_control_method",
+    "temperature_range_K"
+   ],
+   "properties": {
+    "detection_method": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "spectral": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "spectral_range_um": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": {
+        "type": [
+         "number",
+         "null"
+        ]
+       }
+      }
+     ]
+    },
+    "direction": {
+     "enum": [
+      "normal",
+      "directional",
+      "hemispherical",
+      null
+     ]
+    },
+    "temperature_measurement_method": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "temperature_control_method": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "temperature_range_K": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": {
+        "type": [
+         "number",
+         "null"
+        ]
+       }
+      }
+     ]
+    }
+   }
+  },
+  "instrument_key": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "scope": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "enum": [
+      "in scope",
+      "marginal",
+      "out of scope"
+     ]
+    },
+    "reason": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "duplicate_of": {
+   "type": "string"
+  },
+  "instrument_ext": {
+   "type": "object"
+  },
+  "evidence": {
+   "type": "object"
+  },
+  "coding": {
+   "type": "object"
+  },
+  "location": {
+   "type": "object"
+  },
+  "citations": {
+   "type": "object"
+  },
+  "meta": {
+   "type": "object",
+   "required": [
+    "changelog",
+    "schema_version"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "2.0.0"
+    }
+   }
+  }
+ }
+}

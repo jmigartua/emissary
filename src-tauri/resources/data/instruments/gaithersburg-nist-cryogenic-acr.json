@@ -1,0 +1,145 @@
+{
+  "instrument_key": "gaithersburg-nist-cryogenic-acr",
+  "name": "NIST cryogenic broadband emissivity calibration with an absolute cryogenic radiometer",
+  "institution": "National Institute of Standards and Technology",
+  "city": "Gaithersburg",
+  "country": "US",
+  "lab_type": "national metrology institute",
+  "records": [
+    {
+      "id": "10.1088/0026-1394/49/6/737",
+      "year": 2012,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1088/0026-1394/49/6/737": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "other"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "none",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "polished 304L stainless steel thermal-shield plates",
+        "silver-coated stainless steel plate assembly with cavity and insulating spacer"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "nuclear",
+        "aerospace"
+      ],
+      "page": 2
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "Own diffraction code (Kirchhoff theory for cylindrically symmetric systems, refs 11-12), described by its method only; acquisition and control software not named.",
+      "page": 6
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "note": "Two independently controlled zones (two heaters and a silicon diode each), drift and stabilization time given; the controller type is not named.",
+      "page": 5
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "Results are plotted (Fig. 6); Table 1 is an uncertainty budget.",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 7
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.002,
+      "k": 1,
+      "relative": false,
+      "wavelength_um": "broadband (total)",
+      "temperature_K": "80 to 300",
+      "note": "U records the upper bound of the stated range, absolute emissivity units.",
+      "page": 2
+    },
+    "V07": {
+      "value": "other",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "no",
+      "note": "No blackbody: the absolute power from the ACR, a computed configuration factor and diffraction factor, and the contact temperature give the emissivity through the Stefan–Boltzmann law.",
+      "page": 3
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "literature",
+      "note": "The polished stainless steel sample is set against Roger et al. 1979 (hemispherical, 340-1100 K); slope agreement only.",
+      "page": 7
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 6
+    },
+    "V10": {
+      "value": "vacuum",
+      "page": 3
+    },
+    "V11": {
+      "largest_mm": 400,
+      "spot_mm": 100,
+      "shape": "plate",
+      "page": 4
+    },
+    "V12": {
+      "value": "mixed",
+      "page": 2
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "total",
+      "page": 2
+    },
+    "V15": {
+      "value": "other or several",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1088/0026-1394/49/6/737",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

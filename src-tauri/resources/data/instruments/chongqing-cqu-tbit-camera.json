@@ -1,0 +1,142 @@
+{
+  "instrument_key": "chongqing-cqu-tbit-camera",
+  "name": "Chongqing thermocouple-based infrared thermography (TBIT) system (double hot thermocouple, FLIR A6703sc)",
+  "institution": "Key Laboratory of Low-grade Energy Utilization Technologies and Systems and Institute of Engineering Thermophysics, Chongqing University",
+  "city": "Chongqing",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1016/j.ijheatmasstransfer.2024.125975",
+      "year": 2024,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Kashiwaya, Cicutti, Cramb, Ishii 1998 (ISIJ Int. 38, the double hot thermocouple technique)"
+    ]
+  },
+  "scope": {
+    "10.1016/j.ijheatmasstransfer.2024.125975": "marginal"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "none",
+      "page": null
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "blast-furnace slag CMAS (C-, H-, B- and T-CMAS)",
+        "Pt-Rh thermocouple bead (benchmark)"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "materials processing",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "A signal processing unit and a temperature controller are listed and the emissivity is tuned by trial and error; no software is named.",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 3
+    },
+    "V03": {
+      "value": "on request",
+      "page": 10
+    },
+    "V04": {
+      "value": "supplementary file",
+      "page": 7
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 9.3,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "3 to 5",
+      "temperature_K": "1073 to 1773 (800 to 1500 °C)",
+      "page": 7
+    },
+    "V07": {
+      "value": "other",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "page": 2
+    },
+    "V08": {
+      "value": "platinum or Pt-10Rh",
+      "compared_against": "literature",
+      "page": 1
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 2
+    },
+    "V10": {
+      "value": "air",
+      "page": 2
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": null,
+      "shape": "other",
+      "page": 3
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "band-integrated",
+      "page": 2
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 3
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.ijheatmasstransfer.2024.125975",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

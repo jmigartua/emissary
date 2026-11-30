@@ -38,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,7 +60,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -103,5 +104,50 @@
       "10.1016/j.infrared.2022.104515",
       "10.1016/j.measurement.2007.10.007"
     ]
+  },
+  "instrument_key": "wurzburg-zae-emma",
+  "scope": {
+    "value": "in scope",
+    "reason": "First description of the EMMA FTIR emissometer (sample and blackbody in one furnace, cooled Nextel-coated vessel) up to 1400 °C."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 6
+    },
+    "materials_measured": {
+      "value": [
+        "Y2O3 (60 %) / TiO2 (40 %) porous ceramic",
+        "copper",
+        "stainless steel (V2A, 18 % Cr, 10 % Ni)"
+      ],
+      "page": 7
+    },
+    "domain": {
+      "value": [
+        "energy",
+        "metrology"
+      ],
+      "page": 3
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
   }
 }

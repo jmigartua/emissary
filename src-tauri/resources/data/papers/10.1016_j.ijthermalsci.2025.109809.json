@@ -16,13 +16,12 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR",
-      "Bruker Vertex 70v"
+      "FTIR Bruker Vertex 70V with KBr beam splitter and DLaTGS detector; 6X reflective beam reducer, three apertures, a plane mirror and four off-axis parabolic gold mirrors"
     ],
     "spectral": true,
     "spectral_range_um": [
       3.0,
-      12.0
+      20.0
     ],
     "direction": "normal",
     "temperature_measurement_method": [
@@ -30,7 +29,7 @@
       "simulated"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "customized spiral silicon-molybdenum rod heater (2.5 turns, 45 mm large diameter) with a PID controller (±1 K), inside a water-cooled double-shell spherical furnace lined with mullite fibreboard"
     ],
     "temperature_range_K": [
       473.0,
@@ -39,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,8 +59,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -116,5 +128,82 @@
       "10.1088/1674-1056/25/4/047801",
       "10.1115/1.4006088"
     ]
+  },
+  "instrument_key": "xinxiang-hnu-semitransparent-direct",
+  "scope": {
+    "value": "in scope",
+    "reason": "New direct radiometric FTIR apparatus for emissivity and transmissivity of semi-transparent solids."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "silicon carbide (98.5 wt%, 25 mm diameter, 2 mm thick)",
+        "sapphire (UV grade, 2 mm thick; transmissivity, emissivity, reflectivity)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "FTIR",
+        "Bruker Vertex 70v"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.spectral_range_um": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": [
+        3.0,
+        12.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

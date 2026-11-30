@@ -23,10 +23,11 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "thermocouple"
+      "heated tapping Pt/Pt-Rh thermocouple on the sample surface",
+      "transfer standard pyrometer (MTSP, 845 nm) for the blackbody"
     ],
     "temperature_control_method": [
-      "heat pipe (sodium)"
+      "Inconel sodium-filled heat pipe (DynaTherm Model 11-20-12) inside a cylindrical furnace"
     ],
     "temperature_range_K": [
       773.0,
@@ -35,7 +36,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -56,8 +57,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "AU",
@@ -81,5 +91,72 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "lindfield-csiro-transient-ftir",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new transient FT-IR emissometer with a heat-pipe sample furnace and heat-pipe blackbody reference."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "heat-pipe blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 1
+    },
+    "materials_measured": {
+      "value": [
+        "potassium metaborate KBO2 (solid and molten)",
+        "lithium metaborate LiBO2",
+        "sodium metaborate NaBO2",
+        "boron oxide B2O3"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": [
+        "heat pipe (sodium)"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

@@ -26,12 +26,17 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [],
-    "temperature_control_method": [],
-    "temperature_range_K": null
+    "temperature_control_method": [
+      "sample heater (type not stated), with the blackbody on a stepping-motor platform"
+    ],
+    "temperature_range_K": [
+      373.0,
+      673.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -52,8 +57,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -98,5 +112,68 @@
       "10.1016/j.ijheatmasstransfer.2021.122092"
     ],
     "cited_by": []
+  },
+  "instrument_key": "shanghai-nim-fudan-equinox-ftir",
+  "scope": {
+    "value": "in scope",
+    "reason": "Application record: normal spectral emissivity of black silicon measured with an identified FTIR plus blackbody system (Bruker EQUINOX 55, IR563/301)."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "microstructured (black) silicon",
+        "flat silicon",
+        "Nextel-Velvet-811-21 coating on an aluminium plate"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "solar",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "unclear",
+    "role": "application",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": [],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

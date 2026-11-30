@@ -14,20 +14,31 @@
   },
   "instrument": {
     "detection_method": [
-      "pyrometer two-color"
+      "fibre-optic two-colour pyrometer: fluoride glass fibre, two Peltier-cooled HgCdTe detectors with bandpass filters at 2.55 and 3.9 µm",
+      "infrared camera CEDIP 3-5 µm with a black-paint reference (direct emissivity after braking)"
     ],
-    "spectral": null,
-    "spectral_range_um": null,
+    "spectral": false,
+    "spectral_range_um": [
+      2.55,
+      3.9
+    ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "pyrometer"
+      "two-colour pyrometer (ratio temperature)",
+      "K-type thermocouples 6 mm under the friction surface (bulk disc temperature)",
+      "monochromatic Impac IP 140 pyrometer (control)"
     ],
-    "temperature_control_method": [],
-    "temperature_range_K": null
+    "temperature_control_method": [
+      "friction heating of the disc during braking on a SCHENCK test bench (no temperature control)"
+    ],
+    "temperature_range_K": [
+      473.0,
+      1073.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -48,8 +59,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "FR",
@@ -81,5 +117,102 @@
       "10.1088/1674-1056/25/4/047801"
     ],
     "cited_by": []
+  },
+  "instrument_key": "valenciennes-lme-two-colour-pyrometer",
+  "scope": {
+    "value": "marginal",
+    "reason": "An in-situ two-colour pyrometer that yields a grey-body emissivity as a by-product of temperature; the only direct emissivity check is a side measurement against a black-paint patch."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 1
+    },
+    "reference_type": {
+      "value": "flat-plate blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "ventilated brake disc friction surface (during and after braking)",
+        "disc covered with a known-emissivity black paint (validation)"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "other"
+      ],
+      "page": 2
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": [
+        "pyrometer two-color"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.spectral": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.spectral_range_um": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "pyrometer"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 5,
+      "v1": [],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

@@ -18,8 +18,7 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR",
-      "Bruker Vertex 70v"
+      "FTIR Bruker Vertex 70V with KBr beam splitter and DLaTGS pyroelectric detector; off-axis parabolic gold mirror (f = 406 mm) and aperture"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -28,17 +27,19 @@
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "thermocouple",
-      "calculated"
+      "two S-type thermocouples (furnace ceramic conductor S1, sample internal centre S2); surface centre temperature calculated by one-dimensional conduction and verified with a colorimetric thermometer (Fluke E2RL-F2-L-0-0); equivalent temperature of the measurement area from an infrared camera (Fluke TiX640, 7.5-14 µm)"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "resistance wire heater (Kanthal A-1/APM, 4 mm) under a PID controller (SHIMADEN SR23) fed by the S1 thermocouple, aluminium silicate insulation"
     ],
-    "temperature_range_K": null
+    "temperature_range_K": [
+      723.0,
+      823.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -59,8 +60,25 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -132,5 +150,90 @@
       "10.1063/1.4819635",
       "10.1088/1674-1056/25/4/047801"
     ]
+  },
+  "instrument_key": "xinxiang-hnu-dpse-kanthal-ftir",
+  "scope": {
+    "value": "in scope",
+    "reason": "Directional FTIR emissometer with a reference blackbody; the paper's point is the surface-temperature correction."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "silicon carbide (high purity, Ra 0.2 µm)"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "FTIR",
+        "Bruker Vertex 70v"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "thermocouple",
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 5,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

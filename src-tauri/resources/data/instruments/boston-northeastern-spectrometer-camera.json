@@ -1,0 +1,144 @@
+{
+  "instrument_key": "boston-northeastern-spectrometer-camera",
+  "name": "Northeastern University spectrometer plus high-speed camera set-up (AvaSpec-ULS2048, Edgertronic SX1)",
+  "institution": "Mechanical and Industrial Engineering Department, Northeastern University; School of Electrical and Power Engineering, China University of Mining and Technology",
+  "city": "Boston",
+  "country": "US",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1016/j.expthermflusci.2019.110017",
+      "year": 2020,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Yan et al. 2013, Energ. Fuel. 27, 6754 (details of the spectrometer's blackbody calibration)"
+    ]
+  },
+  "scope": {
+    "10.1016/j.expthermflusci.2019.110017": "marginal"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "other"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 5
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "R-type thermocouple bead and wires (Pt-13Rh / Pt)"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "energy"
+      ],
+      "page": 2
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "named, proprietary",
+      "note": "LabVIEW for the thermocouple voltages, MATLAB for the video; the multispectral fit (polynomial emissivity, Newton iteration) is given as equations only.",
+      "page": 4
+    },
+    "V02": {
+      "value": "not described",
+      "page": null
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "The averaged spectral emissivity is published as a cubic polynomial in λ (500-1000 nm); the rest is figures. Table 1 lists flow conditions.",
+      "page": null
+    },
+    "V05": {
+      "value": "none",
+      "note": "Only temperature deviations from the thermocouple reading (maximum 4.9 K / 0.32 % for the spectrometer and 9.2 K / 0.62 % for the camera, steady; 8 K and 11 K unsteady); nothing on the emissivity.",
+      "page": null
+    },
+    "V06": {
+      "stated": "no",
+      "U": null,
+      "k": null,
+      "relative": null,
+      "wavelength_um": null,
+      "temperature_K": null,
+      "page": 1
+    },
+    "V07": {
+      "value": "other",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "no",
+      "note": "No blackbody at the sample's temperature: the spectrometer is calibrated against a Mikron M330 blackbody furnace and the emissivity and temperature are fitted together with a polynomial emissivity model (multispectral pyrometry, cubic). The NIST-calibrated tungsten ribbon lamp calibrates the camera's R channel; traceability is stated for that lamp only.",
+      "page": 4
+    },
+    "V08": {
+      "value": "platinum or Pt-10Rh",
+      "compared_against": "literature",
+      "note": "The sample is Pt-13Rh; compared with Ma and Long 2013 (S type, Pt-10Rh), Neuer and Jaroma-Weiland 1998 and Worthing 1926 (platinum). The temperature, not the emissivity, is checked against the thermocouple's own voltage.",
+      "page": 5
+    },
+    "V09": {
+      "value": "not mentioned",
+      "page": null
+    },
+    "V10": {
+      "value": "not stated",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": 1.34,
+      "spot_mm": null,
+      "shape": "other",
+      "page": 4
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "combustion or torch",
+      "page": 1
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.expthermflusci.2019.110017",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

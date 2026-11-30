@@ -12,7 +12,10 @@
   },
   "instrument": {
     "detection_method": [
-      "monochromators"
+      "monochromators (N.V. Kipp en Zonen: quartz and glass double monochromators after van Cittert, Moll mirror spectrometer)",
+      "photomultiplier RCA 1P-28 (0.23–0.7 µm)",
+      "Cs phototube (0.7–1.2 µm)",
+      "PbS cell, British Thomson-Houston type M (1.2–2.7 µm)"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -33,7 +36,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -54,16 +57,25 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 18 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "location corrected: Arnhem, NL (Research Department of the N.V. KEMA) (v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
-    "corresponding_country": "US",
+    "corresponding_country": "NL",
     "affiliations": [
       {
         "name": "the N.V. KEMA",
-        "country": "US",
-        "city": "Nederland",
+        "country": "NL",
+        "city": "Arnhem",
         "author_position": "corresponding"
       }
     ]
@@ -77,5 +89,67 @@
     "cited_by": [
       "10.1016/j.expthermflusci.2019.110017"
     ]
+  },
+  "instrument_key": "arnhem-kema-tungsten-ribbon",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new spectral emissometer whose blackbody is the tungsten specimen itself, with monochromators and photodetectors."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "photomultiplier",
+        "PbS",
+        "other"
+      ],
+      "page": 18
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 11
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 18
+    },
+    "materials_measured": {
+      "value": [
+        "tungsten ribbon (straight-rolled, 50 µm, Philips)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 18,
+      "v1": [
+        "monochromators"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "location": {
+      "verdict": "corrected",
+      "v1": "US",
+      "note": "Arnhem, NL (Research Department of the N.V. KEMA)",
+      "source": "lineage review, 30 Nov 2026"
+    }
   }
 }

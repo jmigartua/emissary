@@ -1,44 +1,229 @@
 {
-  "profile": "tabular-data-package",
-  "name": "radiometric-emissometers-db",
-  "title": "A database of radiometric emissometer instrument designs",
-  "licenses": [
-    { "name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/" }
-  ],
-  "resources": [
-    {
-      "name": "index",
-      "path": "index.csv",
-      "profile": "tabular-data-resource",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": {
-        "fields": [
-          { "name": "id", "type": "string", "description": "DOI; scopus_<id> fallback for no-DOI papers with a Scopus id; noid-<bibtex-key> for papers with neither" },
-          { "name": "doi", "type": "string" },
-          { "name": "scopus_id", "type": "string" },
-          { "name": "title", "type": "string" },
-          { "name": "authors", "type": "string", "description": "semicolon-separated" },
-          { "name": "year", "type": "integer" },
-          { "name": "venue", "type": "string" },
-          { "name": "corresponding_country", "type": "string", "description": "ISO 3166-1 alpha-2" },
-          { "name": "affiliations", "type": "string", "description": "semicolon-separated \"name (country, city)\" entries, ordered as authors appear" },
-          { "name": "detection_method", "type": "string", "description": "semicolon-separated" },
-          { "name": "spectral", "type": "boolean", "description": "true = wavelength-resolved measurement (see spectral_range_um_min/max); false = total/hemispherical-integrated measurement, no single range; blank = source doesn't say" },
-          { "name": "spectral_range_um_min", "type": "number" },
-          { "name": "spectral_range_um_max", "type": "number" },
-          { "name": "direction", "type": "string", "constraints": { "enum": ["directional", "normal", "hemispherical"] }, "description": "directional = angle-scanning; normal = single angle at 0°; hemispherical = integrated over the hemisphere" },
-          { "name": "temperature_measurement_method", "type": "string", "description": "semicolon-separated" },
-          { "name": "temperature_control_method", "type": "string", "description": "semicolon-separated" },
-          { "name": "temperature_range_K_min", "type": "number" },
-          { "name": "temperature_range_K_max", "type": "number" },
-          { "name": "citations_total", "type": "integer" },
-          { "name": "citations_total_updated", "type": "date" },
-          { "name": "cites", "type": "string", "description": "semicolon-separated ids" },
-          { "name": "cited_by", "type": "string", "description": "semicolon-separated ids" }
-        ],
-        "primaryKey": "id"
-      }
-    }
-  ]
+ "profile": "data-package",
+ "name": "radiometric-emissometers-db",
+ "title": "A database of radiometric emissometer instrument designs",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "index",
+   "path": "index.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "DOI; scopus_<id> fallback for no-DOI papers with a Scopus id; noid-<bibtex-key> for papers with neither"
+     },
+     {
+      "name": "doi",
+      "type": "string"
+     },
+     {
+      "name": "scopus_id",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "authors",
+      "type": "string",
+      "description": "semicolon-separated"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "venue",
+      "type": "string"
+     },
+     {
+      "name": "corresponding_country",
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2"
+     },
+     {
+      "name": "affiliations",
+      "type": "string",
+      "description": "semicolon-separated \"name (country, city)\" entries, ordered as authors appear"
+     },
+     {
+      "name": "detection_method",
+      "type": "string",
+      "description": "semicolon-separated"
+     },
+     {
+      "name": "spectral",
+      "type": "boolean",
+      "description": "true = wavelength-resolved measurement (see spectral_range_um_min/max); false = total/hemispherical-integrated measurement, no single range; blank = source doesn't say"
+     },
+     {
+      "name": "spectral_range_um_min",
+      "type": "number"
+     },
+     {
+      "name": "spectral_range_um_max",
+      "type": "number"
+     },
+     {
+      "name": "direction",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "directional",
+        "normal",
+        "hemispherical"
+       ]
+      },
+      "description": "directional = angle-scanning; normal = single angle at 0°; hemispherical = integrated over the hemisphere"
+     },
+     {
+      "name": "temperature_measurement_method",
+      "type": "string",
+      "description": "semicolon-separated"
+     },
+     {
+      "name": "temperature_control_method",
+      "type": "string",
+      "description": "semicolon-separated"
+     },
+     {
+      "name": "temperature_range_K_min",
+      "type": "number"
+     },
+     {
+      "name": "temperature_range_K_max",
+      "type": "number"
+     },
+     {
+      "name": "citations_total",
+      "type": "integer"
+     },
+     {
+      "name": "citations_total_updated",
+      "type": "date"
+     },
+     {
+      "name": "cites",
+      "type": "string",
+      "description": "semicolon-separated ids"
+     },
+     {
+      "name": "cited_by",
+      "type": "string",
+      "description": "semicolon-separated ids"
+     },
+     {
+      "name": "instrument_key",
+      "type": "string"
+     },
+     {
+      "name": "scope",
+      "type": "string"
+     },
+     {
+      "name": "duplicate_of",
+      "type": "string"
+     },
+     {
+      "name": "detection_family",
+      "type": "string"
+     },
+     {
+      "name": "heating_family",
+      "type": "string"
+     },
+     {
+      "name": "thermometry_family",
+      "type": "string"
+     },
+     {
+      "name": "repaired_fields",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id"
+   }
+  },
+  {
+   "name": "papers",
+   "path": "papers/",
+   "format": "json",
+   "schema": "schema/record.schema.json",
+   "count": 139
+  },
+  {
+   "name": "instruments",
+   "path": "instruments/",
+   "format": "json",
+   "schema": "schema/instrument.schema.json",
+   "count": 117
+  },
+  {
+   "name": "instruments-table",
+   "path": "instruments.csv",
+   "format": "csv"
+  },
+  {
+   "name": "families",
+   "path": "vocab/families.json",
+   "format": "json"
+  },
+  {
+   "name": "codebook",
+   "path": "vocab/codebook.json",
+   "format": "json"
+  },
+  {
+   "name": "repairs",
+   "path": "repairs.json",
+   "format": "json",
+   "schema": "schema/repairs.schema.json",
+   "count": 274
+  },
+  {
+   "name": "graph",
+   "path": "graph.json",
+   "format": "json",
+   "count": 605
+  },
+  {
+   "name": "graph-v1",
+   "path": "graph_v1.json",
+   "format": "json"
+  },
+  {
+   "name": "places",
+   "path": "places.json",
+   "format": "json",
+   "count": 66
+  }
+ ],
+ "version": "2.0.0",
+ "created": "2026-11-30",
+ "counts": {
+  "records": 139,
+  "instruments": 117,
+  "instruments_with_several_records": 16,
+  "records_coded": 137,
+  "repaired_fields": 270,
+  "location_and_record_repairs": 4,
+  "scope": {
+   "in scope": 120,
+   "marginal": 14,
+   "out of scope": 5
+  },
+  "graph_links": 605,
+  "places": 66
+ }
 }

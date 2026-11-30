@@ -1,0 +1,140 @@
+{
+  "instrument_key": "kawagoe-toyo-radiometric-apparatus",
+  "name": "Toyo University atmosphere-controlled radiometric emissivity apparatus for metals (three Chino monochromatic radiometers)",
+  "institution": "Department of Mechanical Engineering, Toyo University",
+  "city": "Kawagoe",
+  "country": "JP",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1063/1.1150701",
+      "year": 2000,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1063/1.1150701": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "InGaAs",
+        "PbS"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "cold rolled steel sheet"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "The blackbody calibration curves are «memorized in a computer for data processing»; no software is named.",
+      "page": null
+    },
+    "V02": {
+      "value": "not described",
+      "page": null
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "none",
+      "note": "Only the sample temperature uniformity (±3 K within 30 mm) and the blackbody's effective emissivity (0.992) are given; no uncertainty of the emissivity.",
+      "page": null
+    },
+    "V06": {
+      "stated": "no",
+      "U": null,
+      "k": null,
+      "relative": null,
+      "wavelength_um": null,
+      "temperature_K": null,
+      "page": null
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "unclear",
+      "reference_emissivity_stated": "yes",
+      "page": 3
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "nothing",
+      "page": null
+    },
+    "V09": {
+      "value": "blacksur or enclosure approximation",
+      "page": 2
+    },
+    "V10": {
+      "value": "controlled or several",
+      "page": 1
+    },
+    "V11": {
+      "largest_mm": 88,
+      "spot_mm": 5,
+      "shape": "disc",
+      "page": 3
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "monochromatic",
+      "page": 3
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 1
+    }
+  },
+  "coding": {
+    "coded_on": "10.1063/1.1150701",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

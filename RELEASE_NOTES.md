@@ -1,5 +1,92 @@
 # Release Notes
 
+## 0.7.0 — 2026-11-30
+
+Emissary becomes the reader of the dataset **v2.0.0** and stays a reader of
+v1.0.0. A v2 folder adds the instrument cards (`instruments/`), the
+vocabularies and the codebook (`vocab/`), the field repairs (`repairs.json`),
+the places (`places.json`), a rebuilt citation graph (`graph.json`, with v1's
+kept as `graph_v1.json`) and a `datapackage.json` that carries the version and
+the counts. The app reads the version from the data and switches its views
+accordingly; nothing in the code knows how many records there are.
+
+### Added
+
+- **Instruments** (first view, ⌘1) — the instrument cards: name, institution,
+  city, lab type, years, number of records, lineage state (confirmed /
+  probable / single), with search and sorting. The card in the right panel
+  shows the instrument's papers on a year line with their roles (first
+  description, upgrade, application), the hardware (detectors, reference,
+  signal recovery, materials, domain) and the fifteen coded variables V01–V15
+  with value and page (names and closed lists from the codebook; V06 as U, k,
+  relative or absolute, wavelength and temperature), the coder and
+  «verified by: not yet». *Show passages* opens the verbatim quotes when the
+  folder carries the private `evidence-quotes.json`; the public dataset never
+  does. Clicking a record opens it in the Library.
+- **Layers** (⌘6) — for thirteen of the variables (V01–V05, V07–V10,
+  V12–V15) the share of instruments in each value, as stacked bars in the
+  codebook's order with counts and percentages, over the coded instruments
+  whose scope is shown. Filters by era (year of the instrument's first paper:
+  before 1990, the 1990s, 2000s, 2010s, 2020 to the last year), country and lab
+  type; clicking a segment lists the instruments behind it.
+- **Repairs** (⌘7) — the v1 → v2 difference: field repairs counted by field and
+  verdict (click a count to filter), one row per repair with the record, the
+  v1 and v2 values, the verdict, the page and, when present, the passage; then
+  the location and record repairs.
+- **Values: v2 repaired | v1 as released** (sidebar) — every view switches to
+  the v1 values of the repaired fields. Repaired records carry a small ember
+  ring in the Library and the inspector (filled while v1 values are shown);
+  the inspector lists each repaired field with both values, the verdict
+  (corrected / incomplete), the page and the passage when available.
+- **Scope** chips (sidebar): in scope / marginal / out of scope. Out of scope
+  is hidden by default and always counted; the inspector shows the scope, its
+  reason and a duplicate's original.
+- **Count: records | instruments** in the capability plane, the timeline and
+  the atlas (with v2 the instruments are the cards; with v1 the 0.6 lineage
+  guess). In the plane an instrument is the envelope of its papers' ranges; in
+  the timeline it sits at the year of its first paper.
+- **Browser mode** — without the Tauri bridge the page loads `data/bundle.json`
+  (written by `scripts/make_web_bundle.py`, the same shape as the Rust
+  loader's dataset). The website demo and the headless tests run this code.
+- **Self-test** — `tests/selftest.mjs` (Playwright): every view at 1280×820 and
+  980×620 with v2 and with the v1 fixture, no console errors, nothing scrolling
+  sideways, the Library and Instruments counts, the unit and values switches,
+  Repairs and Layers totals checked against the data; screenshots of every view.
+
+### Changed
+
+- With v2, the detection families are the review's six (from
+  `vocab/families.json`, highest precedence wins), the instrument of a record
+  is its `instrument_key` (the lineage guess is retired), places come from
+  `places.json` (records without a place are listed in Health), axis limits
+  follow the data with margins, the first record by year is selected at
+  launch, and Help draws its counts from the loaded dataset.
+- **Health** with v2: records, instruments, citation links (v2 and v1),
+  repaired fields, scope counts, records without a place, coding state (coded,
+  verified by a second reader) and loader warnings. v1 folders keep the 0.6
+  tiles.
+- **Vocabulary** with v2: every raw detection, heating and thermometry word
+  mapped to its family, with the number of records using it. v1 folders keep
+  the grouping by collapsed key.
+- ⌘1…⌘9 follow the new sidebar order (Instruments · Library · Plane ·
+  Timeline · Atlas · Layers · Repairs · Health · Vocabulary).
+- The version shown in the sidebar and Help comes from the app (one constant
+  for browser mode); no other version string sits in the code.
+
+### Fixed
+
+- Record labels for authors written «Surname, Given» (e.g. «Wilthan 2013»,
+  not «Boris 2013»).
+- Fingerprint: end labels of a narrow span no longer overprint each other; a
+  temperature known only as an upper or lower bound is drawn as a point.
+
+### First pass
+
+The repairs, the instrument cards and the coding come from a first, assisted
+reading of every paper, checked by validators but not yet by a second human
+reader. The app says so wherever it shows them.
+
+
 ## 0.6.1 — 2026-08-05
 
 - Sidebar banner above the dataset section: app version and a © line whose

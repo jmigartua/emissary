@@ -34,7 +34,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -56,7 +56,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -92,5 +93,57 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "hefei-ustc-pyroelectric-directional-emissometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "New radiation-comparison emissometer for directional total emissivity of opaque solids at 300-600 K."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "pyroelectric"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 1
+    },
+    "materials_measured": {
+      "value": [
+        "heavily oxidised stainless steel",
+        "clean stainless steel",
+        "highly polished gold",
+        "lightly oxidised copper",
+        "heavily oxidised copper",
+        "polished aluminium",
+        "aluminium with V-grooves",
+        "plain paper",
+        "SiC",
+        "skin (palm)"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "solar"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
   }
 }

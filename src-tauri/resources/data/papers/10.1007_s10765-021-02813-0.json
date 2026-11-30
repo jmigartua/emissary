@@ -33,12 +33,12 @@
     ],
     "temperature_range_K": [
       823.0,
-      1073.0
+      1200.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -59,8 +59,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -121,5 +126,66 @@
       "10.1088/1674-1056/25/4/047801",
       "10.3390/app142210369"
     ]
+  },
+  "instrument_key": "xinxiang-hnu-nir-fibre-rotary",
+  "scope": {
+    "value": "in scope",
+    "reason": "New fibre-spectrometer directional emissometer with a standard blackbody."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "InGaAs"
+      ],
+      "page": 6
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 5
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "silicon wafer",
+        "silicon carbide",
+        "molybdenum",
+        "tungsten",
+        "high-purity chromium"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "fundamental",
+        "solar",
+        "other"
+      ],
+      "page": 2
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_range_K": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        823.0,
+        1073.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

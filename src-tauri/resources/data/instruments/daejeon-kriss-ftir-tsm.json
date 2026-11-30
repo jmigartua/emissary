@@ -1,0 +1,146 @@
+{
+  "instrument_key": "daejeon-kriss-ftir-tsm",
+  "name": "KRISS FT-IR normal and directional spectral emittance system (Nicolet 6700, two-substrate method)",
+  "institution": "Division of Physical Metrology, Korea Research Institute of Standards and Science",
+  "city": "Daejeon",
+  "country": "KR",
+  "lab_type": "national metrology institute",
+  "records": [
+    {
+      "id": "10.1007/s10765-011-0986-y",
+      "year": 2011,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Jeon, Park, Yoo, Hwang, Park, Lee 2010, Opt. Lett. 35, 4015 (ref. 9): the two-substrate method first reported with sapphire"
+    ]
+  },
+  "scope": {
+    "10.1007/s10765-011-0986-y": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "alumina (99.8 %, McDanel, 2 mm)",
+        "gold substrate",
+        "black-paint substrate"
+      ],
+      "page": 10
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "materials processing",
+        "aerospace",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "Instruments are named (CHINO DB1000 PID, Fluke Ti20 imager, Minolta TR-0506C radiation thermometer) but no acquisition or control software.",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 3
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "note": "Table 1 lists the sources with their Δx and Δε at 4, 10 and 17 µm; the combination is a linear sum, not a quadrature, at k = 1.",
+      "page": 10
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 4.3,
+      "k": 1,
+      "relative": true,
+      "wavelength_um": "4 (maximum); 0.57 % at 10",
+      "temperature_K": 573,
+      "page": 1
+    },
+    "V07": {
+      "value": "two blackbodies (two-temperature method)",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "yes",
+      "page": 4
+    },
+    "V08": {
+      "value": "alumina or other ceramic",
+      "compared_against": "literature",
+      "page": 10
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 5
+    },
+    "V10": {
+      "value": "controlled or several",
+      "page": 3
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": 30.0,
+      "shape": "not stated",
+      "page": 8
+    },
+    "V12": {
+      "value": "national metrology institute",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 2
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/s10765-011-0986-y",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

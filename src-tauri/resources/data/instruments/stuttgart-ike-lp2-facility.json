@@ -1,0 +1,150 @@
+{
+  "instrument_key": "stuttgart-ike-lp2-facility",
+  "name": "IKE radiation-comparison emissivity facility (induction-heated disc, evacuable chamber, Linearpyrometer LP2 and filtered thermal detector), Universität Stuttgart",
+  "institution": "Institute for Nuclear Technology and Energy Systems IKE, University of Stuttgart",
+  "city": "Stuttgart",
+  "country": "DE",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1016/j.measurement.2007.10.007",
+      "year": 2008,
+      "role": "application",
+      "is_new_apparatus": "reuse",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Neuer 1970, Wärme- und Stoffübertragung 4, 133–141 (method)",
+      "Neuer, Pohlmann, Schreiber 1998, COST510, EUR 17908 EN, pp. 67–80 (facility details)",
+      "Fischer, Neuer, Schreiber, Thomas 2002, TEMPMEKO 2001, pp. 801–806 (Linearpyrometer LP2)"
+    ]
+  },
+  "scope": {
+    "10.1016/j.measurement.2007.10.007": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "Si",
+        "other"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "not stated",
+      "page": null
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "Rolls-Royce high-emissivity paint HE6",
+        "Rolls-Royce high-emissivity paint HE23",
+        "on grit-blasted Nimonic 75 substrates"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "metrology"
+      ],
+      "page": 4
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "note": "Heating regime with times and overshoot given; the controller type is not named.",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "Results are curves only (Figs. 4-6); Table 1 is the uncertainty budget.",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 4.01,
+      "k": 1,
+      "relative": true,
+      "wavelength_um": 0.9,
+      "temperature_K": 1000,
+      "note": "Table 1, Uncertainty budget of the emissivity measurements; dominated by temperature and surface-temperature inhomogeneity.",
+      "page": 3
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "no",
+      "note": "The black body used for calibration and its emissivity are not described; traceability (PTB, via a tungsten ribbon lamp) is stated for the temperature measurement.",
+      "page": 2
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "nothing",
+      "note": "The paints are the subject of the paper (candidate emissivity references); no validation sample is measured.",
+      "page": null
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 4
+    },
+    "V10": {
+      "value": "air",
+      "page": 1
+    },
+    "V11": {
+      "largest_mm": 15,
+      "spot_mm": 5,
+      "shape": "disc",
+      "page": 3
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "band-integrated",
+      "page": 3
+    },
+    "V15": {
+      "value": "induction",
+      "page": 3
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.measurement.2007.10.007",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

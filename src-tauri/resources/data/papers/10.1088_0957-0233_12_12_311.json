@@ -22,16 +22,20 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "platinum resistance thermometer (in fluid)"
+      "platinum resistance thermometer (in fluid)",
+      "calculated (surface temperature derived from the fluid temperature by a one-dimensional heat-flow model)"
     ],
     "temperature_control_method": [
       "thermostatic fluid"
     ],
-    "temperature_range_K": null
+    "temperature_range_K": [
+      null,
+      373.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -52,8 +56,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "JP",
@@ -77,5 +90,67 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "tsukuba-nmij-ftir-ambient",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes the NMIJ blackbody-referenced FTIR emissometer near room temperature with its uncertainty budget."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "alumina ceramic (JFCC-Referceram), polished and roughened"
+      ],
+      "page": 6
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "platinum resistance thermometer (in fluid)"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

@@ -1,0 +1,145 @@
+{
+  "instrument_key": "honolulu-hawaii-environment-chamber",
+  "name": "University of Hawaii planetary environment chamber with scanning grating monochromator",
+  "institution": "Planetary Geosciences group, University of Hawaii (Hawaii Institute of Geophysics and Planetology)",
+  "city": "Honolulu",
+  "country": "US",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1029/96JE01089",
+      "year": 1996,
+      "role": "application",
+      "is_new_apparatus": "reuse",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Lucey, Domergue-Schmidt, Henderson and Jakosky 1993, Lunar Planet. Sci. XXIV, 911-912 (abstract)"
+    ]
+  },
+  "scope": {
+    "10.1029/96JE01089": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "not stated",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "particulate quartz (0-50 µm, bulk density 0.6 g/cm³)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "planetary"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "Scanning acquisition with 10 s integration per wavelength point is described; no acquisition or control software is named.",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "note": "Setpoint 500 K and stability ±0.5 K are given; the controller type is not.",
+      "page": 3
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "The spectra are given only as figures 3 and 4; no table of values.",
+      "page": null
+    },
+    "V05": {
+      "value": "qualitative discussion of sources",
+      "page": 4
+    },
+    "V06": {
+      "stated": "no",
+      "U": null,
+      "k": null,
+      "relative": null,
+      "wavelength_um": null,
+      "temperature_K": null,
+      "page": 4
+    },
+    "V07": {
+      "value": "two blackbodies (two-temperature method)",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "note": "The cold (77 K) reference is treated as a zero-flux reference; the hot reference temperature is estimated from a daily measurement of an Infrared Industries calibrated blackbody, and the result is an «effective emissivity» normalised to unity at the brightness-temperature maximum.",
+      "page": 3
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "literature",
+      "note": "No validation material: the quartz results themselves are compared with Logan et al. (1973).",
+      "page": 2
+    },
+    "V09": {
+      "value": "blacksur or enclosure approximation",
+      "page": 2
+    },
+    "V10": {
+      "value": "controlled or several",
+      "page": 3
+    },
+    "V11": {
+      "largest_mm": 20,
+      "spot_mm": null,
+      "shape": "disc",
+      "page": 3
+    },
+    "V12": {
+      "value": "university",
+      "note": "Authors at the University of Colorado and the University of Hawaii; the chamber is the University of Hawaii facility; NASA grant acknowledged.",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 2
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 1
+    }
+  },
+  "coding": {
+    "coded_on": "10.1029/96JE01089",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

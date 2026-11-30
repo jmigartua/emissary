@@ -26,18 +26,22 @@
       29.0
     ],
     "direction": "normal",
-    "temperature_measurement_method": [],
+    "temperature_measurement_method": [
+      "platinum resistance thermometer (class B, on the sample cup)",
+      "calculated (sample temperature set so that the emissivity is 1 at the Christiansen feature)"
+    ],
     "temperature_control_method": [
-      "electric heater"
+      "electric heater (high-temperature heater wire in the sample cup, with a temperature controller)",
+      "quartz-halogen lamp (75 W, solar source heating)"
     ],
     "temperature_range_K": [
-      360.0,
+      353.0,
       500.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -58,8 +62,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "GB",
@@ -107,5 +124,79 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "oxford-aopp-lunar-emission-chamber",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new FTIR emission chamber measuring thermal emission (emissivity) of solid samples under simulated lunar conditions."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "not stated",
+      "page": null
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "quartz, 0-30 µm grain size separate",
+        "anorthite, 0-25 µm separate"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "planetary"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 3,
+      "v1": [],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        360.0,
+        500.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

@@ -1,0 +1,147 @@
+{
+  "instrument_key": "xinxiang-hnu-hemispherical-rotating-path",
+  "name": "Henan Normal University hemispherical directional emissivity system (fixed sample, rotating optical path, Zolix Omni-lambda 3007i grating spectrometer, InGaAs, SR540 chopper and SR860 lock-in)",
+  "institution": "Henan Key Laboratory of Infrared Spectrum Measures and Applications, School of Physics, Henan Normal University",
+  "city": "Xinxiang",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1016/j.ijthermalsci.2025.110629",
+      "year": 2026,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Li, Yu, Zhang et al. 2021, Exp. Therm. Fluid Sci. 125, 110379 (the energy comparison method)",
+      "Chen, Liu, Liu et al. 2023, Infrared Phys. Technol. 128, 104505 (the method and the heater)"
+    ]
+  },
+  "scope": {
+    "10.1016/j.ijthermalsci.2025.110629": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "InGaAs"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "not stated",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "silicon carbide"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "note": "Thin: the PID controller is named only in the uncertainty section and the heater is described in ref. 37; no setpoints or stability figures beyond the 0.058 % contribution in table 2.",
+      "page": 4
+    },
+    "V03": {
+      "value": "on request",
+      "page": 7
+    },
+    "V04": {
+      "value": "none",
+      "note": "Results only as figures 4 to 6; the supplementary material is cited for the device's preparation (Fig. S3), not for data.",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "note": "Eight contributions (rotary stage, swing arm, thermocouple, PID, blackbody stability, detector SNR, detector nonlinearity, finite detection solid angle) combined in quadrature; no sensitivity coefficients are shown, the entries are already relative contributions.",
+      "page": 6
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 1.3,
+      "k": 1,
+      "relative": true,
+      "wavelength_um": "0.8 to 2.5",
+      "temperature_K": "673 to 1073",
+      "page": 6
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "note": "Energy comparison method: sample and blackbody at the same temperature, the surrounding radiance subtracted from both (equation 20).",
+      "page": 4
+    },
+    "V08": {
+      "value": "silicon carbide",
+      "compared_against": "literature",
+      "page": 5
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 4
+    },
+    "V10": {
+      "value": "not stated",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": null,
+      "shape": "not stated",
+      "page": null
+    },
+    "V12": {
+      "value": "university",
+      "note": "A second affiliation, Institute of Physics, Henan Academy of Sciences (Zhengzhou), is listed; the author line is an image in the markdown, so which authors carry it cannot be read. Coded university (the laboratory's home); «mixed» is possible.",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 4
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "note": "The heater's type is not described here (ref. 37); a heater with a thermocouple and a PID controller is read as an electric heater.",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.ijthermalsci.2025.110629",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

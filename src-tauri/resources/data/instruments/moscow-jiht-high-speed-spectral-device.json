@@ -1,0 +1,143 @@
+{
+  "instrument_key": "moscow-jiht-high-speed-spectral-device",
+  "name": "Institute of High Temperatures (USSR Academy of Sciences) high-speed automatic spectral emissivity device (induction-heated two-cavity graphite furnace)",
+  "institution": "Institute of High Temperatures, U.S.S.R. Academy of Sciences",
+  "city": "Moscow",
+  "country": "RU",
+  "lab_type": "research centre or agency",
+  "records": [
+    {
+      "id": "10.1016/0020-0891(79)90060-5",
+      "year": 1979,
+      "role": "application",
+      "is_new_apparatus": "reuse",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Dvurechensky, Petrov & Reznik 1977, Izmerit. Tekh. No 10, 55-57"
+    ]
+  },
+  "scope": {
+    "10.1016/0020-0891(79)90060-5": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "silica glass grade KI (anhydrous, electrically fused)",
+        "silica glass grade KSG (flame fused, 0.15 % OH)"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "A «high-speed automatic device» with «high-speed measuring and recording equipment»; nothing that integrates it is named (1979).",
+      "page": null
+    },
+    "V02": {
+      "value": "not described",
+      "page": null
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "tables in the paper",
+      "note": "Table 1 gives the derived absorption coefficient at 22 wavelengths and three temperatures; the emissivity itself is only in Figures 1 and 2.",
+      "page": 4
+    },
+    "V05": {
+      "value": "a single number",
+      "page": 2
+    },
+    "V06": {
+      "stated": "yes",
+      "U": null,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "2 to 5",
+      "temperature_K": "600 to 1700",
+      "note": "A «did not exceed» bound, not a combined uncertainty with a coverage factor; U left null.",
+      "page": 2
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "page": 2
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "literature",
+      "page": 5
+    },
+    "V09": {
+      "value": "mentioned, not quantified",
+      "page": 2
+    },
+    "V10": {
+      "value": "vacuum",
+      "page": 3
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": null,
+      "shape": "plate",
+      "page": 4
+    },
+    "V12": {
+      "value": "research centre or agency",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "induction",
+      "page": 2
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/0020-0891(79)90060-5",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

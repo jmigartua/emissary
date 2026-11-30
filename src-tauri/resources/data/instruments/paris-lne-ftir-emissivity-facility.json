@@ -1,0 +1,145 @@
+{
+  "instrument_key": "paris-lne-ftir-emissivity-facility",
+  "name": "LNE high-temperature directional spectral emissivity facility (Bruker Vertex 70, lamp image furnace, SiC-cavity and cold blackbodies)",
+  "institution": "Laboratoire National de Metrologie et d'Essais, Laboratoire Commun de Metrologie (LNE-LCM)",
+  "city": "Paris",
+  "country": "FR",
+  "lab_type": "national metrology institute",
+  "records": [
+    {
+      "id": "10.1007/s10765-013-1400-8",
+      "year": 2014,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Hameury 1998 (ref. 11, the earlier LNE 200-850 °C normal spectral emittance facility, whose measurement equation is reused)"
+    ]
+  },
+  "scope": {
+    "10.1007/s10765-013-1400-8": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "none reported (validation on tungsten and graphite in progress)",
+        "silicon carbide of the blackbody cavity (Fig. 2, measured earlier by LNE)"
+      ],
+      "page": 12
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "energy",
+        "nuclear"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "No acquisition or control software is named; the pyroreflectometer's measurements are said to be synchronized by a clock (hardware).",
+      "page": null
+    },
+    "V02": {
+      "value": "not described",
+      "page": null
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "a single number",
+      "note": "A design target only: the paper says the assessment of the measurement uncertainties is the next step.",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": null,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "0.8 to 10",
+      "temperature_K": "above 1073",
+      "note": "U is null because the 2 % is a target, not an evaluated uncertainty.",
+      "page": 4
+    },
+    "V07": {
+      "value": "modified two-temperature (one room-temperature reference)",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "yes",
+      "page": 4
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "unclear",
+      "page": 12
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 4
+    },
+    "V10": {
+      "value": "controlled or several",
+      "page": 6
+    },
+    "V11": {
+      "largest_mm": 25,
+      "spot_mm": null,
+      "shape": "disc",
+      "page": 4
+    },
+    "V12": {
+      "value": "national metrology institute",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 4
+    },
+    "V15": {
+      "value": "lamps or solar",
+      "page": 6
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/s10765-013-1400-8",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

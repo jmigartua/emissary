@@ -16,8 +16,8 @@
   },
   "instrument": {
     "detection_method": [
-      "custom radiometer",
-      "photodiode"
+      "two custom-fabricated radiometers (60 mm singlet lens, RG850 filter, 0.2 mm field aperture, 1 m object distance)",
+      "Si photodiode (Hamamatsu S1133-01)"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -26,12 +26,11 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "thermocouple",
-      "calculated",
-      "pyrometry on a cavity"
+      "two type K thermocouples (TC Direct 405-038 Class 1) embedded in the Inconel sample–blackbody assembly, monitoring only",
+      "the emissivity is the signal ratio of the two radiometers with sample and cavity in thermal equilibrium; no temperature enters the computation"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "split tube furnace (Carbolite HST 12/400)"
     ],
     "temperature_range_K": [
       973.0,
@@ -40,7 +39,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -61,8 +60,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "GB",
@@ -114,5 +126,84 @@
       "10.1016/j.measurement.2007.10.007",
       "10.1016/j.measurement.2016.04.006"
     ]
+  },
+  "instrument_key": "sheffield-eee-furnace-apparent-emissivity",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new radiometric instrument measuring apparent emissivity as the ratio of sample to integral blackbody cavity radiance."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "Si",
+        "photodiode"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "type 304 stainless steel (SS304), polished and oxidized"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "custom radiometer",
+        "photodiode"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 3,
+      "v1": [
+        "thermocouple",
+        "calculated",
+        "pyrometry on a cavity"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

@@ -14,21 +14,22 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR",
-      "Bomem DA3 (modified)"
+      "FTIR, modified Bomem DA3",
+      "filter radiometers (InSb 3700 nm, InGaAs 1550 nm, Si 900 nm, Si 650 nm) for the temperature scale and the sample temperature"
     ],
     "spectral": true,
     "spectral_range_um": [
       1.0,
       20.0
     ],
-    "direction": "normal",
+    "direction": "directional",
     "temperature_measurement_method": [
       "platinum resistance thermometer",
       "integrating sphere"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "electric heater (heater element on a nickel heat exchanger, 300 to 900 K, water-cooled base)",
+      "a heater approaching 1300 K and Cs/Na heat-pipe heaters being built"
     ],
     "temperature_range_K": [
       600.0,
@@ -37,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -58,8 +59,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 8 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "direction completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "US",
@@ -103,5 +117,86 @@
       "10.1063/1.4819635",
       "10.1088/1361-6501/ab5e9b"
     ]
+  },
+  "instrument_key": "gaithersburg-nist-ises",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes the NIST blackbody-referenced FTIR spectral emittance facility (Stage 1)."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT",
+        "InSb",
+        "InGaAs",
+        "Si"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "heat-pipe blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 8
+    },
+    "materials_measured": {
+      "value": [
+        "blackbody cavities (Na heat-pipe effective emissivity)",
+        "commercial flat-plate source (nominal 0.95)",
+        "oxidised Ni"
+      ],
+      "page": 10
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "materials processing",
+        "aerospace",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 8,
+      "v1": [
+        "FTIR",
+        "Bomem DA3 (modified)"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.direction": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": "normal",
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

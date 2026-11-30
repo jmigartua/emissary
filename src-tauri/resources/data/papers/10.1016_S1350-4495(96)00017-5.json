@@ -17,18 +17,21 @@
     ],
     "spectral": false,
     "spectral_range_um": null,
-    "direction": "normal",
+    "direction": "directional",
     "temperature_measurement_method": [
       "thermocouple"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "thermoelectric (Peltier) device fed by a 71 mHz sinusoidal current source: 0.5 °C peak-to-peak modulation about a 20 °C mean"
     ],
-    "temperature_range_K": null
+    "temperature_range_K": [
+      293.0,
+      293.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -49,8 +52,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "direction corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "FR",
@@ -74,5 +90,77 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "creteil-letief-periodic-radiometry",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a radiometric total-emissivity bench (pyroelectric detector, chopper, lock-in) that separates emitted and reflected flux by thermal modulation."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "pyroelectric"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "none",
+      "page": 1
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "black paint",
+        "duralumin plate",
+        "aluminum paint"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.direction": {
+      "verdict": "corrected",
+      "page": 5,
+      "v1": "normal",
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

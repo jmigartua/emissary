@@ -26,10 +26,13 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "pyrometer"
+      "thermocouple (bare B-type in a 1.2 mm hole, flat plate method)",
+      "Christiansen wavelength method (dielectric oxides)",
+      "pyrometer (Raytek Raynger 3i 1MSC monitoring behind the sample; IRCON 52-2024 for the sample in the tubular furnace)"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "combustion torch (acetylene/oxygen or propane/oxygen burner, controlled by the burner-to-sample distance)",
+      "electrically heated graphite tubular furnace (pyrometer-controlled)"
     ],
     "temperature_range_K": [
       1073.0,
@@ -38,7 +41,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -59,8 +62,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -123,5 +135,71 @@
       "10.3390/ma12071141",
       "10.3390/ma15010235"
     ]
+  },
+  "instrument_key": "nanjing-njust-vertex80-torch-furnace",
+  "scope": {
+    "value": "in scope",
+    "reason": "New high-temperature FTIR emissometer with two variable-temperature blackbodies."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 11
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 8
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 11
+    },
+    "materials_measured": {
+      "value": [
+        "SiC (pressure-sintered, 95 %)",
+        "graphite"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "energy"
+      ],
+      "page": 2
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "pyrometer"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

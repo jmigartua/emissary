@@ -18,15 +18,18 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR"
+      "FTIR",
+      "Bomem/Hartmann and Braun model 151, emission mode, two detectors (InGaAs and MCT)"
     ],
     "spectral": true,
     "spectral_range_um": [
       0.8,
       20.0
     ],
-    "direction": null,
-    "temperature_measurement_method": [],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "radiometric (Planck-function fit of the radiance divided by the measured emittance; the instrument used as a multicolor pyrometer)"
+    ],
     "temperature_control_method": [
       "multiple: torch",
       "lamps",
@@ -39,7 +42,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,8 +63,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "direction corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 7 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "US",
@@ -115,5 +131,82 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "east-hartford-afr-hemiellipsoid-ftir",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new bench-top FTIR emissometer measuring sample radiance and closure reflectance/transmittance at high temperature; the emittance itself comes by closure, which a human may wish to weigh."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "InGaAs",
+        "MCT"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "graphite G-96",
+        "heat-resistant black paint on copper",
+        "heat-resistant aluminized paint on copper",
+        "CuBe alloy",
+        "NiAl alloy on carbon steel",
+        "Haynes alloy 230"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "materials processing",
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "FTIR"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.direction": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 7,
+      "v1": [],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

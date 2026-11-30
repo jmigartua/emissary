@@ -1,0 +1,141 @@
+{
+  "instrument_key": "beijing-cimm-two-blackbody-ftir",
+  "name": "CIMM two-reference-blackbody FTIR emissivity device (three-parabolic-mirror optics, Na heat-pipe and water-bath blackbodies, sample furnace)",
+  "institution": "China Aviation, Changcheng Institute of Metrology and Measurement",
+  "city": "Beijing",
+  "country": "CN",
+  "lab_type": "industry",
+  "records": [
+    {
+      "id": "10.1007/s10765-015-1969-1",
+      "year": 2015,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1007/s10765-015-1969-1": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "MCT",
+        "DTGS"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "heat-pipe blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 1
+    },
+    "materials_measured": {
+      "value": [
+        "conductive silica film",
+        "SiC"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "named, open",
+      "note": "Only the RS232 interface between the temperature controller and the computer is named; no software or programming environment.",
+      "page": 5
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 5
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 7
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 4.2,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "8 to 14",
+      "temperature_K": "361 to 444 (88 to 171.1 °C)",
+      "page": 8
+    },
+    "V07": {
+      "value": "two blackbodies (two-temperature method)",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "page": 2
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "unclear",
+      "page": 7
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 2
+    },
+    "V10": {
+      "value": "not stated",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": null,
+      "shape": "not stated",
+      "page": 5
+    },
+    "V12": {
+      "value": "industry",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/s10765-015-1969-1",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

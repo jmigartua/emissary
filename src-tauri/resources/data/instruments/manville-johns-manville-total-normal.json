@@ -1,0 +1,152 @@
+{
+  "instrument_key": "manville-johns-manville-total-normal",
+  "name": "Johns-Manville total normal emissivity apparatus (radiometer, black-body and specimen chamber)",
+  "institution": "Johns-Manville Corporation Research Laboratories",
+  "city": "Manville",
+  "country": "US",
+  "lab_type": "industry",
+  "records": [
+    {
+      "id": "10.1063/1.1752284",
+      "year": 1937,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1063/1.1752284": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "thermopile"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "aluminium foil",
+        "lacquered aluminium foil",
+        "aluminium paint",
+        "asbestos cloth",
+        "asbestos paper",
+        "chromium plate on iron",
+        "buffed copper",
+        "black iron",
+        "black lacquer",
+        "spruce",
+        "cold-rolled steel",
+        "polished tin",
+        "walnut",
+        "galvanised iron"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "The electrical instruments are named (Leeds and Northrup potentiometer and galvanometer) but nothing integrates them; readings are manual.",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "tables in the paper",
+      "page": 8
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "note": "A 1937 error analysis, not a GUM budget by name: three sources (viewing the specimen, viewing the black-body, the specimen temperature), each quantified, combined by linear addition to outer limits.",
+      "page": 7
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.011,
+      "k": null,
+      "relative": false,
+      "wavelength_um": "total",
+      "temperature_K": "366 to 533 (200 to 500 °F)",
+      "page": 7
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "page": 5
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "literature",
+      "page": 1
+    },
+    "V09": {
+      "value": "blacksur or enclosure approximation",
+      "page": 5
+    },
+    "V10": {
+      "value": "air",
+      "page": 4
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": null,
+      "shape": "plate",
+      "page": 4
+    },
+    "V12": {
+      "value": "industry",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "total",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1063/1.1752284",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

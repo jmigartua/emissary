@@ -1,0 +1,141 @@
+{
+  "instrument_key": "xinxiang-hnu-low-temperature-t-form-ftir",
+  "name": "Henan Normal University low-temperature T-form FTIR emissivity apparatus (Bruker Vertex 70v, water-cooled double-layer chamber, WMS-HT100 blackbody)",
+  "institution": "Infrared Optoelectronic Science and Technology Key Laboratory of Henan Province, College of Physics and Materials Science, Henan Normal University (with the School of Optoelectronics, Beijing Institute of Technology)",
+  "city": "Xinxiang",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1016/j.ijheatmasstransfer.2017.06.133",
+      "year": 2017,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1016/j.ijheatmasstransfer.2017.06.133": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "high-purity (99 wt%) alumina"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "solar",
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "A motorised rotation stage switches the off-axis mirror; no software, bus or environment is named.",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "The emissivity spectra are only in Figure 7; Table 2 is the uncertainty budget, whose header carries nine emissivity values.",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 6
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 5.1,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "5 to 20",
+      "temperature_K": "323 to 373",
+      "note": "No coverage factor is stated; «combined» suggests k = 1.",
+      "page": 7
+    },
+    "V07": {
+      "value": "regression over several temperatures",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "page": 5
+    },
+    "V08": {
+      "value": "alumina or other ceramic",
+      "compared_against": "literature",
+      "page": 6
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 3
+    },
+    "V10": {
+      "value": "air",
+      "page": 4
+    },
+    "V11": {
+      "largest_mm": 20,
+      "spot_mm": null,
+      "shape": "disc",
+      "page": 5
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 2
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.ijheatmasstransfer.2017.06.133",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

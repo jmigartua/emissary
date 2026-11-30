@@ -32,16 +32,16 @@
       "bichromatic pyrometry or “pyroreflectometry”"
     ],
     "temperature_control_method": [
-      "halogen lamps"
+      "lamp image furnace: seven 400 W halogen lamps focused on the rear face of the specimen by ellipsoidal mirrors"
     ],
     "temperature_range_K": [
       null,
-      1723.0
+      1773.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -62,8 +62,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 6 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "FR",
@@ -133,5 +142,73 @@
     "cited_by": [
       "10.1063/1.5116425"
     ]
+  },
+  "instrument_key": "paris-lne-ftir-emissivity-facility",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new national-laboratory FTIR spectral emissivity facility with blackbody references (no results yet)."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "none reported (validation on tungsten and graphite in progress)",
+        "silicon carbide of the blackbody cavity (Fig. 2, measured earlier by LNE)"
+      ],
+      "page": 12
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "energy",
+        "nuclear"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 6,
+      "v1": [
+        "halogen lamps"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": [
+        null,
+        1723.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

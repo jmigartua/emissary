@@ -25,19 +25,20 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "calculated"
+      "pyrometer with its emissivity set to 1, reading the radiance temperatures T0–T3 before, during and after the occlusion",
+      "sample surface temperature change ΔT solved together with the emissivity from equations (5)–(7)"
     ],
     "temperature_control_method": [
       "electric heater"
     ],
     "temperature_range_K": [
-      893.0,
-      1093.0
+      773.0,
+      1473.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -58,8 +59,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K completed from the paper's text, p. 2 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -107,5 +117,71 @@
     "cited_by": [
       "10.1023/B:IJOT.0000028479.90667.8a"
     ]
+  },
+  "instrument_key": "shenyang-neu-occlusion-tube-integral-blackbody",
+  "scope": {
+    "value": "in scope",
+    "reason": "New integral-blackbody radiometric emissometer with a pyrometer and occlusion tube."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "oxidized Inconel 600 alloy"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "materials processing",
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        893.0,
+        1093.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

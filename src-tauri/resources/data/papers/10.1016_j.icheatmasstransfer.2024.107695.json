@@ -38,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,7 +60,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -116,5 +117,10 @@
       "10.1016/j.expthermflusci.2019.110017"
     ],
     "cited_by": []
+  },
+  "instrument_key": "shanghai-ecust-micro-infrared-particle",
+  "scope": {
+    "value": "marginal",
+    "reason": "Not coded (no text); the title describes infrared thermometry of reacting millimetre particles, a thermometry method rather than an emissometer."
   }
 }

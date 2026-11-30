@@ -1,0 +1,157 @@
+{
+  "instrument_key": "washington-nbs-maki-spectroradiometer",
+  "name": "NBS normal spectral emissivity spectroradiometer (NaCl prism, thermocouple detector, blackbody and Joule-heated strip side by side; equal-radiance method from 1962)",
+  "institution": "National Bureau of Standards",
+  "city": "Washington",
+  "country": "US",
+  "lab_type": "national metrology institute",
+  "records": [
+    {
+      "id": "noid-maki1960emissivity",
+      "year": 1960,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    },
+    {
+      "id": "noid-maki1960normalspectralemissivityinfrared",
+      "year": 1960,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": false
+    },
+    {
+      "id": "noid-maki1962emissivitiesmetalsir",
+      "year": 1962,
+      "role": "upgrade",
+      "is_new_apparatus": "upgrade",
+      "coded_on": false
+    }
+  ],
+  "lineage": {
+    "state": "probable",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "noid-maki1960emissivity": "in scope",
+    "noid-maki1960normalspectralemissivityinfrared": "in scope",
+    "noid-maki1962emissivitiesmetalsir": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "thermopile"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "platinum (commercial grade, annealed strip)",
+        "oxidized Inconel"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "No software; readings by manual temperature regulation and an amplifier output.",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "note": "Both the blackbody furnace and the strip current are regulated by hand; a stability figure is given but no controller.",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "tables in the paper",
+      "page": 2
+    },
+    "V05": {
+      "value": "qualitative discussion of sources",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 3,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "1.5 to 15",
+      "temperature_K": "780 to 1400",
+      "note": "An estimated accuracy, not a combined uncertainty with a coverage factor; U records the high-emittance figure, 5 percent applies to low-emittance specimens (platinum).",
+      "page": 4
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "unclear",
+      "reference_emissivity_stated": "yes",
+      "page": 2
+    },
+    "V08": {
+      "value": "platinum or Pt-10Rh",
+      "compared_against": "literature",
+      "page": 3
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 2
+    },
+    "V10": {
+      "value": "air",
+      "page": 2
+    },
+    "V11": {
+      "largest_mm": 216,
+      "spot_mm": 9.5,
+      "shape": "strip",
+      "page": 2
+    },
+    "V12": {
+      "value": "national metrology institute",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "Joule (current through the sample)",
+      "page": 1
+    }
+  },
+  "coding": {
+    "coded_on": "noid-maki1960emissivity",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

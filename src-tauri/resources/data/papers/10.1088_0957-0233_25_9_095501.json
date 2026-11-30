@@ -26,21 +26,20 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "infrared camera (FLIR A320)"
+      "calibrated infrared camera (FLIR A320, 7.5–13 µm, 20° off normal) viewing a reference coating of known effective emissivity",
+      "Christiansen wavelength combined with a bare K-type thermocouple welded at the coating/substrate interface (or with the camera)"
     ],
     "temperature_control_method": [
-      "A fiber laser (Jenoptik",
-      "maximum power 400 W",
-      "wavelength 1070 nm) with a scanning head (Scanlab HurryScan20)"
+      "fiber laser (Jenoptik, maximum power 400 W, wavelength 1070 nm) with a scanning head (Scanlab HurryScan20) heating the rear of the sample"
     ],
     "temperature_range_K": [
       550.0,
-      1473.0
+      1250.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -61,8 +60,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CZ",
@@ -125,5 +137,82 @@
       "10.3390/ma12071141",
       "scopus_77957053134"
     ]
+  },
+  "instrument_key": "pilsen-ntc-laser-heated-device",
+  "scope": {
+    "value": "in scope",
+    "reason": "New laser-heated FTIR emissometer for coatings with a blackbody reference."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "DupliColor 800 °C coating on refractory steel"
+      ],
+      "page": 6
+    },
+    "domain": {
+      "value": [
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": [
+        "infrared camera (FLIR A320)"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": [
+        "A fiber laser (Jenoptik",
+        "maximum power 400 W",
+        "wavelength 1070 nm) with a scanning head (Scanlab HurryScan20)"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": [
+        550.0,
+        1473.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

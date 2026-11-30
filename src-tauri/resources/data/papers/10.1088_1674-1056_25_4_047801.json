@@ -25,8 +25,7 @@
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "thermocouple",
-      "calculated"
+      "thermocouple of the furnace temperature-control system (shown only as a label in Fig. 1); no method for the sample temperature is described and nothing is calculated"
     ],
     "temperature_control_method": [
       "electric furnace"
@@ -38,7 +37,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -59,8 +58,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -108,5 +112,62 @@
       "10.1007/s10765-011-0986-y",
       "10.1016/j.applthermaleng.2009.12.005"
     ]
+  },
+  "instrument_key": "harbin-hit-semitransparent-ftir6100",
+  "scope": {
+    "value": "in scope",
+    "reason": "FTIR emission measurement against a reference blackbody for semitransparent solids, followed by an inversion for directional values."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 5
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "infrared-grade sapphire (15 mm × 1.0 mm, 975 K)",
+        "sapphire wafer (50 mm × 0.4 mm, 773 K)"
+      ],
+      "page": 9
+    },
+    "domain": {
+      "value": [
+        "solar",
+        "aerospace"
+      ],
+      "page": 2
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": [
+        "thermocouple",
+        "calculated"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

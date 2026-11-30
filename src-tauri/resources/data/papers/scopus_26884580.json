@@ -24,8 +24,7 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "Thermocouple",
-      "calculated"
+      "calculated (two-color pyrometer technique on the emission spectrum; multiphonon-edge fit at high temperature); the Type-S thermocouples sit on the holder legs to detect beam misalignment, not to read the sample"
     ],
     "temperature_control_method": [
       "laser"
@@ -37,7 +36,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -54,13 +53,78 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 6 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "citations": {
     "total": 22,
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "laurel-apl-laser-emissometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes the APL CO2-laser vacuum FTS emissometer with a 1273 K blackbody reference and reports oxide emissivities."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "not stated",
+      "page": null
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 1
+    },
+    "materials_measured": {
+      "value": [
+        "sapphire (UV-grade and IR-grade, o-ray)",
+        "yttria",
+        "spinel",
+        "aluminum oxynitride (ALON)",
+        "fused silica"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "fundamental"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 6,
+      "v1": [
+        "Thermocouple",
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

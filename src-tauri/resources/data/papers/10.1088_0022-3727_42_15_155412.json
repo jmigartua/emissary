@@ -13,8 +13,9 @@
   },
   "instrument": {
     "detection_method": [
-      "Grating spectrometer",
-      "SpectraPro-300i"
+      "grating spectrograph SpectraPro-300i (optical multichannel analyzer, 300 mm focal length, triple-grating turret)",
+      "CCD detector",
+      "optical fibre feed"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -36,7 +37,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -57,8 +58,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "US",
@@ -84,5 +90,63 @@
     "cited_by": [
       "10.1016/j.ijheatmasstransfer.2004.10.003"
     ]
+  },
+  "instrument_key": "orlando-ucf-box-furnace-oma",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a box-furnace emission-spectroscopy emissometer with an in-furnace SiC blackbody and reports TBC emissivity."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "other"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "free-standing YSZ TBC (ZrO2-8 wt% Y2O3, plasma sprayed)",
+        "YSZ TBC on Inconel 718 without bond coat",
+        "YSZ TBC on Inconel 718 with NiCoCrAlY bond coat",
+        "Ni-based superalloy Inconel 718"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "energy"
+      ],
+      "page": 2
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "Grating spectrometer",
+        "SpectraPro-300i"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

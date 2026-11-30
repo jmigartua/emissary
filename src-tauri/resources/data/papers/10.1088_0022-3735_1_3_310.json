@@ -12,12 +12,10 @@
   },
   "instrument": {
     "detection_method": [
-      "Monochromator with photomultipliet (RCA IP21",
-      "0",
-      "35-0",
-      "63 microns)",
-      "thermocouple (0",
-      "63-6 microns)"
+      "prism monochromator Perkin Elmer 12C with a CaF2 prism",
+      "photomultiplier RCA 1P21 (0.35-0.63 µm)",
+      "thermocouple (0.63-6.0 µm)",
+      "rotating plane mirror alternating sample and black-body beams"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -31,11 +29,14 @@
     "temperature_control_method": [
       "Electron-beam heating"
     ],
-    "temperature_range_K": null
+    "temperature_range_K": [
+      2000.0,
+      3000.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -56,8 +57,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -75,5 +85,74 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "pittsburgh-westinghouse-spectral-emissivity",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new normal and off-normal spectral emissometer with an integral black-body hole and a prism monochromator."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "photomultiplier",
+        "thermopile"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "tungsten single crystal",
+        "polycrystalline tungsten (smooth and sandblasted, r.m.s. roughness 0.38-1.14 µm)"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "other"
+      ],
+      "page": 2
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "Monochromator with photomultipliet (RCA IP21",
+        "0",
+        "35-0",
+        "63 microns)",
+        "thermocouple (0",
+        "63-6 microns)"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

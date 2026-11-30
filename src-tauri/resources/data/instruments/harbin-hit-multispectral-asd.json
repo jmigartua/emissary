@@ -1,0 +1,146 @@
+{
+  "instrument_key": "harbin-hit-multispectral-asd",
+  "name": "HIT multispectral radiometry system (ASD spectrometer, Si-Mo back-cavity and CO2 laser heating)",
+  "institution": "Key Laboratory of Aerospace Thermophysics of MIIT, School of Energy Science and Engineering, Harbin Institution of Technology",
+  "city": "Harbin",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1016/j.infrared.2023.105060",
+      "year": 2024,
+      "role": "application",
+      "is_new_apparatus": "unclear",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Li, Xia, Sun, Chen, Wang 2023, Exp. Therm. Fluid Sci. 148, 110966 (ref. 50)"
+    ]
+  },
+  "scope": {
+    "10.1016/j.infrared.2023.105060": "marginal"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 9
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "graphite",
+        "graphite-carbon fiber composite"
+      ],
+      "page": 11
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 11
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "The group's own inversion code (genetic algorithm, fitness function Eq. 10) is described; the controller runs a built-in program and the spectrometer software deducts the background, neither named.",
+      "page": 5
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 3
+    },
+    "V03": {
+      "value": "none",
+      "page": 12
+    },
+    "V04": {
+      "value": "none",
+      "note": "Emissivity results only as figures (Fig. 11); Tables 4 to 7 hold parameters and uncertainties.",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 12
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 4.75,
+      "k": 1,
+      "relative": true,
+      "wavelength_um": 1.3,
+      "temperature_K": 1473,
+      "note": "A combined standard uncertainty, so k = 1 by definition; no coverage factor is written.",
+      "page": 12
+    },
+    "V07": {
+      "value": "other",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "note": "No blackbody: the spectrometer response comes from a xenon source and a spectral irradiance reference lamp, and emissivity and temperature are inverted together from spectra at three close temperatures.",
+      "page": 9
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "literature",
+      "note": "Graphite is the validation material, compared with published data of NIM, IKE, PTB and HAI.",
+      "page": 11
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 3
+    },
+    "V10": {
+      "value": "inert gas",
+      "note": "The chamber also has a vacuum pump and an inert gas cylinder.",
+      "page": 11
+    },
+    "V11": {
+      "largest_mm": 30,
+      "spot_mm": 20,
+      "shape": "disc",
+      "page": 3
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "other or several",
+      "page": 3
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.infrared.2023.105060",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

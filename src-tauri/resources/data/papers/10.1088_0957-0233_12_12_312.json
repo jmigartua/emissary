@@ -13,7 +13,7 @@
   },
   "instrument": {
     "detection_method": [
-      "spectrophotometer grating-dispersion-type"
+      "grating-dispersion-type spectrograph: four Czerny-Turner grating spectrometers with linear detector arrays (Si 35, Ge 16, InSb 32 and HgCdTe 16 elements), scanned electronically"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -22,16 +22,19 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "thermocouple"
+      "JIS-K thermocouple of 0.1 mm diameter welded on the specimen surface"
     ],
     "temperature_control_method": [
       "electric heater"
     ],
-    "temperature_range_K": null
+    "temperature_range_K": [
+      null,
+      1100.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -52,8 +55,25 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "direction completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "JP",
@@ -77,5 +97,90 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "kyoto-kyoto-spectrophotometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new spectrophotometer that measures emission (and reflection) of heated real surfaces from 0.30 to 11 um."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "Si",
+        "photodiode",
+        "InSb",
+        "MCT"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "nickel polycrystalline plate (99.99 %, oxidising in air at 1100 K)",
+        "thymol-blue solution (transmittance demonstration)"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "fundamental",
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "spectrophotometer grating-dispersion-type"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.direction": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": "normal",
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 5,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 5,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

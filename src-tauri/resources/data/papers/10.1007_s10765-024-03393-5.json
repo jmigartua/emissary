@@ -17,8 +17,8 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR",
-      "Bruker Invenio R"
+      "FTIR Bruker INVENIO R",
+      "DLaTGS, liquid-nitrogen-cooled MCT and liquid-nitrogen-cooled InSb detectors"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -27,7 +27,8 @@
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "thermocouple"
+      "standardized type S thermocouple with ice-water reference (high-temperature heater, 400 to 1000 °C, inserted about 70 mm into the heater)",
+      "platinum resistance thermometer (medium-temperature heater, 50 to 450 °C)"
     ],
     "temperature_control_method": [
       "electric heater"
@@ -39,7 +40,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,8 +61,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -122,5 +132,74 @@
       "10.1016/j.ijheatmasstransfer.2017.06.133",
       "10.3390/app142210369"
     ]
+  },
+  "instrument_key": "beijing-nim-dsema-invenio",
+  "scope": {
+    "value": "in scope",
+    "reason": "New directional FTIR emissometer with three cavity blackbodies."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS",
+        "MCT",
+        "InSb"
+      ],
+      "page": 7
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "SiC (30 mm × 30 mm × 2.2 mm)"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "aerospace",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "FTIR",
+        "Bruker Invenio R"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 5,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

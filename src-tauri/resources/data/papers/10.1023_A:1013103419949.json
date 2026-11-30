@@ -1,0 +1,142 @@
+{
+  "id": "10.1023/A:1013103419949",
+  "bibliographic": {
+    "doi": "10.1023/A:1013103419949",
+    "scopus_id": "10844253966",
+    "title": "A simple high-sensitivity radiometer in the infrared for measurements of the directional total emissivity of opaque materials at near-ambient temperatures",
+    "authors": [
+      "A. Pantinakis",
+      "N. Kortsalioudakis"
+    ],
+    "year": 2001,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "thermopile",
+      "EG&G Heimann Opto-\nElectronics Type TPS434"
+    ],
+    "spectral": false,
+    "spectral_range_um": null,
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      323.0,
+      323.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-11-30",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+      }
+    ],
+    "schema_version": "2.0.0"
+  },
+  "location": {
+    "corresponding_country": "GR",
+    "affiliations": [
+      {
+        "name": "Technical University of Crete",
+        "country": "GR",
+        "city": "Chania",
+        "author_position": "first"
+      },
+      {
+        "name": "Technical University of Crete",
+        "country": "GR",
+        "city": "Chania",
+        "author_position": "last"
+      }
+    ]
+  },
+  "citations": {
+    "total": 12,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1016/j.ijheatmasstransfer.2012.02.055",
+      "10.1063/1.2393157"
+    ],
+    "cited_by": [
+      "10.1063/1.5116425"
+    ]
+  },
+  "instrument_key": "chania-tuc-thermopile-radiometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "New thermopile radiometer for directional total emissivity comparing the sample with a black-painted reference at the same temperature."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "thermopile"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "clear float glass",
+        "mat enamel black paint on float glass (reference)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "energy",
+        "solar"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_range_K": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
+  }
+}

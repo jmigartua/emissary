@@ -16,8 +16,11 @@
       "infrared camera",
       "FLIR"
     ],
-    "spectral": null,
-    "spectral_range_um": null,
+    "spectral": false,
+    "spectral_range_um": [
+      7.5,
+      13.0
+    ],
     "direction": "normal",
     "temperature_measurement_method": [
       "platinum resistance thermometer"
@@ -32,7 +35,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -53,8 +56,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "location corrected: Boulder (NIST) (v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "US",
@@ -62,7 +78,7 @@
       {
         "name": "National Institute of Standards and Technology",
         "country": "US",
-        "city": "Gaithersburg",
+        "city": "Boulder",
         "author_position": "corresponding"
       },
       {
@@ -78,5 +94,71 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "boulder-nist-ir-camera",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a camera-based radiometric emissivity method with a blackbody reference and a full uncertainty budget."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "cryogenically compatible epoxy microwave absorber loaded with carbonyl iron powder at 0, 5, 10, 20, 30 and 50 % tap volume"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.spectral": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.spectral_range_um": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "location": {
+      "verdict": "corrected",
+      "v1": "Gaithersburg",
+      "note": "Boulder (NIST)",
+      "source": "lineage review, 30 Nov 2026"
+    }
   }
 }

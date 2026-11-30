@@ -1,0 +1,5306 @@
+{
+ "version": "2.0.0",
+ "from": "1.0.0",
+ "fields": [
+  {
+   "record": "10.1103/PhysRev.10.377",
+   "field": "temperature_measurement_method",
+   "text": [
+    "optical pyrometer sighting the black radiation of a hole in the tubular filament (the hole's brightness temperature taken as the true temperature), standardized at the palladium point with a standard lamp and calibrated sectored disks"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 3,
+   "v1": [
+    "pyrometer"
+   ],
+   "v2": [
+    "optical pyrometer sighting the black radiation of a hole in the tubular filament (the hole's brightness temperature taken as the true temperature), standardized at the palladium point with a standard lamp and calibrated sectored disks"
+   ]
+  },
+  {
+   "record": "10.1103/PhysRev.10.377",
+   "field": "temperature_range_K",
+   "text": [
+    null,
+    3200.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 19,
+   "v1": null,
+   "v2": [
+    null,
+    3200.0
+   ]
+  },
+  {
+   "record": "10.1103/PhysRev.50.735",
+   "field": "temperature_range_K",
+   "text": [
+    1200.0,
+    2200.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    1200.0,
+    2100.0
+   ],
+   "v2": [
+    1200.0,
+    2200.0
+   ]
+  },
+  {
+   "record": "10.1063/1.1752284",
+   "field": "temperature_control_method",
+   "text": [
+    "electric heater (air circulated by a fan through electrical heaters and around the specimen)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [],
+   "v2": [
+    "electric heater (air circulated by a fan through electrical heaters and around the specimen)"
+   ]
+  },
+  {
+   "record": "10.1016/s0031-8914(54)80182-0",
+   "field": "detection_method",
+   "text": [
+    "monochromators (N.V. Kipp en Zonen: quartz and glass double monochromators after van Cittert, Moll mirror spectrometer)",
+    "photomultiplier RCA 1P-28 (0.23–0.7 µm)",
+    "Cs phototube (0.7–1.2 µm)",
+    "PbS cell, British Thomson-Houston type M (1.2–2.7 µm)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 18,
+   "v1": [
+    "monochromators"
+   ],
+   "v2": [
+    "monochromators (N.V. Kipp en Zonen: quartz and glass double monochromators after van Cittert, Moll mirror spectrometer)",
+    "photomultiplier RCA 1P-28 (0.23–0.7 µm)",
+    "Cs phototube (0.7–1.2 µm)",
+    "PbS cell, British Thomson-Houston type M (1.2–2.7 µm)"
+   ]
+  },
+  {
+   "record": "noid-maki1960emissivity",
+   "field": "detection_method",
+   "text": [
+    "single-beam monochromator with a sodium chloride prism and a thermocouple detector, modified for this work (maker and model not stated in the text)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    "Scanning spectrometer",
+    "Perkin-Elmer Model 13"
+   ],
+   "v2": [
+    "single-beam monochromator with a sodium chloride prism and a thermocouple detector, modified for this work (maker and model not stated in the text)"
+   ]
+  },
+  {
+   "record": "noid-maki1960emissivity",
+   "field": "spectral_range_um",
+   "text": [
+    1.5,
+    15.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    1.0,
+    15.0
+   ],
+   "v2": [
+    1.5,
+    15.0
+   ]
+  },
+  {
+   "record": "noid-maki1960emissivity",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple (platinum versus platinum-10 percent rhodium, 5 mil wire welded to the back of the strip behind the viewed area)",
+    "optical pyrometer (to check the temperature gradient over the viewed surface)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "thermocouple (platinum versus platinum-10 percent rhodium, 5 mil wire welded to the back of the strip behind the viewed area)",
+    "optical pyrometer (to check the temperature gradient over the viewed surface)"
+   ]
+  },
+  {
+   "record": "noid-maki1960emissivity",
+   "field": "temperature_range_K",
+   "text": [
+    780.0,
+    1400.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 3,
+   "v1": [
+    800.0,
+    1400.0
+   ],
+   "v2": [
+    780.0,
+    1400.0
+   ]
+  },
+  {
+   "record": "noid-maki1960normalspectralemissivityinfrared",
+   "field": "detection_method",
+   "text": [
+    "single-beam monochromator (infrared spectrometer) with a sodium chloride prism and a thermocouple detector, beam chopped at 10 cps, ten-cycle thermocouple amplifier; bandwidth about 0.15 µm"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    "Scanning spectrometer"
+   ],
+   "v2": [
+    "single-beam monochromator (infrared spectrometer) with a sodium chloride prism and a thermocouple detector, beam chopped at 10 cps, ten-cycle thermocouple amplifier; bandwidth about 0.15 µm"
+   ]
+  },
+  {
+   "record": "noid-maki1962emissivitiesmetalsir",
+   "field": "detection_method",
+   "text": [
+    "infrared prism spectroradiometer (sodium chloride prism, double pass) with a thermocouple detector"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    "Scanning spectrometer"
+   ],
+   "v2": [
+    "infrared prism spectroradiometer (sodium chloride prism, double pass) with a thermocouple detector"
+   ]
+  },
+  {
+   "record": "noid-maki1962emissivitiesmetalsir",
+   "field": "spectral_range_um",
+   "text": [
+    1.0,
+    13.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    2.0,
+    14.0
+   ],
+   "v2": [
+    1.0,
+    13.0
+   ]
+  },
+  {
+   "record": "noid-maki1962emissivitiesmetalsir",
+   "field": "temperature_range_K",
+   "text": [
+    550.0,
+    1000.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    550.0,
+    1000.0
+   ]
+  },
+  {
+   "record": "noid-clark1966rotatingcylinderemittance",
+   "field": "detection_method",
+   "text": [
+    "double-beam infrared prism spectrophotometer (sodium chloride prism, 10 Hz mirror chopper, optical-null attenuator comb, vacuum thermocouple detector)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 7,
+   "v1": [
+    "Scanning spectrometer"
+   ],
+   "v2": [
+    "double-beam infrared prism spectrophotometer (sodium chloride prism, 10 Hz mirror chopper, optical-null attenuator comb, vacuum thermocouple detector)"
+   ]
+  },
+  {
+   "record": "noid-clark1966rotatingcylinderemittance",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple (Pt:Pt-10Rh, calibrated by the NBS Temperature Physics Laboratory, in the centre of the specimen cavity)",
+    "micro-optical pyrometer (blackbody optical temperature for positioning the thermocouple; axial gradients of the specimen)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "thermocouple (Pt:Pt-10Rh, calibrated by the NBS Temperature Physics Laboratory, in the centre of the specimen cavity)",
+    "micro-optical pyrometer (blackbody optical temperature for positioning the thermocouple; axial gradients of the specimen)"
+   ]
+  },
+  {
+   "record": "10.1088/0022-3735/1/3/310",
+   "field": "detection_method",
+   "text": [
+    "prism monochromator Perkin Elmer 12C with a CaF2 prism",
+    "photomultiplier RCA 1P21 (0.35-0.63 µm)",
+    "thermocouple (0.63-6.0 µm)",
+    "rotating plane mirror alternating sample and black-body beams"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 3,
+   "v1": [
+    "Monochromator with photomultipliet (RCA IP21",
+    "0",
+    "35-0",
+    "63 microns)",
+    "thermocouple (0",
+    "63-6 microns)"
+   ],
+   "v2": [
+    "prism monochromator Perkin Elmer 12C with a CaF2 prism",
+    "photomultiplier RCA 1P21 (0.35-0.63 µm)",
+    "thermocouple (0.63-6.0 µm)",
+    "rotating plane mirror alternating sample and black-body beams"
+   ]
+  },
+  {
+   "record": "10.1088/0022-3735/1/3/310",
+   "field": "temperature_range_K",
+   "text": [
+    2000.0,
+    3000.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": null,
+   "v2": [
+    2000.0,
+    3000.0
+   ]
+  },
+  {
+   "record": "10.1007/BF01443671",
+   "field": "detection_method",
+   "text": [
+    "thermopile (compensated vacuum thermopile, Hilger & Watts, used as the broadband total-radiation detector); the photoelectric spectral pyrometer measures only the bore temperature; no «LP2» appears in the text"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 11,
+   "v1": [
+    "pyrometer LP2"
+   ],
+   "v2": [
+    "thermopile (compensated vacuum thermopile, Hilger & Watts, used as the broadband total-radiation detector); the photoelectric spectral pyrometer measures only the bore temperature; no «LP2» appears in the text"
+   ]
+  },
+  {
+   "record": "10.1007/BF01443671",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": true,
+   "v2": false
+  },
+  {
+   "record": "10.1007/BF01443671",
+   "field": "spectral_range_um",
+   "text": "none (total emittance; the window and detector chain is non-selective from 0.2 to 10 µm, which is not a measurement range)",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    0.5,
+    8.3
+   ],
+   "v2": null
+  },
+  {
+   "record": "10.1016/0020-0891(79)90060-5",
+   "field": "direction",
+   "text": "normal",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": "normal"
+  },
+  {
+   "record": "10.1016/0020-0891(79)90060-5",
+   "field": "temperature_measurement_method",
+   "text": [
+    "infrared pyrometer operating at 4.8-5.6 µm (steady state); no Christiansen-wavelength method in the text"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "pyrometer",
+    "christiansen"
+   ],
+   "v2": [
+    "infrared pyrometer operating at 4.8-5.6 µm (steady state); no Christiansen-wavelength method in the text"
+   ]
+  },
+  {
+   "record": "10.1016/0020-0891(79)90060-5",
+   "field": "temperature_range_K",
+   "text": [
+    600.0,
+    1700.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    600.0,
+    1700.0
+   ]
+  },
+  {
+   "record": "10.2514/3.50929",
+   "field": "detection_method",
+   "text": [
+    "Hg-Cd-Te detector (Infrared Associates, liquid-nitrogen cooled) with a Perkin-Elmer Model 98 sodium chloride prism monochromator"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "Hg-Cd-Te detector with monochromator"
+   ],
+   "v2": [
+    "Hg-Cd-Te detector (Infrared Associates, liquid-nitrogen cooled) with a Perkin-Elmer Model 98 sodium chloride prism monochromator"
+   ]
+  },
+  {
+   "record": "10.2514/3.50929",
+   "field": "temperature_measurement_method",
+   "text": [
+    "optical pyrometer (Pyro Automatic Optical Pyrometer, radiation thermometer at 0.65 µm sighting the heating tube and its cavity)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "pyrometer"
+   ],
+   "v2": [
+    "optical pyrometer (Pyro Automatic Optical Pyrometer, radiation thermometer at 0.65 µm sighting the heating tube and its cavity)"
+   ]
+  },
+  {
+   "record": "10.2514/3.50929",
+   "field": "temperature_control_method",
+   "text": [
+    "direct current through a thin-walled metallic heating tube (regulated dc power supplies)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [],
+   "v2": [
+    "direct current through a thin-walled metallic heating tube (regulated dc power supplies)"
+   ]
+  },
+  {
+   "record": "10.2514/3.50929",
+   "field": "temperature_range_K",
+   "text": [
+    1300.0,
+    3100.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    1300.0,
+    3100.0
+   ]
+  },
+  {
+   "record": "10.1088/0022-3727/20/9/002",
+   "field": "detection_method",
+   "text": [
+    "Golay cell",
+    "Cathodeon IR-50"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "Golay cell"
+   ],
+   "v2": [
+    "Golay cell",
+    "Cathodeon IR-50"
+   ]
+  },
+  {
+   "record": "10.1088/0022-3727/20/9/002",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple (matched calibrated type K, clamped to the sample surface)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "Thermocouple",
+    "calculated"
+   ],
+   "v2": [
+    "thermocouple (matched calibrated type K, clamped to the sample surface)"
+   ]
+  },
+  {
+   "record": "10.1088/0022-3727/20/9/002",
+   "field": "temperature_control_method",
+   "text": [
+    "electric heater (heaters in a copper sample heater block, driven by a Comark 6400 microprocessor thermometer)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "electic heater"
+   ],
+   "v2": [
+    "electric heater (heaters in a copper sample heater block, driven by a Comark 6400 microprocessor thermometer)"
+   ]
+  },
+  {
+   "record": "10.1063/1.1141538",
+   "field": "temperature_measurement_method",
+   "text": [
+    "calculated (radiance / emittance from reflectance closure matched to Planck curves)",
+    "christiansen",
+    "surface-bonded thermocouple (validation)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "calculated",
+    "christiansen"
+   ],
+   "v2": [
+    "calculated (radiance / emittance from reflectance closure matched to Planck curves)",
+    "christiansen",
+    "surface-bonded thermocouple (validation)"
+   ]
+  },
+  {
+   "record": "10.1007/BF01589994",
+   "field": "direction",
+   "text": "normal (the results); the angle dependence can be measured by turning the probe",
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": "normal",
+   "v2": "normal"
+  },
+  {
+   "record": "10.1007/BF01589994",
+   "field": "temperature_range_K",
+   "text": [
+    700.0,
+    2073.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    null,
+    2073.0
+   ],
+   "v2": [
+    700.0,
+    2073.0
+   ]
+  },
+  {
+   "record": "scopus_26884580",
+   "field": "temperature_measurement_method",
+   "text": [
+    "calculated (two-color pyrometer technique on the emission spectrum; multiphonon-edge fit at high temperature); the Type-S thermocouples sit on the holder legs to detect beam misalignment, not to read the sample"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 6,
+   "v1": [
+    "Thermocouple",
+    "calculated"
+   ],
+   "v2": [
+    "calculated (two-color pyrometer technique on the emission spectrum; multiphonon-edge fit at high temperature); the Type-S thermocouples sit on the holder legs to detect beam misalignment, not to read the sample"
+   ]
+  },
+  {
+   "record": "10.1016/S1350-4495(98)00011-5",
+   "field": "spectral_range_um",
+   "text": [
+    0.74,
+    20.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    2.0,
+    20.0
+   ],
+   "v2": [
+    0.74,
+    20.0
+   ]
+  },
+  {
+   "record": "10.1016/S1350-4495(98)00011-5",
+   "field": "temperature_measurement_method",
+   "text": [
+    "two-colour pyrometry from the FTS emission spectrum",
+    "fit of the multiphonon absorption edge to the model",
+    "Type S thermocouples on the holder legs, only to detect beam misalignment"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "thermocouple",
+    "pyrometer",
+    "christiansen"
+   ],
+   "v2": [
+    "two-colour pyrometry from the FTS emission spectrum",
+    "fit of the multiphonon absorption edge to the model",
+    "Type S thermocouples on the holder legs, only to detect beam misalignment"
+   ]
+  },
+  {
+   "record": "10.1016/S1350-4495(98)00011-5",
+   "field": "temperature_range_K",
+   "text": [
+    600.0,
+    2000.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    600.0,
+    2000.0
+   ]
+  },
+  {
+   "record": "10.1088/0026-1394/47/2/S14",
+   "field": "temperature_measurement_method",
+   "text": [
+    "temperature sensor (resistance measurement) in the heating plate",
+    "sample surface temperature calculated from the balance of heat fluxes (conduction, convection, radiation), solved iteratively",
+    "optional temperature sensor in the sample"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "probe",
+    "calculated"
+   ],
+   "v2": [
+    "temperature sensor (resistance measurement) in the heating plate",
+    "sample surface temperature calculated from the balance of heat fluxes (conduction, convection, radiation), solved iteratively",
+    "optional temperature sensor in the sample"
+   ]
+  },
+  {
+   "record": "10.1063/1.1143913",
+   "field": "detection_method",
+   "text": [
+    "FTIR",
+    "Bomem/Hartmann and Braun model 151, emission mode, two detectors (InGaAs and MCT)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "FTIR"
+   ],
+   "v2": [
+    "FTIR",
+    "Bomem/Hartmann and Braun model 151, emission mode, two detectors (InGaAs and MCT)"
+   ]
+  },
+  {
+   "record": "10.1063/1.1143913",
+   "field": "direction",
+   "text": "directional",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": null,
+   "v2": "directional"
+  },
+  {
+   "record": "10.1063/1.1143913",
+   "field": "temperature_measurement_method",
+   "text": [
+    "radiometric (Planck-function fit of the radiance divided by the measured emittance; the instrument used as a multicolor pyrometer)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 7,
+   "v1": [],
+   "v2": [
+    "radiometric (Planck-function fit of the radiance divided by the measured emittance; the instrument used as a multicolor pyrometer)"
+   ]
+  },
+  {
+   "record": "10.1063/1.115104",
+   "field": "direction",
+   "text": "directional (radiation collected at 45°)",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": "normal",
+   "v2": "directional"
+  },
+  {
+   "record": "10.1063/1.115104",
+   "field": "temperature_range_K",
+   "text": [
+    677.0,
+    1073.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": null,
+   "v2": [
+    677.0,
+    1073.0
+   ]
+  },
+  {
+   "record": "10.1366/0003702953963607",
+   "field": "temperature_measurement_method",
+   "text": [
+    "heated tapping Pt/Pt-Rh thermocouple on the sample surface",
+    "transfer standard pyrometer (MTSP, 845 nm) for the blackbody"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "heated tapping Pt/Pt-Rh thermocouple on the sample surface",
+    "transfer standard pyrometer (MTSP, 845 nm) for the blackbody"
+   ]
+  },
+  {
+   "record": "10.1366/0003702953963607",
+   "field": "temperature_control_method",
+   "text": [
+    "Inconel sodium-filled heat pipe (DynaTherm Model 11-20-12) inside a cylindrical furnace"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    "heat pipe (sodium)"
+   ],
+   "v2": [
+    "Inconel sodium-filled heat pipe (DynaTherm Model 11-20-12) inside a cylindrical furnace"
+   ]
+  },
+  {
+   "record": "10.1016/S1350-4495(96)00017-5",
+   "field": "direction",
+   "text": "directional (35° from the normal; cone half-aperture 8°)",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": "normal",
+   "v2": "directional"
+  },
+  {
+   "record": "10.1016/S1350-4495(96)00017-5",
+   "field": "temperature_control_method",
+   "text": [
+    "thermoelectric (Peltier) device fed by a 71 mHz sinusoidal current source: 0.5 °C peak-to-peak modulation about a 20 °C mean"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "thermoelectric (Peltier) device fed by a 71 mHz sinusoidal current source: 0.5 °C peak-to-peak modulation about a 20 °C mean"
+   ]
+  },
+  {
+   "record": "10.1016/S1350-4495(96)00017-5",
+   "field": "temperature_range_K",
+   "text": [
+    293.0,
+    293.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": null,
+   "v2": [
+    293.0,
+    293.0
+   ]
+  },
+  {
+   "record": "10.1029/96JE01089",
+   "field": "detection_method",
+   "text": [
+    "scanning grating monochromator",
+    "liquid-N2-cooled single-element HgCdTe (MCT) detector"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "scanning grating monochromator"
+   ],
+   "v2": [
+    "scanning grating monochromator",
+    "liquid-N2-cooled single-element HgCdTe (MCT) detector"
+   ]
+  },
+  {
+   "record": "10.1029/96JE01089",
+   "field": "direction",
+   "text": "near-normal: a fixed emission angle of about 10° to 20°, set by the chamber geometry",
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": "normal",
+   "v2": "normal"
+  },
+  {
+   "record": "10.1029/96JE01089",
+   "field": "temperature_measurement_method",
+   "text": [
+    "radiometric: the hot reference temperature estimated from a calibrated blackbody, the sample converted to a brightness-temperature spectrum and unit emissivity assumed at its maximum (effective emissivity)",
+    "thermistor probes (radiation shield)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [],
+   "v2": [
+    "radiometric: the hot reference temperature estimated from a calibrated blackbody, the sample converted to a brightness-temperature spectrum and unit emissivity assumed at its maximum (effective emissivity)",
+    "thermistor probes (radiation shield)"
+   ]
+  },
+  {
+   "record": "10.1029/96JE01089",
+   "field": "temperature_control_method",
+   "text": [
+    "electric heater (temperature-controlled substrate heater, hot plate)",
+    "liquid-nitrogen cooling (substrate 77 K to 500 K, radiation shield near 77 K)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "electric heater (temperature-controlled substrate heater, hot plate)",
+    "liquid-nitrogen cooling (substrate 77 K to 500 K, radiation shield near 77 K)"
+   ]
+  },
+  {
+   "record": "10.1364/AO.35.005683",
+   "field": "direction",
+   "text": "normal",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": null,
+   "v2": "normal"
+  },
+  {
+   "record": "10.1364/AO.35.005683",
+   "field": "temperature_measurement_method",
+   "text": [
+    "calculated (multitemperature least-squares fit of the spectra)",
+    "thermocouple (calibrated, in a hole at the sample edge; ambient reference)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    "calculated"
+   ],
+   "v2": [
+    "calculated (multitemperature least-squares fit of the spectra)",
+    "thermocouple (calibrated, in a hole at the sample edge; ambient reference)"
+   ]
+  },
+  {
+   "record": "10.1364/AO.35.005683",
+   "field": "temperature_control_method",
+   "text": [
+    "electric heater (electrically heated aluminium block regulated by a controller)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [],
+   "v2": [
+    "electric heater (electrically heated aluminium block regulated by a controller)"
+   ]
+  },
+  {
+   "record": "10.1364/AO.35.005683",
+   "field": "temperature_range_K",
+   "text": [
+    "296 to 478 (the sample temperatures measured: brass to 478.1 K, nickel to 389 K; no capability range is stated; blackbody calibrations 473 to 1073 K)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 8,
+   "v1": null,
+   "v2": [
+    296.0,
+    478.0
+   ]
+  },
+  {
+   "record": "10.1088/0957-0233/9/12/005",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": true,
+   "v2": false
+  },
+  {
+   "record": "10.1088/0957-0233/9/12/005",
+   "field": "direction",
+   "text": "conical (detector field of view of about 120°), not hemispherical nor directional",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": "hemispherical",
+   "v2": null
+  },
+  {
+   "record": "10.1088/0957-0233/9/12/005",
+   "field": "temperature_control_method",
+   "text": [
+    "thermoelectric device (Peltier) with a modulated excitation voltage, water-cooled heat sink"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "electic heater"
+   ],
+   "v2": [
+    "thermoelectric device (Peltier) with a modulated excitation voltage, water-cooled heat sink"
+   ]
+  },
+  {
+   "record": "10.1063/1.1150028",
+   "field": "temperature_measurement_method",
+   "text": [
+    "Christiansen-point pyrometry (the spectrometer used as a pyrometer at the Christiansen wave number)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [],
+   "v2": [
+    "Christiansen-point pyrometry (the spectrometer used as a pyrometer at the Christiansen wave number)"
+   ]
+  },
+  {
+   "record": "10.1023/A:1021415305603",
+   "field": "detection_method",
+   "text": [
+    "multiband radiation thermometer, 112 wavelengths: 64-element silicon/germanium hybrid linear array with a holographic grating (0.5 to 1.6 µm) and 48-element InSb linear array with a LiF prism (1.3 to 5.3 µm)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "Multiband radiation thermometer with grating"
+   ],
+   "v2": [
+    "multiband radiation thermometer, 112 wavelengths: 64-element silicon/germanium hybrid linear array with a holographic grating (0.5 to 1.6 µm) and 48-element InSb linear array with a LiF prism (1.3 to 5.3 µm)"
+   ]
+  },
+  {
+   "record": "10.1063/1.1150701",
+   "field": "detection_method",
+   "text": [
+    "monochromatic radiometers with InGaAs sensors at 1.35 and 1.55 µm (Chino Corp., model IR-CI TX series)",
+    "fiber-type radiometer with a PbS sensor at 2.2 µm (Chino Corp., model IR-FBC-SP)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "radiometers"
+   ],
+   "v2": [
+    "monochromatic radiometers with InGaAs sensors at 1.35 and 1.55 µm (Chino Corp., model IR-CI TX series)",
+    "fiber-type radiometer with a PbS sensor at 2.2 µm (Chino Corp., model IR-FBC-SP)"
+   ]
+  },
+  {
+   "record": "10.1063/1.1150701",
+   "field": "spectral",
+   "text": true,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": true
+  },
+  {
+   "record": "10.1063/1.1150701",
+   "field": "spectral_range_um",
+   "text": [
+    "visible to 10 µm (CaF2 windows); measured at 1.35, 1.55 and 2.2 µm"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": null,
+   "v2": [
+    1.35,
+    2.2
+   ]
+  },
+  {
+   "record": "10.1063/1.1150701",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple (K-type, welded onto the sample surface)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [],
+   "v2": [
+    "thermocouple (K-type, welded onto the sample surface)"
+   ]
+  },
+  {
+   "record": "10.1023/A:1013103419949",
+   "field": "temperature_range_K",
+   "text": [
+    "near-ambient; the only measurement reported is at 323 K (50 °C)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    323.0,
+    323.0
+   ]
+  },
+  {
+   "record": "10.1088/0957-0233/12/12/312",
+   "field": "detection_method",
+   "text": [
+    "grating-dispersion-type spectrograph: four Czerny-Turner grating spectrometers with linear detector arrays (Si 35, Ge 16, InSb 32 and HgCdTe 16 elements), scanned electronically"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "spectrophotometer grating-dispersion-type"
+   ],
+   "v2": [
+    "grating-dispersion-type spectrograph: four Czerny-Turner grating spectrometers with linear detector arrays (Si 35, Ge 16, InSb 32 and HgCdTe 16 elements), scanned electronically"
+   ]
+  },
+  {
+   "record": "10.1088/0957-0233/12/12/312",
+   "field": "direction",
+   "text": "15°-direction emittance (solid angle 0.004 sr, (15 ± 2)°), taken by the authors as substantially equal to the normal emittance",
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": "normal",
+   "v2": "normal"
+  },
+  {
+   "record": "10.1088/0957-0233/12/12/312",
+   "field": "temperature_measurement_method",
+   "text": [
+    "JIS-K thermocouple of 0.1 mm diameter welded on the specimen surface"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "JIS-K thermocouple of 0.1 mm diameter welded on the specimen surface"
+   ]
+  },
+  {
+   "record": "10.1088/0957-0233/12/12/312",
+   "field": "temperature_range_K",
+   "text": [
+    null,
+    1100.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": null,
+   "v2": [
+    null,
+    1100.0
+   ]
+  },
+  {
+   "record": "10.1088/0957-0233/12/12/311",
+   "field": "temperature_measurement_method",
+   "text": [
+    "platinum resistance thermometer (in fluid)",
+    "calculated (surface temperature derived from the fluid temperature by a one-dimensional heat-flow model)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "platinum resistance thermometer (in fluid)"
+   ],
+   "v2": [
+    "platinum resistance thermometer (in fluid)",
+    "calculated (surface temperature derived from the fluid temperature by a one-dimensional heat-flow model)"
+   ]
+  },
+  {
+   "record": "10.1088/0957-0233/12/12/311",
+   "field": "temperature_range_K",
+   "text": "up to 373 K (100 °C); the lower limit of the sample temperature is not stated (the variable-temperature blackbody runs from -20 °C)",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    null,
+    373.0
+   ]
+  },
+  {
+   "record": "10.1063/1.1627210",
+   "field": "detection_method",
+   "text": [
+    "FTIR",
+    "specially designed Michelson interferometer (JASCO-Technical Research Laboratory)",
+    "pv-MCT detector (Kolmer technology)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "FTIR",
+    "JASCO FTIR 6100"
+   ],
+   "v2": [
+    "FTIR",
+    "specially designed Michelson interferometer (JASCO-Technical Research Laboratory)",
+    "pv-MCT detector (Kolmer technology)"
+   ]
+  },
+  {
+   "record": "10.1063/1.1627210",
+   "field": "direction",
+   "text": "normal (sample disc inclined 5° to avoid multi-reflection)",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": null,
+   "v2": "normal"
+  },
+  {
+   "record": "10.1023/A:1024193515227",
+   "field": "detection_method",
+   "text": [
+    "infrared camera AGEMA 570 (uncooled focal plane array, 320 × 240 pixels, 7.5–13 µm)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 3,
+   "v1": [
+    "infrared camera"
+   ],
+   "v2": [
+    "infrared camera AGEMA 570 (uncooled focal plane array, 320 × 240 pixels, 7.5–13 µm)"
+   ]
+  },
+  {
+   "record": "10.1023/A:1024193515227",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": null,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.1023/A:1024193515227",
+   "field": "spectral_range_um",
+   "text": [
+    7.5,
+    13.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": null,
+   "v1": null,
+   "v2": [
+    7.5,
+    13.0
+   ]
+  },
+  {
+   "record": "10.1023/A:1024193515227",
+   "field": "temperature_measurement_method",
+   "text": [
+    "calculated from the thermographic images (flame and plate temperatures read by the IR camera with assumed emissivities)",
+    "thermocouple type K at the flame base (only to find the stationary period)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 3,
+   "v1": [
+    "calculated"
+   ],
+   "v2": [
+    "calculated from the thermographic images (flame and plate temperatures read by the IR camera with assumed emissivities)",
+    "thermocouple type K at the flame base (only to find the stationary period)"
+   ]
+  },
+  {
+   "record": "10.1023/A:1024193515227",
+   "field": "temperature_control_method",
+   "text": [
+    "open pool fire (gasoline or diesel oil, pools of 0.13, 0.18 and 0.5 m); no furnace and no control"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    "combustion furnace"
+   ],
+   "v2": [
+    "open pool fire (gasoline or diesel oil, pools of 0.13, 0.18 and 0.5 m); no furnace and no control"
+   ]
+  },
+  {
+   "record": "10.1117/12.542224",
+   "field": "detection_method",
+   "text": [
+    "FTIR, modified Bomem DA3",
+    "filter radiometers (InSb 3700 nm, InGaAs 1550 nm, Si 900 nm, Si 650 nm) for the temperature scale and the sample temperature"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 8,
+   "v1": [
+    "FTIR",
+    "Bomem DA3 (modified)"
+   ],
+   "v2": [
+    "FTIR, modified Bomem DA3",
+    "filter radiometers (InSb 3700 nm, InGaAs 1550 nm, Si 900 nm, Si 650 nm) for the temperature scale and the sample temperature"
+   ]
+  },
+  {
+   "record": "10.1117/12.542224",
+   "field": "direction",
+   "text": "directional envisioned (angles from 0° to >75°); the angle of the Stage-1 measurements reported is not stated",
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": "normal",
+   "v2": "directional"
+  },
+  {
+   "record": "10.1117/12.542224",
+   "field": "temperature_control_method",
+   "text": [
+    "electric heater (heater element on a nickel heat exchanger, 300 to 900 K, water-cooled base)",
+    "a heater approaching 1300 K and Cs/Na heat-pipe heaters being built"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "electric heater (heater element on a nickel heat exchanger, 300 to 900 K, water-cooled base)",
+    "a heater approaching 1300 K and Cs/Na heat-pipe heaters being built"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-007-0183-1",
+   "field": "temperature_measurement_method",
+   "text": [
+    "radiometric (filter radiometers at 905 and 1550 nm, with the sample emittance from a sphere reflectometer)",
+    "thermocouple in a cavity drilled into the side of the disc (contact comparison)",
+    "platinum resistance thermometer (control sensor of the heat-pipe heaters, not of the sample)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    "platinum resistance thermometer"
+   ],
+   "v2": [
+    "radiometric (filter radiometers at 905 and 1550 nm, with the sample emittance from a sphere reflectometer)",
+    "thermocouple in a cavity drilled into the side of the disc (contact comparison)",
+    "platinum resistance thermometer (control sensor of the heat-pipe heaters, not of the sample)"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-007-0183-1",
+   "field": "temperature_range_K",
+   "text": [
+    573.0,
+    1373.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    793.0,
+    1943.0
+   ],
+   "v2": [
+    573.0,
+    1373.0
+   ]
+  },
+  {
+   "record": "10.1063/1.4819635",
+   "field": "spectral_range_um",
+   "text": [
+    2.0,
+    100.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    2.0,
+    20.0
+   ],
+   "v2": [
+    2.0,
+    100.0
+   ]
+  },
+  {
+   "record": "10.1063/1.4819635",
+   "field": "temperature_control_method",
+   "text": [
+    "electric heater (wire-wound) around a Cs or Na heat pipe, thermocouple feedback, water-cooled base"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "electric heater (wire-wound) around a Cs or Na heat pipe, thermocouple feedback, water-cooled base"
+   ]
+  },
+  {
+   "record": "10.1023/B:IJOT.0000028479.90667.8a",
+   "field": "direction",
+   "text": "directional (periscope for angles up to 70° from the normal; the measurements of this paper are normal)",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": "normal",
+   "v2": "directional"
+  },
+  {
+   "record": "10.1023/B:IJOT.0000028479.90667.8a",
+   "field": "temperature_range_K",
+   "text": [
+    683.0,
+    1073.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 10,
+   "v1": null,
+   "v2": [
+    683.0,
+    1073.0
+   ]
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2004.10.003",
+   "field": "detection_method",
+   "text": [
+    "Spectraline Model ES100 fast infrared array spectrometer (FIAS)",
+    "160-element linear array PbSe detector"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "Fast infrared array spectrometer (FIAS)",
+    "Spectraline Model ES100"
+   ],
+   "v2": [
+    "Spectraline Model ES100 fast infrared array spectrometer (FIAS)",
+    "160-element linear array PbSe detector"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2004.10.003",
+   "field": "temperature_range_K",
+   "text": [
+    600.0,
+    800.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": null,
+   "v2": [
+    600.0,
+    800.0
+   ]
+  },
+  {
+   "record": "10.1063/1.2393157",
+   "field": "temperature_control_method",
+   "text": [
+    "electric heater (resistive spiral wire between two metallic plates behind the sample, computer-controlled PID)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "electic heater"
+   ],
+   "v2": [
+    "electric heater (resistive spiral wire between two metallic plates behind the sample, computer-controlled PID)"
+   ]
+  },
+  {
+   "record": "10.1088/1681-7575/ab84ff",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple (two Type K, spot-welded to the surface or pressed in drilled holes)",
+    "radiometric at the Christiansen wavelength (ceramics)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "thermocouple (two Type K, spot-welded to the surface or pressed in drilled holes)",
+    "radiometric at the Christiansen wavelength (ceramics)"
+   ]
+  },
+  {
+   "record": "10.1007/s00339-008-4601-4",
+   "field": "detection_method",
+   "text": [
+    "fast thermographic camera (1.5-5 µm, 64 × 64 pixels, 1910 fps) reading the temperature response of the graphite-coated back surface; the emissivity is the absorbed share of a Nd:YAG laser pulse found by an inverse heat-conduction fit, not a measurement of the sample's own emission"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    "infrared camera"
+   ],
+   "v2": [
+    "fast thermographic camera (1.5-5 µm, 64 × 64 pixels, 1910 fps) reading the temperature response of the graphite-coated back surface; the emissivity is the absorbed share of a Nd:YAG laser pulse found by an inverse heat-conduction fit, not a measurement of the sample's own emission"
+   ]
+  },
+  {
+   "record": "10.1007/s00339-008-4601-4",
+   "field": "spectral",
+   "text": true,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": null,
+   "v2": true
+  },
+  {
+   "record": "10.1007/s00339-008-4601-4",
+   "field": "spectral_range_um",
+   "text": [
+    1.064,
+    1.064
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": null,
+   "v2": [
+    1.064,
+    1.064
+   ]
+  },
+  {
+   "record": "10.1007/s00339-008-4601-4",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermographic camera on the graphite-coated back surface, calibrated from 295 to 350 K against a K-type thermocouple on a graphite-coated, electrically heated aluminium specimen"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    "infrared camera"
+   ],
+   "v2": [
+    "thermographic camera on the graphite-coated back surface, calibrated from 295 to 350 K against a K-type thermocouple on a graphite-coated, electrically heated aluminium specimen"
+   ]
+  },
+  {
+   "record": "10.1007/s00339-008-4601-4",
+   "field": "temperature_control_method",
+   "text": [
+    "laser pulse (Nd:YAG, 1064 nm, 0.37 J, 0.5 ms), from room temperature"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [],
+   "v2": [
+    "laser pulse (Nd:YAG, 1064 nm, 0.37 J, 0.5 ms), from room temperature"
+   ]
+  },
+  {
+   "record": "10.1007/s00339-008-4601-4",
+   "field": "temperature_range_K",
+   "text": [
+    300.0,
+    450.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": null,
+   "v2": [
+    300.0,
+    450.0
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2007.10.007",
+   "field": "spectral_range_um",
+   "text": [
+    "upper bound 8.3 µm stated for the facility's thermal detector with interference filters (1.3–8.3 µm); the lower bound 0.5 µm is not in the text: the LP2 is used unfiltered over the silicon detector's band, Table 1 gives 900 nm, the polarisation runs use a 700 nm filter"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 3,
+   "v1": [
+    0.5,
+    8.3
+   ],
+   "v2": [
+    1.3,
+    8.3
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2007.10.007",
+   "field": "temperature_measurement_method",
+   "text": [
+    "pyrometer (Linearpyrometer LP2, PTB-traceable, sighting a radial black-body hole 1.2 mm in diameter and 7 mm deep)",
+    "surface temperature corrected from the measured axial temperature gradient"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    "pyrometer"
+   ],
+   "v2": [
+    "pyrometer (Linearpyrometer LP2, PTB-traceable, sighting a radial black-body hole 1.2 mm in diameter and 7 mm deep)",
+    "surface temperature corrected from the measured axial temperature gradient"
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2007.10.007",
+   "field": "temperature_range_K",
+   "text": [
+    973.0,
+    1586.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    1000.0,
+    3000.0
+   ],
+   "v2": [
+    973.0,
+    1586.0
+   ]
+  },
+  {
+   "record": "10.1007/s11018-012-0103-z",
+   "field": "detection_method",
+   "text": [
+    "vacuum Fourier transform infrared spectrometer with InSb (1-5 µm), MCT (2.5-20 µm), DLaTGS (2.5-25 µm), DTGS (15-200 µm) and liquid-helium-cooled Si-composite bolometer (10-1400 µm) receivers",
+    "vacuum standard infrared radiation pyrometer (8-14 µm)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "FTIR"
+   ],
+   "v2": [
+    "vacuum Fourier transform infrared spectrometer with InSb (1-5 µm), MCT (2.5-20 µm), DLaTGS (2.5-25 µm), DTGS (15-200 µm) and liquid-helium-cooled Si-composite bolometer (10-1400 µm) receivers",
+    "vacuum standard infrared radiation pyrometer (8-14 µm)"
+   ]
+  },
+  {
+   "record": "10.1007/s11018-012-0103-z",
+   "field": "spectral",
+   "text": true,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": true
+  },
+  {
+   "record": "10.1007/s11018-012-0103-z",
+   "field": "spectral_range_um",
+   "text": [
+    0.4,
+    1400.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    0.4,
+    1400.0
+   ]
+  },
+  {
+   "record": "10.1007/s11018-012-0103-z",
+   "field": "direction",
+   "text": "directional",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": null,
+   "v2": "directional"
+  },
+  {
+   "record": "10.1007/s11018-012-0103-z",
+   "field": "temperature_range_K",
+   "text": [
+    273.0,
+    873.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": null,
+   "v2": [
+    273.0,
+    873.0
+   ]
+  },
+  {
+   "record": "10.1088/0022-3727/42/15/155412",
+   "field": "detection_method",
+   "text": [
+    "grating spectrograph SpectraPro-300i (optical multichannel analyzer, 300 mm focal length, triple-grating turret)",
+    "CCD detector",
+    "optical fibre feed"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "Grating spectrometer",
+    "SpectraPro-300i"
+   ],
+   "v2": [
+    "grating spectrograph SpectraPro-300i (optical multichannel analyzer, 300 mm focal length, triple-grating turret)",
+    "CCD detector",
+    "optical fibre feed"
+   ]
+  },
+  {
+   "record": "10.1134/S0040601509030100",
+   "field": "spectral",
+   "text": true,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": true
+  },
+  {
+   "record": "10.1134/S0040601509030100",
+   "field": "spectral_range_um",
+   "text": [
+    3.0,
+    5.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": null,
+   "v2": [
+    3.0,
+    5.0
+   ]
+  },
+  {
+   "record": "10.1134/S0040601509030100",
+   "field": "temperature_range_K",
+   "text": "specimens heated to about 500 K (480–519 K in the figures); the black body model reaches 1000 K; no instrument range stated",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": null,
+   "v2": [
+    480.0,
+    519.0
+   ]
+  },
+  {
+   "record": "10.1007/s10765-010-0847-0",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermopile module (A1TPMI; Perkin Elmer) behind a narrow bandpass filter at the Christiansen wavelength (11.96 µm), at 30°",
+    "for the ZrO2 results, the FTIR radiance at the Christiansen wavelength compared with the blackbody"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "thermopile",
+    "calculated"
+   ],
+   "v2": [
+    "thermopile module (A1TPMI; Perkin Elmer) behind a narrow bandpass filter at the Christiansen wavelength (11.96 µm), at 30°",
+    "for the ZrO2 results, the FTIR radiance at the Christiansen wavelength compared with the blackbody"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-010-0847-0",
+   "field": "temperature_control_method",
+   "text": [
+    "tantalum-wire resistance heater of the reference blackbody furnace; the specimen set in front of it is heated by the blackbody's radiation"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "tantalum-wire resistance heater of the reference blackbody furnace; the specimen set in front of it is heated by the blackbody's radiation"
+   ]
+  },
+  {
+   "record": "10.1016/j.applthermaleng.2009.12.005",
+   "field": "detection_method",
+   "text": [
+    "fibre-optic two-colour pyrometer: fluoride glass fibre, two Peltier-cooled HgCdTe detectors with bandpass filters at 2.55 and 3.9 µm",
+    "infrared camera CEDIP 3-5 µm with a black-paint reference (direct emissivity after braking)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    "pyrometer two-color"
+   ],
+   "v2": [
+    "fibre-optic two-colour pyrometer: fluoride glass fibre, two Peltier-cooled HgCdTe detectors with bandpass filters at 2.55 and 3.9 µm",
+    "infrared camera CEDIP 3-5 µm with a black-paint reference (direct emissivity after braking)"
+   ]
+  },
+  {
+   "record": "10.1016/j.applthermaleng.2009.12.005",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.1016/j.applthermaleng.2009.12.005",
+   "field": "spectral_range_um",
+   "text": [
+    2.55,
+    3.9
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": null,
+   "v2": [
+    2.55,
+    3.9
+   ]
+  },
+  {
+   "record": "10.1016/j.applthermaleng.2009.12.005",
+   "field": "temperature_measurement_method",
+   "text": [
+    "two-colour pyrometer (ratio temperature)",
+    "K-type thermocouples 6 mm under the friction surface (bulk disc temperature)",
+    "monochromatic Impac IP 140 pyrometer (control)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    "pyrometer"
+   ],
+   "v2": [
+    "two-colour pyrometer (ratio temperature)",
+    "K-type thermocouples 6 mm under the friction surface (bulk disc temperature)",
+    "monochromatic Impac IP 140 pyrometer (control)"
+   ]
+  },
+  {
+   "record": "10.1016/j.applthermaleng.2009.12.005",
+   "field": "temperature_control_method",
+   "text": [
+    "friction heating of the disc during braking on a SCHENCK test bench (no temperature control)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": [],
+   "v2": [
+    "friction heating of the disc during braking on a SCHENCK test bench (no temperature control)"
+   ]
+  },
+  {
+   "record": "10.1016/j.applthermaleng.2009.12.005",
+   "field": "temperature_range_K",
+   "text": [
+    473.0,
+    1073.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    473.0,
+    1073.0
+   ]
+  },
+  {
+   "record": "10.1007/s10765-011-0986-y",
+   "field": "temperature_range_K",
+   "text": [
+    "upper bound 1473 (heater to 1200 °C) confirmed; the reference blackbody operates 50 to 500 °C (323 to 773 K), the measurements reported are at 300 °C"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    null,
+    1473.0
+   ],
+   "v2": [
+    null,
+    1473.0
+   ]
+  },
+  {
+   "record": "10.1016/j.matlet.2011.01.067",
+   "field": "temperature_control_method",
+   "text": [
+    "sample heater (type not stated), with the blackbody on a stepping-motor platform"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [],
+   "v2": [
+    "sample heater (type not stated), with the blackbody on a stepping-motor platform"
+   ]
+  },
+  {
+   "record": "10.1016/j.matlet.2011.01.067",
+   "field": "temperature_range_K",
+   "text": [
+    373.0,
+    673.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    373.0,
+    673.0
+   ]
+  },
+  {
+   "record": "10.1016/j.proci.2010.07.042",
+   "field": "temperature_measurement_method",
+   "text": [
+    "two-colour method on pairs of wavelengths of the calibrated flame spectrum (calculated, under a grey-body assumption)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [],
+   "v2": [
+    "two-colour method on pairs of wavelengths of the calibrated flame spectrum (calculated, under a grey-body assumption)"
+   ]
+  },
+  {
+   "record": "10.1016/j.proci.2010.07.042",
+   "field": "temperature_control_method",
+   "text": [
+    "none: the sample is a flame (solidified gasoline and red phosphorus burnt on an open metal platform; pulverized-coal flames in a 420 t/h boiler furnace)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 4,
+   "v1": [
+    "combustion furnace"
+   ],
+   "v2": [
+    "none: the sample is a flame (solidified gasoline and red phosphorus burnt on an open metal platform; pulverized-coal flames in a 420 t/h boiler furnace)"
+   ]
+  },
+  {
+   "record": "10.1016/j.proci.2010.07.042",
+   "field": "temperature_range_K",
+   "text": [
+    1323.0,
+    1732.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 4,
+   "v1": null,
+   "v2": [
+    1323.0,
+    1732.0
+   ]
+  },
+  {
+   "record": "10.1109/ICEOE.2011.6013317",
+   "field": "temperature_control_method",
+   "text": [
+    "electric furnace with silicon carbide rod",
+    "PID controller (AL808)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "electric furnace with silicon carbide rod",
+    "PID controller (AL808)"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2012.02.055",
+   "field": "direction",
+   "text": "normal (near-normal, the angle θ kept as small as possible; an angle-adjusting linkage allows directional measurements, not reported)",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": null,
+   "v2": "normal"
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2012.02.055",
+   "field": "temperature_control_method",
+   "text": [
+    "electric resistive spiral-wire heater with microcomputer PID control",
+    "a whirlpool (eddy-current) heating set as an alternative below 1200 K"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "electric resistive spiral-wire heater with microcomputer PID control",
+    "a whirlpool (eddy-current) heating set as an alternative below 1200 K"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2014.07.004",
+   "field": "spectral_range_um",
+   "text": [
+    1.5,
+    1.5
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 3,
+   "v1": [
+    0.8,
+    1.1
+   ],
+   "v2": [
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2014.07.004",
+   "field": "temperature_control_method",
+   "text": [
+    "induction (eddy current heater) with a microcomputer-controlled PID device on two spot-welded R-type thermocouples; the resistance-wire heater was considered and rejected"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 3,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "induction (eddy current heater) with a microcomputer-controlled PID device on two spot-welded R-type thermocouples; the resistance-wire heater was considered and rejected"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2014.07.004",
+   "field": "temperature_range_K",
+   "text": [
+    800.0,
+    1100.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 4,
+   "v1": [
+    null,
+    1200.0
+   ],
+   "v2": [
+    800.0,
+    1100.0
+   ]
+  },
+  {
+   "record": "10.1115/1.4006088",
+   "field": "temperature_range_K",
+   "text": [
+    500.0,
+    800.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    null,
+    800.0
+   ],
+   "v2": [
+    500.0,
+    800.0
+   ]
+  },
+  {
+   "record": "10.1088/0026-1394/49/6/737",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.1088/0026-1394/49/6/737",
+   "field": "spectral_range_um",
+   "text": [
+    "broadband (total): detector absorptance high from visible wavelengths to beyond 200 µm (99.93 % mid-infrared, above 99 % to 100 µm, above 97 % to 200 µm); diffraction factors computed from 2 µm to 4 mm"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 3,
+   "v1": null,
+   "v2": null
+  },
+  {
+   "record": "10.1063/1.4769084",
+   "field": "temperature_measurement_method",
+   "text": [
+    "platinum resistance thermometer (class B, on the sample cup)",
+    "calculated (sample temperature set so that the emissivity is 1 at the Christiansen feature)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [],
+   "v2": [
+    "platinum resistance thermometer (class B, on the sample cup)",
+    "calculated (sample temperature set so that the emissivity is 1 at the Christiansen feature)"
+   ]
+  },
+  {
+   "record": "10.1063/1.4769084",
+   "field": "temperature_control_method",
+   "text": [
+    "electric heater (high-temperature heater wire in the sample cup, with a temperature controller)",
+    "quartz-halogen lamp (75 W, solar source heating)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "electric heater (high-temperature heater wire in the sample cup, with a temperature controller)",
+    "quartz-halogen lamp (75 W, solar source heating)"
+   ]
+  },
+  {
+   "record": "10.1063/1.4769084",
+   "field": "temperature_range_K",
+   "text": [
+    353.0,
+    500.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    360.0,
+    500.0
+   ],
+   "v2": [
+    353.0,
+    500.0
+   ]
+  },
+  {
+   "record": "10.3390/s21186252",
+   "field": "temperature_measurement_method",
+   "text": [
+    "platinum resistance thermometer Pt100 (vessel wall)",
+    "radiation thermometers Sensortherm Metis MY84 and M316 (blackbody and specimen holes)",
+    "surface temperature calculated by extrapolation from two radiation-thermometer readings",
+    "Christiansen wavelength for oxide ceramics"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 7,
+   "v1": [
+    "thermocouple",
+    "radiation thermometer",
+    "calculated"
+   ],
+   "v2": [
+    "platinum resistance thermometer Pt100 (vessel wall)",
+    "radiation thermometers Sensortherm Metis MY84 and M316 (blackbody and specimen holes)",
+    "surface temperature calculated by extrapolation from two radiation-thermometer readings",
+    "Christiansen wavelength for oxide ceramics"
+   ]
+  },
+  {
+   "record": "10.3390/s21186252",
+   "field": "temperature_range_K",
+   "text": [
+    325.0,
+    2400.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 15,
+   "v1": [
+    373.0,
+    2400.0
+   ],
+   "v2": [
+    325.0,
+    2400.0
+   ]
+  },
+  {
+   "record": "10.1007/s10765-013-1531-y",
+   "field": "detection_method",
+   "text": [
+    "grating monochromator (SolarTII MS 2704, 4-grating monochromator)",
+    "chopper and lock-in amplifier",
+    "four liquid-nitrogen-cooled detectors: Si photodiode (0.6–0.9 µm), InGaAs photodetector (0.9–1.55 µm), InSb detector (1.55–5.3 µm), HgCdTe photoresistor (5.3–15 µm)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 6,
+   "v1": [
+    "grating monochromator",
+    "SolarTII MS 2704",
+    "4-grating monochromator"
+   ],
+   "v2": [
+    "grating monochromator (SolarTII MS 2704, 4-grating monochromator)",
+    "chopper and lock-in amplifier",
+    "four liquid-nitrogen-cooled detectors: Si photodiode (0.6–0.9 µm), InGaAs photodetector (0.9–1.55 µm), InSb detector (1.55–5.3 µm), HgCdTe photoresistor (5.3–15 µm)"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-013-1400-8",
+   "field": "temperature_control_method",
+   "text": [
+    "lamp image furnace: seven 400 W halogen lamps focused on the rear face of the specimen by ellipsoidal mirrors"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 6,
+   "v1": [
+    "halogen lamps"
+   ],
+   "v2": [
+    "lamp image furnace: seven 400 W halogen lamps focused on the rear face of the specimen by ellipsoidal mirrors"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-013-1400-8",
+   "field": "temperature_range_K",
+   "text": [
+    null,
+    1773.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    null,
+    1723.0
+   ],
+   "v2": [
+    null,
+    1773.0
+   ]
+  },
+  {
+   "record": "10.1088/0957-0233/25/9/095501",
+   "field": "temperature_measurement_method",
+   "text": [
+    "calibrated infrared camera (FLIR A320, 7.5–13 µm, 20° off normal) viewing a reference coating of known effective emissivity",
+    "Christiansen wavelength combined with a bare K-type thermocouple welded at the coating/substrate interface (or with the camera)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    "infrared camera (FLIR A320)"
+   ],
+   "v2": [
+    "calibrated infrared camera (FLIR A320, 7.5–13 µm, 20° off normal) viewing a reference coating of known effective emissivity",
+    "Christiansen wavelength combined with a bare K-type thermocouple welded at the coating/substrate interface (or with the camera)"
+   ]
+  },
+  {
+   "record": "10.1088/0957-0233/25/9/095501",
+   "field": "temperature_control_method",
+   "text": [
+    "fiber laser (Jenoptik, maximum power 400 W, wavelength 1070 nm) with a scanning head (Scanlab HurryScan20) heating the rear of the sample"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "A fiber laser (Jenoptik",
+    "maximum power 400 W",
+    "wavelength 1070 nm) with a scanning head (Scanlab HurryScan20)"
+   ],
+   "v2": [
+    "fiber laser (Jenoptik, maximum power 400 W, wavelength 1070 nm) with a scanning head (Scanlab HurryScan20) heating the rear of the sample"
+   ]
+  },
+  {
+   "record": "10.1088/0957-0233/25/9/095501",
+   "field": "temperature_range_K",
+   "text": [
+    550.0,
+    1250.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    550.0,
+    1473.0
+   ],
+   "v2": [
+    550.0,
+    1250.0
+   ]
+  },
+  {
+   "record": "10.1007/s10765-015-1969-1",
+   "field": "direction",
+   "text": "directional (the paper's term; no emission angle is stated)",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 9,
+   "v1": "normal",
+   "v2": "directional"
+  },
+  {
+   "record": "10.1007/s10765-015-1969-1",
+   "field": "temperature_measurement_method",
+   "text": [
+    "platinum resistance thermometer (in the sample furnace control system)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "platinum resistance thermometer (in the sample furnace control system)"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2015.07.064",
+   "field": "temperature_range_K",
+   "text": [
+    855.4,
+    901.6
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": null,
+   "v2": [
+    855.4,
+    901.6
+   ]
+  },
+  {
+   "record": "10.1007/s10765-015-1866-7",
+   "field": "detection_method",
+   "text": [
+    "radiation thermometer KE Technologie LP5HS (high-speed version of the LP5, 1 kHz channel) at 1064 nm",
+    "thermopile laser energy meters (Ophir) for the pulse energy"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 8,
+   "v1": [
+    "radiation thermometer LP5"
+   ],
+   "v2": [
+    "radiation thermometer KE Technologie LP5HS (high-speed version of the LP5, 1 kHz channel) at 1064 nm",
+    "thermopile laser energy meters (Ophir) for the pulse energy"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-015-1866-7",
+   "field": "temperature_measurement_method",
+   "text": [
+    "radiation thermometer (LP5HS at 1064 nm) with an iterative radiation correction solved numerically (calculated)",
+    "calibrated type B thermocouple for the furnace wall profile"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    "calculated"
+   ],
+   "v2": [
+    "radiation thermometer (LP5HS at 1064 nm) with an iterative radiation correction solved numerically (calculated)",
+    "calibrated type B thermocouple for the furnace wall profile"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-015-1866-7",
+   "field": "temperature_control_method",
+   "text": [
+    "high-temperature furnace of the laser-flash apparatus (carbon walls, to 1900 K) plus laser pulse heating; induction heating is only proposed for future work"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "induction heating"
+   ],
+   "v2": [
+    "high-temperature furnace of the laser-flash apparatus (carbon walls, to 1900 K) plus laser pulse heating; induction heating is only proposed for future work"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-015-1866-7",
+   "field": "temperature_range_K",
+   "text": [
+    1000.0,
+    1800.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    null,
+    1000.0
+   ],
+   "v2": [
+    1000.0,
+    1800.0
+   ]
+  },
+  {
+   "record": "10.1007/s10765-017-2339-y",
+   "field": "detection_method",
+   "text": [
+    "array spectrometer (Instrument Systems CAS140 CT with TOP200 optics, crossed Czerny-Turner, back-illuminated CCD 1044 × 128 pixel)",
+    "specially developed fast radiation thermometer at 1064 nm for the laser-flash step"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "array spectrometer"
+   ],
+   "v2": [
+    "array spectrometer (Instrument Systems CAS140 CT with TOP200 optics, crossed Czerny-Turner, back-illuminated CCD 1044 × 128 pixel)",
+    "specially developed fast radiation thermometer at 1064 nm for the laser-flash step"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-017-2339-y",
+   "field": "temperature_measurement_method",
+   "text": [
+    "specially developed fast radiation thermometer at the laser wavelength 1064 nm",
+    "temperature derived with the emissivity at 1064 nm determined dynamically by the laser-flash method",
+    "spectral radiance camera for the temperature homogeneity"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "pyrometer",
+    "calculated",
+    "iterative method"
+   ],
+   "v2": [
+    "specially developed fast radiation thermometer at the laser wavelength 1064 nm",
+    "temperature derived with the emissivity at 1064 nm determined dynamically by the laser-flash method",
+    "spectral radiance camera for the temperature homogeneity"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-017-2339-y",
+   "field": "temperature_range_K",
+   "text": [
+    1000.0,
+    1700.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    1000.0,
+    1700.0
+   ]
+  },
+  {
+   "record": "10.1364/AO.54.008700",
+   "field": "spectral_range_um",
+   "text": [
+    2.5,
+    20.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    1.6,
+    25.0
+   ],
+   "v2": [
+    2.5,
+    20.0
+   ]
+  },
+  {
+   "record": "10.1364/AO.54.008700",
+   "field": "temperature_range_K",
+   "text": [
+    500.0,
+    1200.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    null,
+    1273.0
+   ],
+   "v2": [
+    500.0,
+    1200.0
+   ]
+  },
+  {
+   "record": "10.1117/12.2208334",
+   "field": "temperature_range_K",
+   "text": [
+    500.0,
+    1300.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    null,
+    1100.0
+   ],
+   "v2": [
+    500.0,
+    1300.0
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2015.01.011",
+   "field": "temperature_measurement_method",
+   "text": [
+    "spectrometer used as a monochromatic pyrometer at the Christiansen point (dielectrics) or at the X point (platinum)",
+    "an embedded thermocouple as an option at moderate temperatures"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "calculated"
+   ],
+   "v2": [
+    "spectrometer used as a monochromatic pyrometer at the Christiansen point (dielectrics) or at the X point (platinum)",
+    "an embedded thermocouple as an option at moderate temperatures"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2015.01.011",
+   "field": "temperature_control_method",
+   "text": [
+    "CO2 laser 500 W (Coherent K500), beam split in two onto both sides of the sample",
+    "standard resistive ceramic plate heater (T < 1200 K), exchangeable by a quick lock"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "laser",
+    "500W"
+   ],
+   "v2": [
+    "CO2 laser 500 W (Coherent K500), beam split in two onto both sides of the sample",
+    "standard resistive ceramic plate heater (T < 1200 K), exchangeable by a quick lock"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2015.10.001",
+   "field": "detection_method",
+   "text": [
+    "grating monochromator (Omni-λ5007) with TE-cooled InGaAs detector, order-sorting filter wheel, optical chopper (SR540) and lock-in amplifier (SR830)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "InGaAs detector with filter with locking anplifier"
+   ],
+   "v2": [
+    "grating monochromator (Omni-λ5007) with TE-cooled InGaAs detector, order-sorting filter wheel, optical chopper (SR540) and lock-in amplifier (SR830)"
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2016.01.018",
+   "field": "detection_method",
+   "text": [
+    "IMPAC IGAR-12LO pyrometer with MB10 optics (1.52 and 1.64 µm, single and dual colour)",
+    "MIKRON M67S single-colour pyrometer, 400-800 °C (1-1.16 µm)",
+    "MIKRON M67S single-colour pyrometer, 600-1000 °C (0.78-1.06 µm)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    "pyrometers"
+   ],
+   "v2": [
+    "IMPAC IGAR-12LO pyrometer with MB10 optics (1.52 and 1.64 µm, single and dual colour)",
+    "MIKRON M67S single-colour pyrometer, 400-800 °C (1-1.16 µm)",
+    "MIKRON M67S single-colour pyrometer, 600-1000 °C (0.78-1.06 µm)"
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2016.01.018",
+   "field": "spectral",
+   "text": true,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": null,
+   "v2": true
+  },
+  {
+   "record": "10.1016/j.measurement.2016.01.018",
+   "field": "spectral_range_um",
+   "text": [
+    0.78,
+    1.6
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": null,
+   "v2": [
+    0.78,
+    1.6
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2016.01.018",
+   "field": "temperature_measurement_method",
+   "text": [
+    "K-type thermocouple in a 3 mm hole in the sample (reference temperature)",
+    "single-colour pyrometers (surface temperature, emissivity tuned until they match the thermocouple)",
+    "CFD (Fluent) temperature field, used only to verify the uniform-temperature hypothesis"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    "thermocouple",
+    "calculated"
+   ],
+   "v2": [
+    "K-type thermocouple in a 3 mm hole in the sample (reference temperature)",
+    "single-colour pyrometers (surface temperature, emissivity tuned until they match the thermocouple)",
+    "CFD (Fluent) temperature field, used only to verify the uniform-temperature hypothesis"
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2016.01.018",
+   "field": "temperature_control_method",
+   "text": [
+    "sample heated inside the spherical graphite cavity of a MIKRON M305 blackbody (radiative and convective fluxes; electric heating not stated)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    "electric furnace"
+   ],
+   "v2": [
+    "sample heated inside the spherical graphite cavity of a MIKRON M305 blackbody (radiative and convective fluxes; electric heating not stated)"
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2016.01.018",
+   "field": "temperature_range_K",
+   "text": [
+    673.0,
+    1173.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 2,
+   "v1": [
+    573.0,
+    1273.0
+   ],
+   "v2": [
+    673.0,
+    1173.0
+   ]
+  },
+  {
+   "record": "10.1088/1674-1056/25/4/047801",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple of the furnace temperature-control system (shown only as a label in Fig. 1); no method for the sample temperature is described and nothing is calculated"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 4,
+   "v1": [
+    "thermocouple",
+    "calculated"
+   ],
+   "v2": [
+    "thermocouple of the furnace temperature-control system (shown only as a label in Fig. 1); no method for the sample temperature is described and nothing is calculated"
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2016.04.006",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.1016/j.measurement.2016.04.006",
+   "field": "spectral_range_um",
+   "text": [
+    7.9,
+    12.7
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 11,
+   "v1": null,
+   "v2": [
+    7.9,
+    12.7
+   ]
+  },
+  {
+   "record": "10.1007/s10765-016-2058-9",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple (bare B-type in a 1.2 mm hole, flat plate method)",
+    "Christiansen wavelength method (dielectric oxides)",
+    "pyrometer (Raytek Raynger 3i 1MSC monitoring behind the sample; IRCON 52-2024 for the sample in the tubular furnace)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "pyrometer"
+   ],
+   "v2": [
+    "thermocouple (bare B-type in a 1.2 mm hole, flat plate method)",
+    "Christiansen wavelength method (dielectric oxides)",
+    "pyrometer (Raytek Raynger 3i 1MSC monitoring behind the sample; IRCON 52-2024 for the sample in the tubular furnace)"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-016-2058-9",
+   "field": "temperature_control_method",
+   "text": [
+    "combustion torch (acetylene/oxygen or propane/oxygen burner, controlled by the burner-to-sample distance)",
+    "electrically heated graphite tubular furnace (pyrometer-controlled)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "combustion torch (acetylene/oxygen or propane/oxygen burner, controlled by the burner-to-sample distance)",
+    "electrically heated graphite tubular furnace (pyrometer-controlled)"
+   ]
+  },
+  {
+   "record": "10.1063/1.4949213",
+   "field": "spectral",
+   "text": true,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 4,
+   "v1": null,
+   "v2": true
+  },
+  {
+   "record": "10.1063/1.4949213",
+   "field": "spectral_range_um",
+   "text": [
+    1.4,
+    5.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 4,
+   "v1": null,
+   "v2": [
+    1.4,
+    5.0
+   ]
+  },
+  {
+   "record": "10.1016/j.tca.2017.03.004",
+   "field": "detection_method",
+   "text": [
+    "spectropyrometer measuring the front-side radiance at 256 wavelengths, 500-1000 nm, spot 0.4 mm (multi-wavelength pyrometry); high-speed pyrometers on front and rear sides"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "Spectropyrometer"
+   ],
+   "v2": [
+    "spectropyrometer measuring the front-side radiance at 256 wavelengths, 500-1000 nm, spot 0.4 mm (multi-wavelength pyrometry); high-speed pyrometers on front and rear sides"
+   ]
+  },
+  {
+   "record": "10.1016/j.tca.2017.03.004",
+   "field": "temperature_measurement_method",
+   "text": [
+    "high-speed pyrometers on the front and rear sides, and the spectropyrometer (multi-wavelength pyrometry giving emissivity and true temperature), calibrated with tungsten ribbon lamps and a blackbody"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "pyrometer"
+   ],
+   "v2": [
+    "high-speed pyrometers on the front and rear sides, and the spectropyrometer (multi-wavelength pyrometry giving emissivity and true temperature), calibrated with tungsten ribbon lamps and a blackbody"
+   ]
+  },
+  {
+   "record": "10.1016/j.tca.2017.03.004",
+   "field": "temperature_control_method",
+   "text": [
+    "two continuous-wave Nd-YAG lasers (1064 nm), one on each face, preheating the specimen to the equilibrium temperature; the flash (about 10 ms) from the front laser; the 500 W figure does not appear in the text (profiles calibrated at 50 W and 100 W)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "laser",
+    "500W"
+   ],
+   "v2": [
+    "two continuous-wave Nd-YAG lasers (1064 nm), one on each face, preheating the specimen to the equilibrium temperature; the flash (about 10 ms) from the front laser; the 500 W figure does not appear in the text (profiles calibrated at 50 W and 100 W)"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2017.01.016",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2017.01.016",
+   "field": "spectral_range_um",
+   "text": [
+    7.5,
+    13.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 4,
+   "v1": null,
+   "v2": [
+    7.5,
+    13.0
+   ]
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2017.01.016",
+   "field": "temperature_control_method",
+   "text": [
+    "open hydrocarbon pool fires (diesel, gasoline; pools 0.3-1.0 m), no furnace",
+    "reference nichrome strips electrically heated through transformers to 450-500 K"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": [
+    "combustion furnace"
+   ],
+   "v2": [
+    "open hydrocarbon pool fires (diesel, gasoline; pools 0.3-1.0 m), no furnace",
+    "reference nichrome strips electrically heated through transformers to 450-500 K"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2017.01.016",
+   "field": "temperature_range_K",
+   "text": [
+    700.0,
+    1400.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 8,
+   "v1": null,
+   "v2": [
+    700.0,
+    1400.0
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2018.06.031",
+   "field": "detection_method",
+   "text": [
+    "FTIR (make and model not named; operating software OPUS)",
+    "DLaTGS detector"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "FTIR"
+   ],
+   "v2": [
+    "FTIR (make and model not named; operating software OPUS)",
+    "DLaTGS detector"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2018.06.031",
+   "field": "temperature_measurement_method",
+   "text": [
+    "K-type thermocouples in the copper conductor",
+    "iterative computation from the heat-flux balance at the sample surface (calculated)",
+    "Christiansen wavelength method and surface thermocouples (validation)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "thermocouple",
+    "calculated",
+    "heat flux"
+   ],
+   "v2": [
+    "K-type thermocouples in the copper conductor",
+    "iterative computation from the heat-flux balance at the sample surface (calculated)",
+    "Christiansen wavelength method and surface thermocouples (validation)"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-018-2404-1",
+   "field": "detection_method",
+   "text": [
+    "radiation thermometer",
+    "Heitronics TRT 4.82 (8 µm to 14 µm bandpass)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "radiation thermometer"
+   ],
+   "v2": [
+    "radiation thermometer",
+    "Heitronics TRT 4.82 (8 µm to 14 µm bandpass)"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-018-2404-1",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.1007/s10765-018-2404-1",
+   "field": "spectral_range_um",
+   "text": [
+    8.0,
+    14.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 9,
+   "v1": null,
+   "v2": [
+    8.0,
+    14.0
+   ]
+  },
+  {
+   "record": "10.1109/LGRS.2017.2772783",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.1109/LGRS.2017.2772783",
+   "field": "spectral_range_um",
+   "text": [
+    7.5,
+    13.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    7.5,
+    13.0
+   ]
+  },
+  {
+   "record": "10.1063/1.5116425",
+   "field": "detection_method",
+   "text": [
+    "NIR FT-IR spectrometer NeoSpectra (1.3 to 2.5 µm, PbS photodetector, high-temperature optical fibre)",
+    "MIR camera FLIR SC7000 (2.5 to 5.5 µm) with bandpass filters at 3.027, 4 and 5.071 µm",
+    "MIR camera FLIR SC325 (7.5 to 13 µm) with a 10 µm bandpass filter"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 8,
+   "v1": [
+    "spectrometer (NIR",
+    "NeoSpectra 1",
+    "3",
+    "2",
+    "5 microns) two MIR cameras (FLIR SC7000",
+    "2",
+    "5-5",
+    "5; FLIR SC325",
+    "7",
+    "5-13)"
+   ],
+   "v2": [
+    "NIR FT-IR spectrometer NeoSpectra (1.3 to 2.5 µm, PbS photodetector, high-temperature optical fibre)",
+    "MIR camera FLIR SC7000 (2.5 to 5.5 µm) with bandpass filters at 3.027, 4 and 5.071 µm",
+    "MIR camera FLIR SC325 (7.5 to 13 µm) with a 10 µm bandpass filter"
+   ]
+  },
+  {
+   "record": "10.1063/1.5116425",
+   "field": "spectral_range_um",
+   "text": [
+    1.3,
+    10.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 8,
+   "v1": [
+    1.3,
+    13.0
+   ],
+   "v2": [
+    1.3,
+    10.0
+   ]
+  },
+  {
+   "record": "10.1063/1.5116425",
+   "field": "temperature_control_method",
+   "text": [
+    "IR halogen lamp (1000 W USHIO) at one focus of an elliptical reflector, PID control of the lamp power"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "electic heater",
+    "lamp inside of ellipsoid mirror"
+   ],
+   "v2": [
+    "IR halogen lamp (1000 W USHIO) at one focus of an elliptical reflector, PID control of the lamp power"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-018-2472-2",
+   "field": "detection_method",
+   "text": [
+    "FTIR Thermo Scientific Nicolet iS50",
+    "internal DTGS pyroelectric detector (1.28–28.6 µm)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "FTIR",
+    "ThermoFisher Nicolet Is50"
+   ],
+   "v2": [
+    "FTIR Thermo Scientific Nicolet iS50",
+    "internal DTGS pyroelectric detector (1.28–28.6 µm)"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-018-2472-2",
+   "field": "temperature_measurement_method",
+   "text": [
+    "K-type thermocouple embedded in the steel frame 1 mm from the sample",
+    "front-surface temperature corrected by COMSOL simulation (2.2 K)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 6,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "K-type thermocouple embedded in the steel frame 1 mm from the sample",
+    "front-surface temperature corrected by COMSOL simulation (2.2 K)"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-018-2472-2",
+   "field": "temperature_control_method",
+   "text": [
+    "electric ceramic heater (2000 W) in an AISI 310S steel frame",
+    "PID temperature controller"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 6,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "electric ceramic heater (2000 W) in an AISI 310S steel frame",
+    "PID temperature controller"
+   ]
+  },
+  {
+   "record": "10.3390/ma12071141",
+   "field": "detection_method",
+   "text": [
+    "FTIR Bruker Vertex 70V in step-scan mode",
+    "MCT detector (InfraRed Associates), liquid-nitrogen cooled",
+    "chopper (330 Hz) and lock-in amplifier"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "FTIR",
+    "Bruker Vertex 70v"
+   ],
+   "v2": [
+    "FTIR Bruker Vertex 70V in step-scan mode",
+    "MCT detector (InfraRed Associates), liquid-nitrogen cooled",
+    "chopper (330 Hz) and lock-in amplifier"
+   ]
+  },
+  {
+   "record": "10.3390/ma12071141",
+   "field": "spectral_range_um",
+   "text": [
+    2.0,
+    20.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    8.0,
+    14.0
+   ],
+   "v2": [
+    2.0,
+    20.0
+   ]
+  },
+  {
+   "record": "10.3390/ma12071141",
+   "field": "temperature_measurement_method",
+   "text": [
+    "silicon diode thermometers (DT64-BO) on the back of the sample holder, one for the sample part and one for the blackbody part"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [],
+   "v2": [
+    "silicon diode thermometers (DT64-BO) on the back of the sample holder, one for the sample part and one for the blackbody part"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2019.102974",
+   "field": "detection_method",
+   "text": [
+    "thermoelectric (thermistor) infrared sensor RM-6A, Shanghai Institute of Technical Physics, Chinese Academy of Sciences; Ge immersion lens, 2 to 16 µm"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "thermoelectric",
+    "RM-6A"
+   ],
+   "v2": [
+    "thermoelectric (thermistor) infrared sensor RM-6A, Shanghai Institute of Technical Physics, Chinese Academy of Sciences; Ge immersion lens, 2 to 16 µm"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2019.102974",
+   "field": "spectral_range_um",
+   "text": [
+    2.0,
+    16.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 8,
+   "v1": null,
+   "v2": [
+    2.0,
+    16.0
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2019.102974",
+   "field": "direction",
+   "text": "directional (the sensor views the target through a collimating tube that admits only parallel beams; not hemispherical)",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": "hemispherical",
+   "v2": "directional"
+  },
+  {
+   "record": "10.1016/j.fuproc.2020.106423",
+   "field": "temperature_range_K",
+   "text": [
+    1446.0,
+    1604.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": null,
+   "v2": [
+    1446.0,
+    1604.0
+   ]
+  },
+  {
+   "record": "10.1016/j.expthermflusci.2019.110017",
+   "field": "detection_method",
+   "text": [
+    "AvaSpec-ULS2048-USB2 spectrometer (CCD, 200-1100 nm, 1.1 nm resolution); the text does not say it is fibre-coupled",
+    "Edgertronic SX1 high-speed CMOS camera with an Olympus-Infinity K2 long-distance microscope (2D temperature from the R channel)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": [
+    "fiber optic spectrometer",
+    "Avantes AvaSpec-ULS2048-USB2"
+   ],
+   "v2": [
+    "AvaSpec-ULS2048-USB2 spectrometer (CCD, 200-1100 nm, 1.1 nm resolution); the text does not say it is fibre-coupled",
+    "Edgertronic SX1 high-speed CMOS camera with an Olympus-Infinity K2 long-distance microscope (2D temperature from the R channel)"
+   ]
+  },
+  {
+   "record": "10.1016/j.expthermflusci.2019.110017",
+   "field": "temperature_range_K",
+   "text": [
+    1450.0,
+    1530.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": [
+    1273.0,
+    1673.0
+   ],
+   "v2": [
+    1450.0,
+    1530.0
+   ]
+  },
+  {
+   "record": "10.1109/TIM.2019.2944504",
+   "field": "detection_method",
+   "text": [
+    "two custom-fabricated radiometers (60 mm singlet lens, RG850 filter, 0.2 mm field aperture, 1 m object distance)",
+    "Si photodiode (Hamamatsu S1133-01)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "custom radiometer",
+    "photodiode"
+   ],
+   "v2": [
+    "two custom-fabricated radiometers (60 mm singlet lens, RG850 filter, 0.2 mm field aperture, 1 m object distance)",
+    "Si photodiode (Hamamatsu S1133-01)"
+   ]
+  },
+  {
+   "record": "10.1109/TIM.2019.2944504",
+   "field": "temperature_measurement_method",
+   "text": [
+    "two type K thermocouples (TC Direct 405-038 Class 1) embedded in the Inconel sample–blackbody assembly, monitoring only",
+    "the emissivity is the signal ratio of the two radiometers with sample and cavity in thermal equilibrium; no temperature enters the computation"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "thermocouple",
+    "calculated",
+    "pyrometry on a cavity"
+   ],
+   "v2": [
+    "two type K thermocouples (TC Direct 405-038 Class 1) embedded in the Inconel sample–blackbody assembly, monitoring only",
+    "the emissivity is the signal ratio of the two radiometers with sample and cavity in thermal equilibrium; no temperature enters the computation"
+   ]
+  },
+  {
+   "record": "10.1109/TIM.2019.2944504",
+   "field": "temperature_control_method",
+   "text": [
+    "split tube furnace (Carbolite HST 12/400)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "split tube furnace (Carbolite HST 12/400)"
+   ]
+  },
+  {
+   "record": "10.1088/1361-6501/ab5e9b",
+   "field": "detection_method",
+   "text": [
+    "custom radiation thermometer: extended InGaAs photodiode (Hamamatsu G12183-010K) behind a 2.1-2.5 µm bandpass filter and a 60 mm singlet lens, custom amplifier"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "InGaAs detector photodiode"
+   ],
+   "v2": [
+    "custom radiation thermometer: extended InGaAs photodiode (Hamamatsu G12183-010K) behind a 2.1-2.5 µm bandpass filter and a 60 mm singlet lens, custom amplifier"
+   ]
+  },
+  {
+   "record": "10.1088/1361-6501/ab5e9b",
+   "field": "temperature_measurement_method",
+   "text": [
+    "type K class 1 thermocouple (TC Direct 408-053) in a hole 2 mm beneath the surface, Fluke T3000 FC readout"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "type K class 1 thermocouple (TC Direct 408-053) in a hole 2 mm beneath the surface, Fluke T3000 FC readout"
+   ]
+  },
+  {
+   "record": "10.1088/1361-6501/ab5e9b",
+   "field": "temperature_control_method",
+   "text": [
+    "laboratory hot plate (SCILOGEX MS7-H550-Pro)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "laboratory hot plate (SCILOGEX MS7-H550-Pro)"
+   ]
+  },
+  {
+   "record": "10.1016/j.applthermaleng.2019.114854",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple (R-type, in a 20 mm deep hole drilled into the side of the sample)",
+    "Christiansen wavelength method (for heteropolar dielectric samples)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "thermocouple (R-type, in a 20 mm deep hole drilled into the side of the sample)",
+    "Christiansen wavelength method (for heteropolar dielectric samples)"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-022-03129-3",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple (R-type, inserted into a hole in the side of metallic samples; a second one in the middle of the sample for verification)",
+    "christiansen (polar dielectrics such as SiC, used for the validation sample)",
+    "calculated (heat-flux balance from the heater thermocouple, below 673 K)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 8,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "thermocouple (R-type, inserted into a hole in the side of metallic samples; a second one in the middle of the sample for verification)",
+    "christiansen (polar dielectrics such as SiC, used for the validation sample)",
+    "calculated (heat-flux balance from the heater thermocouple, below 673 K)"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-022-03129-3",
+   "field": "temperature_range_K",
+   "text": "up to 1273 K (heater maximum); measurements reported at 673–1073 K; the lower limit is not stated (the heat-flux method applies below 673 K)",
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 6,
+   "v1": [
+    673.0,
+    1073.0
+   ],
+   "v2": [
+    null,
+    1273.0
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2020.103572",
+   "field": "temperature_measurement_method",
+   "text": [
+    "S-type thermocouple inserted 25 mm into the side of the sample",
+    "colorimeter (ratio) thermometer Fluke Endurance E2RL-F2-L-0-0 watching the surface through the 45° window"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "S-type thermocouple inserted 25 mm into the side of the sample",
+    "colorimeter (ratio) thermometer Fluke Endurance E2RL-F2-L-0-0 watching the surface through the 45° window"
+   ]
+  },
+  {
+   "record": "10.1063/5.0073459",
+   "field": "detection_method",
+   "text": [
+    "InGaAs photodetector (Zolix DInGaAs2200-TE, 800–2200 nm) with six Fabry-Pérot narrow-bandpass filters (1200–1600 nm)",
+    "two choppers (300 Hz blackbody, 400 Hz sample) and two lock-in amplifiers (Stanford Research Systems SR830)",
+    "gold-coated integrating sphere (Labsphere RTC-060-IG) mixing both beams onto one detector"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "InGaAs detector with filters with locking anplifier"
+   ],
+   "v2": [
+    "InGaAs photodetector (Zolix DInGaAs2200-TE, 800–2200 nm) with six Fabry-Pérot narrow-bandpass filters (1200–1600 nm)",
+    "two choppers (300 Hz blackbody, 400 Hz sample) and two lock-in amplifiers (Stanford Research Systems SR830)",
+    "gold-coated integrating sphere (Labsphere RTC-060-IG) mixing both beams onto one detector"
+   ]
+  },
+  {
+   "record": "10.1021/acs.energyfuels.9b03188",
+   "field": "detection_method",
+   "text": [
+    "fibre-optic spectrometer AvaSpec-ULS2048CL-EVO (300-800 nm, 0.43 nm resolution, 6 mm collimating lens probe)",
+    "industrial colour CCD camera MER-030-120GC (RGB image thermometry)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 4,
+   "v1": [
+    "fiber optic spectrometer",
+    "Avantes AvaSpec-ULS2048CL-EVO"
+   ],
+   "v2": [
+    "fibre-optic spectrometer AvaSpec-ULS2048CL-EVO (300-800 nm, 0.43 nm resolution, 6 mm collimating lens probe)",
+    "industrial colour CCD camera MER-030-120GC (RGB image thermometry)"
+   ]
+  },
+  {
+   "record": "10.1021/acs.energyfuels.9b03188",
+   "field": "temperature_range_K",
+   "text": [
+    1000.0,
+    1250.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 7,
+   "v1": null,
+   "v2": [
+    1000.0,
+    1250.0
+   ]
+  },
+  {
+   "record": "10.1109/ACCESS.2021.3096599",
+   "field": "temperature_measurement_method",
+   "text": [
+    "calculated (sample temperature estimated by the Bayesian radiative-transfer model)",
+    "thermocouple attached to the sample with refractory cement (validation)",
+    "pyrometer OPTIX PT 50 and FLIR T640 camera as control devices"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": [
+    "no",
+    "calculated"
+   ],
+   "v2": [
+    "calculated (sample temperature estimated by the Bayesian radiative-transfer model)",
+    "thermocouple attached to the sample with refractory cement (validation)",
+    "pyrometer OPTIX PT 50 and FLIR T640 camera as control devices"
+   ]
+  },
+  {
+   "record": "10.1109/ACCESS.2021.3096599",
+   "field": "temperature_control_method",
+   "text": [
+    "electric furnace (Nabertherm LH 15/12) heating the sample to 1100 °C; measured while cooling on the sample stage"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 11,
+   "v1": [],
+   "v2": [
+    "electric furnace (Nabertherm LH 15/12) heating the sample to 1100 °C; measured while cooling on the sample stage"
+   ]
+  },
+  {
+   "record": "10.1109/ACCESS.2021.3096599",
+   "field": "temperature_range_K",
+   "text": [
+    823.0,
+    1123.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    823.0,
+    1123.0
+   ]
+  },
+  {
+   "record": "10.1016/j.expthermflusci.2021.110379",
+   "field": "detection_method",
+   "text": [
+    "FTIR Bruker 70V (Vertex 70v) with KBr beam splitter",
+    "DTGLaS (DLaTGS) pyroelectric detector",
+    "two ZnSe wire-grid polarizers (Thorlabs WP50H-Z)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "FTIR",
+    "Bruker Vertex 70v"
+   ],
+   "v2": [
+    "FTIR Bruker 70V (Vertex 70v) with KBr beam splitter",
+    "DTGLaS (DLaTGS) pyroelectric detector",
+    "two ZnSe wire-grid polarizers (Thorlabs WP50H-Z)"
+   ]
+  },
+  {
+   "record": "10.1016/j.expthermflusci.2021.110379",
+   "field": "temperature_measurement_method",
+   "text": [
+    "S-type thermocouple in the ceramic plate behind the sample",
+    "surface temperature calculated iteratively from the heat-flux balance (calculated)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "S-type thermocouple in the ceramic plate behind the sample",
+    "surface temperature calculated iteratively from the heat-flux balance (calculated)"
+   ]
+  },
+  {
+   "record": "10.1016/j.expthermflusci.2021.110379",
+   "field": "temperature_range_K",
+   "text": [
+    "573 to 973 (Table 1: 300 to 700 °C, converted); the ceramic plate itself reaches 1150 °C in vacuum and 1400 °C in air"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": null,
+   "v1": null,
+   "v2": [
+    573.0,
+    973.0
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2022.104515",
+   "field": "detection_method",
+   "text": [
+    "FTIR Bruker Vertex 70V with KBr beam splitter and DLaTGS pyroelectric detector; off-axis parabolic gold mirror (f = 406 mm) and aperture"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "FTIR",
+    "Bruker Vertex 70v"
+   ],
+   "v2": [
+    "FTIR Bruker Vertex 70V with KBr beam splitter and DLaTGS pyroelectric detector; off-axis parabolic gold mirror (f = 406 mm) and aperture"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2022.104515",
+   "field": "temperature_measurement_method",
+   "text": [
+    "two S-type thermocouples (furnace ceramic conductor S1, sample internal centre S2); surface centre temperature calculated by one-dimensional conduction and verified with a colorimetric thermometer (Fluke E2RL-F2-L-0-0); equivalent temperature of the measurement area from an infrared camera (Fluke TiX640, 7.5-14 µm)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "thermocouple",
+    "calculated"
+   ],
+   "v2": [
+    "two S-type thermocouples (furnace ceramic conductor S1, sample internal centre S2); surface centre temperature calculated by one-dimensional conduction and verified with a colorimetric thermometer (Fluke E2RL-F2-L-0-0); equivalent temperature of the measurement area from an infrared camera (Fluke TiX640, 7.5-14 µm)"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2022.104515",
+   "field": "temperature_control_method",
+   "text": [
+    "resistance wire heater (Kanthal A-1/APM, 4 mm) under a PID controller (SHIMADEN SR23) fed by the S1 thermocouple, aluminium silicate insulation"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "resistance wire heater (Kanthal A-1/APM, 4 mm) under a PID controller (SHIMADEN SR23) fed by the S1 thermocouple, aluminium silicate insulation"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2022.104515",
+   "field": "temperature_range_K",
+   "text": [
+    723.0,
+    823.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": null,
+   "v2": [
+    723.0,
+    823.0
+   ]
+  },
+  {
+   "record": "10.1007/s10765-021-02813-0",
+   "field": "temperature_range_K",
+   "text": [
+    823.0,
+    1200.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    823.0,
+    1073.0
+   ],
+   "v2": [
+    823.0,
+    1200.0
+   ]
+  },
+  {
+   "record": "10.3390/ma15010235",
+   "field": "detection_method",
+   "text": [
+    "FTIR Bruker Vertex 70 with uncooled DTGS pyroelectric detector (1 mm², 1-20 µm), rapid-scan 60 kHz",
+    "LP4 standard linear photoelectric reference radiation thermometer at 0.65 µm (surface temperature drop)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "FTIR",
+    "Bruker Vertex 70"
+   ],
+   "v2": [
+    "FTIR Bruker Vertex 70 with uncooled DTGS pyroelectric detector (1 mm², 1-20 µm), rapid-scan 60 kHz",
+    "LP4 standard linear photoelectric reference radiation thermometer at 0.65 µm (surface temperature drop)"
+   ]
+  },
+  {
+   "record": "10.3390/ma15010235",
+   "field": "temperature_measurement_method",
+   "text": [
+    "S-type thermocouple at the cavity bottom touching the back of the sample (nominal integrated-blackbody temperature)",
+    "LP4 reference radiation thermometer at 0.65 µm measuring the surface temperature drop",
+    "surface temperature calculated as T_ibb minus the measured drop"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "thermocouple",
+    "calculated"
+   ],
+   "v2": [
+    "S-type thermocouple at the cavity bottom touching the back of the sample (nominal integrated-blackbody temperature)",
+    "LP4 reference radiation thermometer at 0.65 µm measuring the surface temperature drop",
+    "surface temperature calculated as T_ibb minus the measured drop"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2021.122092",
+   "field": "detection_method",
+   "text": [
+    "FTIR Bruker Vertex70 (written without the v)",
+    "DLATGS detector, 1–25 µm"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 6,
+   "v1": [
+    "FTIR",
+    "Bruker Vertex 70v"
+   ],
+   "v2": [
+    "FTIR Bruker Vertex70 (written without the v)",
+    "DLATGS detector, 1–25 µm"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2021.122092",
+   "field": "temperature_measurement_method",
+   "text": [
+    "calculated (temperature inverted together with the emissivity from the two irradiation states)",
+    "near-infrared multi-wavelength pyrometer only monitors the approach to steady state"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "pyrometer"
+   ],
+   "v2": [
+    "calculated (temperature inverted together with the emissivity from the two irradiation states)",
+    "near-infrared multi-wavelength pyrometer only monitors the approach to steady state"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2021.122092",
+   "field": "temperature_range_K",
+   "text": [
+    673.0,
+    1073.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": null,
+   "v2": [
+    673.0,
+    1073.0
+   ]
+  },
+  {
+   "record": "10.1016/j.jqsrt.2022.108277",
+   "field": "temperature_measurement_method",
+   "text": [
+    "R-type thermocouple inserted in a hole in the side of the sample (Armco iron)",
+    "calculated from the radiance at the Christiansen wavelength (silicon carbide)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "R-type thermocouple inserted in a hole in the side of the sample (Armco iron)",
+    "calculated from the radiance at the Christiansen wavelength (silicon carbide)"
+   ]
+  },
+  {
+   "record": "10.1016/j.cryogenics.2023.103671",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": true,
+   "v2": false
+  },
+  {
+   "record": "10.1016/j.cryogenics.2023.103671",
+   "field": "temperature_control_method",
+   "text": [
+    "two-stage G-M cryocooler (Sumitomo RDK-415D) cooling the sample plate through OFHC braids",
+    "eight 5 Ω resistor heaters on the sample plate under a Lake Shore 336 temperature controller"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 4,
+   "v1": [
+    "cryocooler"
+   ],
+   "v2": [
+    "two-stage G-M cryocooler (Sumitomo RDK-415D) cooling the sample plate through OFHC braids",
+    "eight 5 Ω resistor heaters on the sample plate under a Lake Shore 336 temperature controller"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-024-03393-5",
+   "field": "detection_method",
+   "text": [
+    "FTIR Bruker INVENIO R",
+    "DLaTGS, liquid-nitrogen-cooled MCT and liquid-nitrogen-cooled InSb detectors"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "FTIR",
+    "Bruker Invenio R"
+   ],
+   "v2": [
+    "FTIR Bruker INVENIO R",
+    "DLaTGS, liquid-nitrogen-cooled MCT and liquid-nitrogen-cooled InSb detectors"
+   ]
+  },
+  {
+   "record": "10.1007/s10765-024-03393-5",
+   "field": "temperature_measurement_method",
+   "text": [
+    "standardized type S thermocouple with ice-water reference (high-temperature heater, 400 to 1000 °C, inserted about 70 mm into the heater)",
+    "platinum resistance thermometer (medium-temperature heater, 50 to 450 °C)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "standardized type S thermocouple with ice-water reference (high-temperature heater, 400 to 1000 °C, inserted about 70 mm into the heater)",
+    "platinum resistance thermometer (medium-temperature heater, 50 to 450 °C)"
+   ]
+  },
+  {
+   "record": "10.3390/app142210369",
+   "field": "temperature_measurement_method",
+   "text": [
+    "contact temperature sensor (type not named) in a hole drilled in the heating stage near the sample surface",
+    "COMSOL simulation of the stage-to-surface difference (0.01–0.02 °C) justifying the sensor position"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 6,
+   "v1": [
+    "Calculated"
+   ],
+   "v2": [
+    "contact temperature sensor (type not named) in a hole drilled in the heating stage near the sample surface",
+    "COMSOL simulation of the stage-to-surface difference (0.01–0.02 °C) justifying the sensor position"
+   ]
+  },
+  {
+   "record": "10.3390/app142210369",
+   "field": "temperature_control_method",
+   "text": [
+    "heating film (100 mm square) on the sample stage with a customized PID controller",
+    "thermoelectric cooler (TEC1-12706K10) and copper braided strap to a liquid nitrogen device (blackbody cooling)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": null,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "heating film (100 mm square) on the sample stage with a customized PID controller",
+    "thermoelectric cooler (TEC1-12706K10) and copper braided strap to a liquid nitrogen device (blackbody cooling)"
+   ]
+  },
+  {
+   "record": "10.3390/app142210369",
+   "field": "temperature_range_K",
+   "text": [
+    253.0,
+    373.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    213.0,
+    373.0
+   ],
+   "v2": [
+    253.0,
+    373.0
+   ]
+  },
+  {
+   "record": "10.1007/s10765-024-03433-0",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 8,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.1007/s10765-024-03433-0",
+   "field": "spectral_range_um",
+   "text": [
+    1.5,
+    5.2
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 8,
+   "v1": null,
+   "v2": [
+    1.5,
+    5.2
+   ]
+  },
+  {
+   "record": "10.1007/s10765-024-03433-0",
+   "field": "temperature_control_method",
+   "text": [
+    "thermostat with silicone-oil heat-transfer fluid (Huber Ministat 240) through a copper pipe",
+    "auxiliary NiCr resistance heater under LabVIEW PID control"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 5,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "thermostat with silicone-oil heat-transfer fluid (Huber Ministat 240) through a copper pipe",
+    "auxiliary NiCr resistance heater under LabVIEW PID control"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2024.125975",
+   "field": "spectral",
+   "text": false,
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2024.125975",
+   "field": "spectral_range_um",
+   "text": [
+    3.0,
+    5.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": null,
+   "v2": [
+    3.0,
+    5.0
+   ]
+  },
+  {
+   "record": "10.1016/j.ijheatmasstransfer.2024.125975",
+   "field": "temperature_measurement_method",
+   "text": [
+    "Pt-Rh30/Pt-Rh6 double hot thermocouple (DHTT)",
+    "surface temperature corrected by a cylindrical conduction model calibrated at the melting point"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "thermocouple",
+    "DHTT"
+   ],
+   "v2": [
+    "Pt-Rh30/Pt-Rh6 double hot thermocouple (DHTT)",
+    "surface temperature corrected by a cylindrical conduction model calibrated at the melting point"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2023.105060",
+   "field": "temperature_measurement_method",
+   "text": [
+    "platinum-rhodium thermocouples (two at the centre of the back surface, one 10 mm from the centre of the front surface, one on the front-cavity wall)",
+    "thermal imager 2.0 to 5.7 µm for the surface uniformity",
+    "calculated: the sample temperature is inverted from the multispectral signals, the method's own output"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "Thermocouple",
+    "thermal imager"
+   ],
+   "v2": [
+    "platinum-rhodium thermocouples (two at the centre of the back surface, one 10 mm from the centre of the front surface, one on the front-cavity wall)",
+    "thermal imager 2.0 to 5.7 µm for the surface uniformity",
+    "calculated: the sample temperature is inverted from the multispectral signals, the method's own output"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2023.105060",
+   "field": "temperature_control_method",
+   "text": [
+    "synergistic heating: a rectangular back cavity with three silicon-molybdenum bars (electric) on the back surface and a high-power CO2 laser (10.6 µm) on the front surface, the power of both regulated by a built-in program on the thermocouple readings"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [],
+   "v2": [
+    "synergistic heating: a rectangular back cavity with three silicon-molybdenum bars (electric) on the back surface and a high-power CO2 laser (10.6 µm) on the front surface, the power of both regulated by a built-in program on the thermocouple readings"
+   ]
+  },
+  {
+   "record": "10.1016/j.infrared.2023.105060",
+   "field": "temperature_range_K",
+   "text": [
+    1273.0,
+    1873.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 11,
+   "v1": [
+    1473.0,
+    1873.0
+   ],
+   "v2": [
+    1273.0,
+    1873.0
+   ]
+  },
+  {
+   "record": "10.1007/s00340-024-08331-9",
+   "field": "detection_method",
+   "text": [
+    "FTIR",
+    "Simex FT-805 with MCT detector",
+    "thermocouple power meter (integral radiometer, 0.19 to 20 µm, 17.5 mm detector)",
+    "two radiation pyrometers (8 to 9.7 µm and 5.14 µm) for the radiative temperature"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "FTIR",
+    "Simex FT-805"
+   ],
+   "v2": [
+    "FTIR",
+    "Simex FT-805 with MCT detector",
+    "thermocouple power meter (integral radiometer, 0.19 to 20 µm, 17.5 mm detector)",
+    "two radiation pyrometers (8 to 9.7 µm and 5.14 µm) for the radiative temperature"
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2023.113999",
+   "field": "detection_method",
+   "text": [
+    "FTIR Bruker Vertex 70V with LN2-cooled MCT (InfraRed Associates D316/B) and LHe-cooled Si-composite bolometer (IRlabs CA-CF-BOLO-3POS); cooled chopper and lock-in amplifier (SR830) in the far infrared"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "FTIR",
+    "Bruker Vertex 70v"
+   ],
+   "v2": [
+    "FTIR Bruker Vertex 70V with LN2-cooled MCT (InfraRed Associates D316/B) and LHe-cooled Si-composite bolometer (IRlabs CA-CF-BOLO-3POS); cooled chopper and lock-in amplifier (SR830) in the far infrared"
+   ]
+  },
+  {
+   "record": "10.1016/j.measurement.2023.113999",
+   "field": "temperature_control_method",
+   "text": [
+    "heating body (heater type not named) in a liquid-nitrogen-cooled cryogenic sample chamber"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [],
+   "v2": [
+    "heating body (heater type not named) in a liquid-nitrogen-cooled cryogenic sample chamber"
+   ]
+  },
+  {
+   "record": "10.1109/TIM.2024.3457934",
+   "field": "spectral_range_um",
+   "text": [
+    0.9,
+    1.7
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    1.0,
+    1.6
+   ],
+   "v2": [
+    0.9,
+    1.7
+   ]
+  },
+  {
+   "record": "10.1109/TIM.2024.3457934",
+   "field": "direction",
+   "text": "normal",
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": null,
+   "v2": "normal"
+  },
+  {
+   "record": "10.1109/TIM.2024.3457934",
+   "field": "temperature_measurement_method",
+   "text": [
+    "colorimetric (two-colour) thermometer Fluke Endurance (573–1473 K) and colorimetric pyrometer Ircon Modline 5 (1273–3273 K)",
+    "multispectral method correcting the sample temperature from the spectrometer signal against the blackbody",
+    "K-type thermocouples on the chamber wall (surroundings)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "pyrometer"
+   ],
+   "v2": [
+    "colorimetric (two-colour) thermometer Fluke Endurance (573–1473 K) and colorimetric pyrometer Ircon Modline 5 (1273–3273 K)",
+    "multispectral method correcting the sample temperature from the spectrometer signal against the blackbody",
+    "K-type thermocouples on the chamber wall (surroundings)"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2024.109454",
+   "field": "detection_method",
+   "text": [
+    "FTIR (custom: corner-mirror interferometer module 350-8000 cm-1 with a liquid-nitrogen-cooled MCT detector)",
+    "infrared focal plane array 8-14 µm (384 × 288) for aiming and thermal imaging",
+    "built-in flat-plate calibration radiation source at 473 K"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    "FTIR"
+   ],
+   "v2": [
+    "FTIR (custom: corner-mirror interferometer module 350-8000 cm-1 with a liquid-nitrogen-cooled MCT detector)",
+    "infrared focal plane array 8-14 µm (384 × 288) for aiming and thermal imaging",
+    "built-in flat-plate calibration radiation source at 473 K"
+   ]
+  },
+  {
+   "record": "10.1364/OE.547412",
+   "field": "temperature_measurement_method",
+   "text": [
+    "calculated (temperature inverted from the multispectral data)",
+    "temperature sensor on the steel surface of the remote target (validation; type not stated)",
+    "blackbody setpoint as true temperature"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 8,
+   "v1": [
+    "No",
+    "calculated"
+   ],
+   "v2": [
+    "calculated (temperature inverted from the multispectral data)",
+    "temperature sensor on the steel surface of the remote target (validation; type not stated)",
+    "blackbody setpoint as true temperature"
+   ]
+  },
+  {
+   "record": "10.1364/OE.547412",
+   "field": "temperature_range_K",
+   "text": [
+    378.0,
+    890.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 13,
+   "v1": null,
+   "v2": [
+    378.0,
+    890.0
+   ]
+  },
+  {
+   "record": "10.1109/TIM.2025.3551925",
+   "field": "temperature_measurement_method",
+   "text": [
+    "pyrometer with its emissivity set to 1, reading the radiance temperatures T0–T3 before, during and after the occlusion",
+    "sample surface temperature change ΔT solved together with the emissivity from equations (5)–(7)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "calculated"
+   ],
+   "v2": [
+    "pyrometer with its emissivity set to 1, reading the radiance temperatures T0–T3 before, during and after the occlusion",
+    "sample surface temperature change ΔT solved together with the emissivity from equations (5)–(7)"
+   ]
+  },
+  {
+   "record": "10.1109/TIM.2025.3551925",
+   "field": "temperature_range_K",
+   "text": [
+    773.0,
+    1473.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    893.0,
+    1093.0
+   ],
+   "v2": [
+    773.0,
+    1473.0
+   ]
+  },
+  {
+   "record": "10.3390/s25020487",
+   "field": "detection_method",
+   "text": [
+    "two pyrometers: Optris 2MH-CF4 at 1.6 µm (quartz transparent, reads the material inside the holder) and Optris CT Laser LT with CF2 optics, 7-14 µm (quartz opaque, reads the holder)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": [
+    "pyrometer"
+   ],
+   "v2": [
+    "two pyrometers: Optris 2MH-CF4 at 1.6 µm (quartz transparent, reads the material inside the holder) and Optris CT Laser LT with CF2 optics, 7-14 µm (quartz opaque, reads the holder)"
+   ]
+  },
+  {
+   "record": "10.3390/s25020487",
+   "field": "spectral",
+   "text": false,
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 1,
+   "v1": null,
+   "v2": false
+  },
+  {
+   "record": "10.3390/s25020487",
+   "field": "spectral_range_um",
+   "text": [
+    1.6,
+    14.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 5,
+   "v1": null,
+   "v2": [
+    1.6,
+    14.0
+   ]
+  },
+  {
+   "record": "10.3390/s25020487",
+   "field": "temperature_range_K",
+   "text": [
+    null,
+    1023.0
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Opus 5.5), second pass",
+   "date": "2026-11-30",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)",
+   "page": 6,
+   "v1": [
+    null,
+    973.0
+   ],
+   "v2": [
+    null,
+    1023.0
+   ]
+  },
+  {
+   "record": "10.1016/j.applthermaleng.2025.127648",
+   "field": "detection_method",
+   "text": [
+    "fibre optic spectrometer NIRQuest512-2.5 with Hamamatsu InGaAs 512-pixel linear array detector (0.9-2.5 µm)",
+    "fibre QP-200-0.5-NIR-ST and collimator 74UV (0.2-2.5 µm) with aperture diaphragm"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 2,
+   "v1": [
+    "fiber optic spectrometer",
+    "NIRQuest512-2.5"
+   ],
+   "v2": [
+    "fibre optic spectrometer NIRQuest512-2.5 with Hamamatsu InGaAs 512-pixel linear array detector (0.9-2.5 µm)",
+    "fibre QP-200-0.5-NIR-ST and collimator 74UV (0.2-2.5 µm) with aperture diaphragm"
+   ]
+  },
+  {
+   "record": "10.1016/j.applthermaleng.2025.127648",
+   "field": "temperature_measurement_method",
+   "text": [
+    "armored K-type thermocouple with shield grounding wire, in a 1.5 mm hole reaching the centre of the measurement area",
+    "thermal imager Fluke TiX640 for the temperature uniformity of the measured area (its emissivity setting tuned to the thermocouple reading)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "thermocouple"
+   ],
+   "v2": [
+    "armored K-type thermocouple with shield grounding wire, in a 1.5 mm hole reaching the centre of the measurement area",
+    "thermal imager Fluke TiX640 for the temperature uniformity of the measured area (its emissivity setting tuned to the thermocouple reading)"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2025.109809",
+   "field": "detection_method",
+   "text": [
+    "FTIR Bruker Vertex 70V with KBr beam splitter and DLaTGS detector; 6X reflective beam reducer, three apertures, a plane mirror and four off-axis parabolic gold mirrors"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "FTIR",
+    "Bruker Vertex 70v"
+   ],
+   "v2": [
+    "FTIR Bruker Vertex 70V with KBr beam splitter and DLaTGS detector; 6X reflective beam reducer, three apertures, a plane mirror and four off-axis parabolic gold mirrors"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2025.109809",
+   "field": "spectral_range_um",
+   "text": [
+    3.0,
+    20.0
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 1,
+   "v1": [
+    3.0,
+    12.0
+   ],
+   "v2": [
+    3.0,
+    20.0
+   ]
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2025.109809",
+   "field": "temperature_control_method",
+   "text": [
+    "customized spiral silicon-molybdenum rod heater (2.5 turns, 45 mm large diameter) with a PID controller (±1 K), inside a water-cooled double-shell spherical furnace lined with mullite fibreboard"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 3,
+   "v1": [
+    "electric heater"
+   ],
+   "v2": [
+    "customized spiral silicon-molybdenum rod heater (2.5 turns, 45 mm large diameter) with a PID controller (±1 K), inside a water-cooled double-shell spherical furnace lined with mullite fibreboard"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2025.110629",
+   "field": "detection_method",
+   "text": [
+    "grating spectrometer Zolix Omni-λ3007i",
+    "electro-cooled InGaAs detector DInGaAs2600-TE",
+    "mechanical chopper SR540 and lock-in amplifier SR860 (Stanford Research Systems)"
+   ],
+   "verdict": "incomplete",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 4,
+   "v1": [
+    "spectrometer",
+    "Zolix Omin-3007i"
+   ],
+   "v2": [
+    "grating spectrometer Zolix Omni-λ3007i",
+    "electro-cooled InGaAs detector DInGaAs2600-TE",
+    "mechanical chopper SR540 and lock-in amplifier SR860 (Stanford Research Systems)"
+   ]
+  },
+  {
+   "record": "10.1016/j.ijthermalsci.2025.110629",
+   "field": "temperature_measurement_method",
+   "text": [
+    "thermocouple (of the heater)"
+   ],
+   "verdict": "corrected",
+   "coder": "assistant (Claude Fable 5.1), first pass",
+   "date": "2026-11-29",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)",
+   "page": 6,
+   "v1": [],
+   "v2": [
+    "thermocouple (of the heater)"
+   ]
+  }
+ ],
+ "location_and_records": [
+  {
+   "record": "10.1016/s0031-8914(54)80182-0",
+   "field": "location",
+   "database": "US",
+   "text": "Arnhem, NL (Research Department of the N.V. KEMA)",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  },
+  {
+   "record": "10.1103/PhysRev.10.377",
+   "field": "location.city",
+   "database": "Cincinnati",
+   "text": "Cleveland (Nela Research Laboratory, General Electric)",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  },
+  {
+   "record": "10.1109/LGRS.2017.2772783",
+   "field": "location.city",
+   "database": "Gaithersburg",
+   "text": "Boulder (NIST)",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  },
+  {
+   "record": "noid-maki1960normalspectralemissivityinfrared",
+   "field": "record",
+   "database": "a second record of noid-maki1960emissivity",
+   "text": "duplicate: remove, keep noid-maki1960emissivity",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  }
+ ]
+}

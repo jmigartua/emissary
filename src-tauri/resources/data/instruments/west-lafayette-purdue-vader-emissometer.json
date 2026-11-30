@@ -1,0 +1,140 @@
+{
+  "instrument_key": "west-lafayette-purdue-vader-emissometer",
+  "name": "Purdue high-temperature emissometer for porous and particulate dielectrics (heated SiC cavity, cold sight tube, Barnes radiometer)",
+  "institution": "School of Mechanical Engineering, Purdue University",
+  "city": "West Lafayette",
+  "country": "US",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1063/1.1139125",
+      "year": 1986,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1063/1.1139125": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "pyroelectric"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "alumina (Coors AD 995, 99.5 % pure)"
+      ],
+      "page": 5
+    },
+    "domain": {
+      "value": [
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "The code is the authors' own (HP 85 BASIC environment implied, not named); its sequence is described: steady-state monitoring, triggered thermocouple and radiometer readings every 0.1 s (20 voltmeter readings at 5 ms), 5 s record, upload to a VAX 11/780. No bus or protocol named.",
+      "page": 3
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "note": "A 1986 Kline–McClintock propagation, not a GUM budget by name: four sources (V_H, V_B, V_Z, the cavity emittance), each with its sensitivity, combined in quadrature at 95 % confidence; the cavity-emittance term estimated from the measured wall non-uniformity.",
+      "page": 6
+    },
+    "V06": {
+      "stated": "yes",
+      "U": null,
+      "k": 2,
+      "relative": true,
+      "wavelength_um": "2 to 8 (and outside it)",
+      "temperature_K": "823 to 1593 (550 to 1320 °C)",
+      "note": "Bounds («better than» figures), so U is left null; 20:1 odds is the paper's 95 % confidence interval (2σ), recorded as k = 2.",
+      "page": 6
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "page": 2
+    },
+    "V08": {
+      "value": "alumina or other ceramic",
+      "compared_against": "literature",
+      "page": 5
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 5
+    },
+    "V10": {
+      "value": "air",
+      "page": 4
+    },
+    "V11": {
+      "largest_mm": 67.7,
+      "spot_mm": 20,
+      "shape": "disc",
+      "page": 2
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 2
+    }
+  },
+  "coding": {
+    "coded_on": "10.1063/1.1139125",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "instrument_key": "shenyang-neu-quartz-tube-fibre-spectrometer",
+  "name": "NEU multi-wavelength emissivity apparatus (vacuum quartz-tube furnace, movable shielding sleeve, Ideaoptics FX4000 fibre spectrometer)",
+  "institution": "College of Information Science and Engineering, Northeastern University",
+  "city": "Shenyang",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1007/s10765-016-2142-1",
+      "year": 2016,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1007/s10765-016-2142-1": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "not stated",
+      "page": null
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "GCr15 bearing steel, not oxidized",
+        "GCr15 with 15.3 µm oxide film",
+        "GCr15 with 26.7 µm oxide film"
+      ],
+      "page": 6
+    },
+    "domain": {
+      "value": [
+        "materials processing"
+      ],
+      "page": 2
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "Results are curves (Figs. 5-7, 9) and two fitted emissivity-wavelength functions (Eqs. 10-11); Table 1 is the uncertainty budget.",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "note": "Seven type B components (thermocouple, thermocouple-surface difference, spectrometer, surface uniformity, outside radiation, sleeve reflection, wavelength resolution) with partial-derivative sensitivities, combined in quadrature (Eqs. 7-8).",
+      "page": 9
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.0133,
+      "k": null,
+      "relative": false,
+      "wavelength_um": 0.8,
+      "temperature_K": 1273,
+      "note": "Absolute emissivity units, a combined standard uncertainty (no coverage factor stated); 1000 °C converted to 1273 K.",
+      "page": 9
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "no",
+      "note": "The black body is not described; the traceability stated is the thermocouple's certification by a provincial metrology institute.",
+      "page": 5
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "nothing",
+      "note": "No validation sample. The emissivity trend is called «similar to that previously reported [16]», and the field test compares temperatures with a two-colour thermometer, not emissivities.",
+      "page": null
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "note": "Sleeve temperature 118-133 °C measured by a NiCr/NiSi thermocouple; the reflected term is computed, neglected in the equation and kept as component u_B6 (1.8e-4) of the budget.",
+      "page": 3
+    },
+    "V10": {
+      "value": "vacuum",
+      "page": 4
+    },
+    "V11": {
+      "largest_mm": 20,
+      "spot_mm": 0.5,
+      "shape": "square",
+      "page": 5
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/s10765-016-2142-1",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

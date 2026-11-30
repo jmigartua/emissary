@@ -29,7 +29,7 @@
       "thermocouple"
     ],
     "temperature_control_method": [
-      "electic heater"
+      "electric heater (resistive spiral wire between two metallic plates behind the sample, computer-controlled PID)"
     ],
     "temperature_range_K": [
       300.0,
@@ -38,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -59,8 +59,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "ES",
@@ -143,5 +148,59 @@
       "10.1364/AO.54.008700",
       "10.3390/s21186252"
     ]
+  },
+  "instrument_key": "leioa-upvehu-hairl",
+  "scope": {
+    "value": "in scope",
+    "reason": "First description of the UPV/EHU vacuum FTIR emissometer (HAIRL)."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "Armco iron (99.8 % pure), three surface states"
+      ],
+      "page": 6
+    },
+    "domain": {
+      "value": [
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 3,
+      "v1": [
+        "electic heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

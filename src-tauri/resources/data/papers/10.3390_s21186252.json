@@ -26,21 +26,22 @@
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "thermocouple",
-      "radiation thermometer",
-      "calculated"
+      "platinum resistance thermometer Pt100 (vessel wall)",
+      "radiation thermometers Sensortherm Metis MY84 and M316 (blackbody and specimen holes)",
+      "surface temperature calculated by extrapolation from two radiation-thermometer readings",
+      "Christiansen wavelength for oxide ceramics"
     ],
     "temperature_control_method": [
       "induction heating"
     ],
     "temperature_range_K": [
-      373.0,
+      325.0,
       2400.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -61,8 +62,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method corrected from the paper's text, p. 7 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 15 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -119,5 +129,76 @@
       "10.1117/12.560602",
       "10.3390/s25020487"
     ]
+  },
+  "instrument_key": "wurzburg-zae-emma",
+  "scope": {
+    "value": "in scope",
+    "reason": "Upgrade of the EMMA FTIR emissometer (new vacuum vessel, inductive heating, mirror arm) up to 2400 K."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 5
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 6
+    },
+    "materials_measured": {
+      "value": [
+        "Nextel-Velvet-Coating 811-21 on aluminium",
+        "polished copper",
+        "tungsten"
+      ],
+      "page": 10
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "aerospace",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "upgrade",
+    "role": "upgrade",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "corrected",
+      "page": 7,
+      "v1": [
+        "thermocouple",
+        "radiation thermometer",
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 15,
+      "v1": [
+        373.0,
+        2400.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

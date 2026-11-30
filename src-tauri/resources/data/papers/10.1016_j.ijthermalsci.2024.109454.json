@@ -14,7 +14,9 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR"
+      "FTIR (custom: corner-mirror interferometer module 350-8000 cm-1 with a liquid-nitrogen-cooled MCT detector)",
+      "infrared focal plane array 8-14 µm (384 × 288) for aiming and thermal imaging",
+      "built-in flat-plate calibration radiation source at 473 K"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -35,7 +37,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -56,8 +58,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -100,5 +107,64 @@
       "10.1088/1361-6501/ab5e9b",
       "10.1088/1681-7575/ab84ff"
     ]
+  },
+  "instrument_key": "harbin-hit-built-in-calibration-source",
+  "scope": {
+    "value": "in scope",
+    "reason": "New directional FTIR emissometer with a built-in calibration source traced to a cavity blackbody."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "GH5188 superalloy (pre-oxidised at 1473 K)",
+        "SiC",
+        "316L stainless steel"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "nuclear",
+        "solar",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": [
+        "FTIR"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

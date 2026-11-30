@@ -37,7 +37,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -59,7 +59,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -110,5 +111,49 @@
       "10.1007/s10765-013-1400-8",
       "10.1088/1674-1056/25/4/047801"
     ]
+  },
+  "instrument_key": "harbin-hit-ftir-radiometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "First description of the HIT FTIR emissometer calibrated against two reference blackbodies."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "MCT",
+        "Si"
+      ],
+      "page": 1
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "black paint surface"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
   }
 }

@@ -1,0 +1,266 @@
+{
+ "version": "2.0.0",
+ "unit": "the instrument (instrument_key), with the publications that describe it listed; a later upgrade paper updates the row and keeps the earlier publication as history",
+ "variables": [
+  {
+   "id": "V01",
+   "name": "integration_tools",
+   "question": "Does the publication name the tools that integrate the instrument's devices into its control computer (programming environment, control software, bus or protocol)?",
+   "values": [
+    "not named",
+    "named, proprietary",
+    "named, open",
+    "own code described"
+   ],
+   "today": "6 of 139 publications name them, all proprietary (thesis p. 91)"
+  },
+  {
+   "id": "V02",
+   "name": "control_scheme",
+   "question": "Is the control and monitoring scheme described (how the sample temperature is controlled, how devices are sequenced, what is logged)?",
+   "values": [
+    "not described",
+    "qualitative",
+    "with parameters (controller type, period, setpoints)"
+   ]
+  },
+  {
+   "id": "V03",
+   "name": "software_availability",
+   "question": "Is acquisition or processing software released?",
+   "values": [
+    "none",
+    "on request",
+    "open repository",
+    "open repository with a persistent identifier"
+   ]
+  },
+  {
+   "id": "V04",
+   "name": "data_availability",
+   "question": "Are the measured emissivity data released, and in what form?",
+   "values": [
+    "none",
+    "on request",
+    "tables in the paper",
+    "supplementary file",
+    "repository",
+    "repository with uncertainty per value"
+   ],
+   "note": "«on request» added 29 Nov 2026 after the first pass: several papers release nothing but say the data are available from the authors on request."
+  },
+  {
+   "id": "V05",
+   "name": "uncertainty_budget",
+   "question": "How is the measurement uncertainty stated?",
+   "values": [
+    "none",
+    "a single number",
+    "qualitative discussion of sources",
+    "GUM-type budget (sources, sensitivities, combination)",
+    "Monte Carlo propagation"
+   ]
+  },
+  {
+   "id": "V06",
+   "name": "stated_uncertainty",
+   "question": "If a combined or expanded uncertainty of the spectral emissivity is stated, record it with its coverage factor, wavelength and temperature.",
+   "values": [
+    "value (U or u), k, wavelength in µm, temperature in K, condition as written"
+   ],
+   "note": "A number without k is recorded as such; a relative and an absolute value are both recorded if given."
+  },
+  {
+   "id": "V07",
+   "name": "reference_sources",
+   "question": "What are the radiance references and how are they traceable?",
+   "values": [
+    "one blackbody",
+    "two blackbodies (two-temperature method)",
+    "regression over several temperatures",
+    "modified two-temperature (one room-temperature reference)",
+    "other",
+    "unclear"
+   ],
+   "extra": [
+    "traceability stated (calibration certificate, NMI) yes/no",
+    "reference emissivity and its uncertainty stated yes/no"
+   ]
+  },
+  {
+   "id": "V08",
+   "name": "check_material",
+   "question": "Which material, if any, validates or commissions the instrument, and against what?",
+   "values": [
+    "none",
+    "silicon carbide",
+    "NEXTEL or another black coating",
+    "platinum or Pt-10Rh",
+    "oxidised Inconel",
+    "boron nitride",
+    "alumina or other ceramic",
+    "other"
+   ],
+   "extra": [
+    "compared against: literature | another instrument | an NMI | nothing"
+   ]
+  },
+  {
+   "id": "V09",
+   "name": "background_correction",
+   "question": "Is the reflected surroundings radiation accounted for, and how?",
+   "values": [
+    "not mentioned",
+    "mentioned, not quantified",
+    "blacksur or enclosure approximation",
+    "measured or modelled with a stated term"
+   ]
+  },
+  {
+   "id": "V10",
+   "name": "atmosphere",
+   "question": "Under what atmosphere are measurements made?",
+   "values": [
+    "vacuum",
+    "air",
+    "inert gas",
+    "controlled or several",
+    "not stated"
+   ]
+  },
+  {
+   "id": "V11",
+   "name": "sample_geometry",
+   "question": "Sample size and shape, and the measured spot.",
+   "values": [
+    "largest dimension in mm; spot in mm; free text"
+   ]
+  },
+  {
+   "id": "V12",
+   "name": "lab_type",
+   "question": "Who built it?",
+   "values": [
+    "national metrology institute",
+    "university",
+    "research centre or agency",
+    "industry",
+    "mixed"
+   ]
+  },
+  {
+   "id": "V13",
+   "name": "comparison_participation",
+   "question": "Has the instrument taken part in a published comparison?",
+   "values": [
+    "none",
+    "bilateral",
+    "multilateral (CCT or EURAMET)",
+    "round robin"
+   ]
+  },
+  {
+   "id": "V14",
+   "name": "measurement_type",
+   "question": "What is measured (the thesis's Table 1.2 class, missing from the released database)?",
+   "values": [
+    "spectral",
+    "band-integrated",
+    "monochromatic",
+    "total"
+   ]
+  },
+  {
+   "id": "V15",
+   "name": "heating_class",
+   "question": "The heating family (the thesis's Fig. 1.5 class, missing as a field).",
+   "values": [
+    "electric furnace or heater",
+    "induction",
+    "laser",
+    "Joule (current through the sample)",
+    "combustion or torch",
+    "electron beam",
+    "lamps or solar",
+    "cooling (cryogenic or fluid)",
+    "other or several",
+    "not heated",
+    "not stated"
+   ],
+   "note": "«not stated» added 29 Nov 2026 after the first pass: three short papers give a range but never say how the sample is heated."
+  },
+  {
+   "id": "V16",
+   "name": "instrument_key",
+   "question": "Which instrument lineage does the record belong to (the Emissary heuristic made explicit)?",
+   "values": [
+    "a key per instrument; the records of one instrument share it"
+   ]
+  }
+ ],
+ "procedure": [
+  "Code from the publication's text, figures and supplementary material; record the page or figure for every value.",
+  "Two screeners on at least 30 % of the instruments, chosen at random across eras; Cohen's kappa per variable in TB3.",
+  "An instrument with several publications is coded on the most complete one; the others are listed.",
+  "«Unclear» is a value, never a blank; blanks mean «not yet coded»."
+ ],
+ "hardware": {
+  "detectors": [
+   "MCT",
+   "InSb",
+   "InGaAs",
+   "DTGS",
+   "pyroelectric",
+   "bolometer",
+   "thermopile",
+   "Golay",
+   "photomultiplier",
+   "photodiode",
+   "Si",
+   "PbS",
+   "other",
+   "not stated"
+  ],
+  "reference_type": [
+   "cavity blackbody",
+   "flat-plate blackbody",
+   "variable-temperature blackbody",
+   "fixed point",
+   "heat-pipe blackbody",
+   "other",
+   "none",
+   "not stated"
+  ],
+  "signal_recovery": [
+   "none",
+   "chopper only",
+   "chopper and lock-in",
+   "lock-in only",
+   "interferometer modulation",
+   "not stated"
+  ],
+  "domain": [
+   "metrology",
+   "fundamental",
+   "aerospace",
+   "energy",
+   "solar",
+   "planetary",
+   "nuclear",
+   "materials processing",
+   "other",
+   "not stated"
+  ]
+ },
+ "verdicts": [
+  "confirmed",
+  "corrected",
+  "incomplete",
+  "unverifiable"
+ ],
+ "scope": [
+  "in scope",
+  "marginal",
+  "out of scope"
+ ]
+}

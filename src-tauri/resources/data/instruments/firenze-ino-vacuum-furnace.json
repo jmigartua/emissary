@@ -1,0 +1,152 @@
+{
+  "instrument_key": "firenze-ino-vacuum-furnace",
+  "name": "CNR-INO high-vacuum electric furnace facility for spectral normal emittance (BioRad Excalibur FTIR, C.I. Systems SR-2 blackbody)",
+  "institution": "CNR-INO National Institute of Optics",
+  "city": "Firenze",
+  "country": "IT",
+  "lab_type": "research centre or agency",
+  "records": [
+    {
+      "id": "10.1364/AO.54.008700",
+      "year": 2015,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    },
+    {
+      "id": "10.1117/12.2208334",
+      "year": 2016,
+      "role": "application",
+      "is_new_apparatus": "reuse",
+      "coded_on": false
+    }
+  ],
+  "lineage": {
+    "state": "confirmed",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1364/AO.54.008700": "in scope",
+    "10.1117/12.2208334": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "hafnium carbide (HfC, dense)",
+        "tantalum diboride (TaB2, 70 %, 80 % and 90 % density)"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "solar",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "Results only as figures (Figs. 3-7).",
+      "page": null
+    },
+    "V05": {
+      "value": "a single number",
+      "note": "One dominant source named (the sample temperature, 50 K) and the resulting figure; no budget.",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 10,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "4 to 20",
+      "temperature_K": 1080,
+      "note": "No coverage factor; U recorded for the longer wavelengths, 20 % below 4 µm.",
+      "page": 5
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "unclear",
+      "reference_emissivity_stated": "no",
+      "note": "The blackbody (C.I. Systems SR-2) is set to the sample's temperature and viewed along an identical optical path, so no transfer function is needed; «calibrated» without saying against what.",
+      "page": 2
+    },
+    "V08": {
+      "value": "alumina or other ceramic",
+      "compared_against": "another instrument",
+      "note": "The ceramics are ultra-high-temperature ceramics (HfC, TaB2) measured before on MEDIASE (PROMES-CNRS solar furnace) at 2.7, 5, 5.5 and 8-14 µm; temperature ranges do not overlap (INO up to about 1100 K, MEDIASE from 1100 K). Also compared with emittance from room-temperature reflectance (Kirchhoff).",
+      "page": 3
+    },
+    "V09": {
+      "value": "mentioned, not quantified",
+      "page": 3
+    },
+    "V10": {
+      "value": "vacuum",
+      "page": 2
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": null,
+      "shape": "disc",
+      "page": 3
+    },
+    "V12": {
+      "value": "research centre or agency",
+      "page": 1
+    },
+    "V13": {
+      "value": "bilateral",
+      "page": 1
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 2
+    }
+  },
+  "coding": {
+    "coded_on": "10.1364/AO.54.008700",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

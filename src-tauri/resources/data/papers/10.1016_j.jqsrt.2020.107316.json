@@ -38,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,7 +60,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -104,5 +105,49 @@
     "cited_by": [
       "scopus_77957053134"
     ]
+  },
+  "instrument_key": "braunschweig-ptb-emaf",
+  "scope": {
+    "value": "in scope",
+    "reason": "Upgrade of the PTB EMAF FTIR emissometer with a sample holder for semi-transparent materials, validated on PTFE."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 8
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 8
+    },
+    "materials_measured": {
+      "value": [
+        "natural PTFE foil (0.5 mm)"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "materials processing",
+        "energy"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "upgrade",
+    "role": "upgrade",
+    "verified_by": null,
+    "state": "first pass"
   }
 }

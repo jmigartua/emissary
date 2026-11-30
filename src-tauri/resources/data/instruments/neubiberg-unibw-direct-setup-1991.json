@@ -1,0 +1,150 @@
+{
+  "instrument_key": "neubiberg-unibw-direct-setup-1991",
+  "name": "UniBw München 'direct' radiation apparatus (probe furnace, thermostatic cavity, grid-grating monochromator, LN2-cooled InSb, lock-in)",
+  "institution": "Universität der Bundeswehr München, Institut für Thermodynamik",
+  "city": "Neubiberg (München)",
+  "country": "DE",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1007/BF01589994",
+      "year": 1991,
+      "role": "application",
+      "is_new_apparatus": "reuse",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Braun 1987 (ZfW 11, 113-120)",
+      "Braun, Lippig, Straub, Waibel 1988 (J. Non-Equilib. Thermodyn. 13, 95-105)",
+      "Waibel and Lippig 1990 (internal report for MBB)"
+    ]
+  },
+  "scope": {
+    "10.1007/BF01589994": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "InSb"
+      ],
+      "page": 4
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "tungsten",
+        "niobium",
+        "Pt-10Rh (natural, and plated with Si3N4 on NiCr)",
+        "polished steel",
+        "CrNi steel V2A",
+        "Haynes and Nimonic alloys",
+        "sintered metal IN 100",
+        "thermocolour coatings",
+        "propane flame (emission spectrum)"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "A PC program written for the apparatus; the computer (PC-AT) turns the swivel mirror and reads the lock-in output through a scanner and a digital voltmeter. No language, environment or bus is named.",
+      "page": 4
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "a single number",
+      "page": 4
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 5,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "1.8 to 5.6",
+      "temperature_K": "700 to 1800",
+      "page": 4
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "page": 4
+    },
+    "V08": {
+      "value": "other",
+      "compared_against": "unclear",
+      "page": 5
+    },
+    "V09": {
+      "value": "mentioned, not quantified",
+      "page": 4
+    },
+    "V10": {
+      "value": "inert gas",
+      "page": 5
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": null,
+      "shape": "not stated",
+      "page": null
+    },
+    "V12": {
+      "value": "university",
+      "page": 11
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/BF01589994",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

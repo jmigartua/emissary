@@ -15,29 +15,21 @@
   },
   "instrument": {
     "detection_method": [
-      "spectrometer (NIR",
-      "NeoSpectra 1",
-      "3",
-      "2",
-      "5 microns) two MIR cameras (FLIR SC7000",
-      "2",
-      "5-5",
-      "5; FLIR SC325",
-      "7",
-      "5-13)"
+      "NIR FT-IR spectrometer NeoSpectra (1.3 to 2.5 µm, PbS photodetector, high-temperature optical fibre)",
+      "MIR camera FLIR SC7000 (2.5 to 5.5 µm) with bandpass filters at 3.027, 4 and 5.071 µm",
+      "MIR camera FLIR SC325 (7.5 to 13 µm) with a 10 µm bandpass filter"
     ],
     "spectral": true,
     "spectral_range_um": [
       1.3,
-      13.0
+      10.0
     ],
     "direction": null,
     "temperature_measurement_method": [
       "thermocouple"
     ],
     "temperature_control_method": [
-      "electic heater",
-      "lamp inside of ellipsoid mirror"
+      "IR halogen lamp (1000 W USHIO) at one focus of an elliptical reflector, PID control of the lamp power"
     ],
     "temperature_range_K": [
       873.0,
@@ -46,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -67,8 +59,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method corrected from the paper's text, p. 8 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um corrected from the paper's text, p. 8 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "FR",
@@ -111,5 +116,91 @@
       "10.1063/1.2393157"
     ],
     "cited_by": []
+  },
+  "instrument_key": "albi-ica-elliptical-furnace-emissometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a direct-method emissometer (NIR spectrometer and filtered MIR cameras) built on a modified elliptical furnace."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "PbS",
+        "other"
+      ],
+      "page": 8
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 10
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "platinum (99.95 %), polished sample A and as-received sample B"
+      ],
+      "page": 14
+    },
+    "domain": {
+      "value": [
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "corrected",
+      "page": 8,
+      "v1": [
+        "spectrometer (NIR",
+        "NeoSpectra 1",
+        "3",
+        "2",
+        "5 microns) two MIR cameras (FLIR SC7000",
+        "2",
+        "5-5",
+        "5; FLIR SC325",
+        "7",
+        "5-13)"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.spectral_range_um": {
+      "verdict": "corrected",
+      "page": 8,
+      "v1": [
+        1.3,
+        13.0
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 5,
+      "v1": [
+        "electic heater",
+        "lamp inside of ellipsoid mirror"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

@@ -1,0 +1,143 @@
+{
+  "instrument_key": "beijing-nim-dsema-invenio",
+  "name": "NIM / Henan Normal University directional spectral emissivity apparatus DSEMA, 50-1000 C (Bruker INVENIO R, three cavity blackbodies, two sample heaters)",
+  "institution": "Remote Sensing Calibration Laboratory, National Institute of Metrology (with Henan Normal University)",
+  "city": "Beijing",
+  "country": "CN",
+  "lab_type": "mixed",
+  "records": [
+    {
+      "id": "10.1007/s10765-024-03393-5",
+      "year": 2024,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1007/s10765-024-03393-5": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "DTGS",
+        "MCT",
+        "InSb"
+      ],
+      "page": 7
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "SiC (30 mm × 30 mm × 2.2 mm)"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "aerospace",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "An «emissivity measurement software» that runs the measurement automatically is mentioned but not named.",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 6
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 12
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.046,
+      "k": 2,
+      "relative": false,
+      "wavelength_um": "5 and 10",
+      "temperature_K": "323 to 1273",
+      "note": "U is the largest of the six expanded values (5 µm, 500 °C); the Abstract states the bound 0.05.",
+      "page": 13
+    },
+    "V07": {
+      "value": "two blackbodies (two-temperature method)",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "page": 3
+    },
+    "V08": {
+      "value": "silicon carbide",
+      "compared_against": "literature",
+      "page": 8
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 3
+    },
+    "V10": {
+      "value": "air",
+      "page": 13
+    },
+    "V11": {
+      "largest_mm": 30.0,
+      "spot_mm": 12.5,
+      "shape": "square",
+      "page": 7
+    },
+    "V12": {
+      "value": "mixed",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 6
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/s10765-024-03393-5",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

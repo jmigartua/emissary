@@ -16,8 +16,8 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR",
-      "Bruker Vertex 70v"
+      "FTIR Bruker Vertex70 (written without the v)",
+      "DLATGS detector, 1–25 µm"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -26,17 +26,21 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "pyrometer"
+      "calculated (temperature inverted together with the emissivity from the two irradiation states)",
+      "near-infrared multi-wavelength pyrometer only monitors the approach to steady state"
     ],
     "temperature_control_method": [
       "laser",
       "500W"
     ],
-    "temperature_range_K": null
+    "temperature_range_K": [
+      673.0,
+      1073.0
+    ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -57,8 +61,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 6 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K completed from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -121,5 +138,79 @@
       "10.1088/0957-0233/25/9/095501",
       "10.1088/1742-6596/13/1/015"
     ]
+  },
+  "instrument_key": "beijing-tsinghua-laser-sic-emitter-vertex70",
+  "scope": {
+    "value": "in scope",
+    "reason": "New laser-heated FTIR apparatus with blackbody-calibrated response measuring emissivity of solids at high temperature."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 6
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 6
+    },
+    "materials_measured": {
+      "value": [
+        "oxidized stainless steel",
+        "n-type phosphorus-doped silicon wafer (double-sided ground)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 6,
+      "v1": [
+        "FTIR",
+        "Bruker Vertex 70v"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 5,
+      "v1": [
+        "pyrometer"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "incomplete",
+      "page": 1,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

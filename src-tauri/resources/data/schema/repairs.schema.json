@@ -1,0 +1,45 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "repairs.schema.json",
+ "title": "v1 to v2 repairs",
+ "type": "object",
+ "required": [
+  "version",
+  "from",
+  "fields"
+ ],
+ "properties": {
+  "fields": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "record",
+     "field",
+     "verdict",
+     "v1",
+     "v2"
+    ],
+    "properties": {
+     "verdict": {
+      "enum": [
+       "corrected",
+       "incomplete"
+      ]
+     },
+     "field": {
+      "enum": [
+       "detection_method",
+       "spectral",
+       "spectral_range_um",
+       "direction",
+       "temperature_measurement_method",
+       "temperature_control_method",
+       "temperature_range_K"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

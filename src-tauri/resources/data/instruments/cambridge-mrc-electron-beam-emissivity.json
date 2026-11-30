@@ -1,0 +1,146 @@
+{
+  "instrument_key": "cambridge-mrc-electron-beam-emissivity",
+  "name": "Cambridge Microelectronics Research Centre electron-beam heating emissivity system (Bentham TM 300 monochromator)",
+  "institution": "Microelectronics Research Centre, Cavendish Laboratory, Cambridge University",
+  "city": "Cambridge",
+  "country": "GB",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1063/1.115104",
+      "year": 1995,
+      "role": "application",
+      "is_new_apparatus": "reuse",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Timans 1994, Proceedings of Rapid Thermal Processing '94, pp. 186-193",
+      "Timans 1993, J. Appl. Phys. 74, 6353"
+    ]
+  },
+  "scope": {
+    "10.1063/1.115104": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "Si",
+        "InGaAs",
+        "PbS"
+      ],
+      "page": 1
+    },
+    "reference_type": {
+      "value": "other",
+      "page": 1
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 1
+    },
+    "materials_measured": {
+      "value": [
+        "B-implanted silicon (amorphised, annealed in situ)",
+        "self-implanted silicon"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "qualitative discussion of sources",
+      "note": "Temperature errors are quantified source by source (pyrometer emissivity setting, Planck fit) but no emissivity uncertainty is derived or combined.",
+      "page": 1
+    },
+    "V06": {
+      "stated": "no",
+      "U": null,
+      "k": null,
+      "relative": null,
+      "wavelength_um": null,
+      "temperature_K": null,
+      "note": "No emissivity uncertainty; the text gives temperature accuracies (±6 °C at 800 °C from the pyrometer, ±6 °C at 400 °C from the fit) and a ±1 % agreement between two silicon samples as a check of the pyrometer.",
+      "page": null
+    },
+    "V07": {
+      "value": "other",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "unclear",
+      "page": 1
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "nothing",
+      "page": null
+    },
+    "V09": {
+      "value": "not mentioned",
+      "page": null
+    },
+    "V10": {
+      "value": "not stated",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": 10,
+      "spot_mm": null,
+      "shape": "square",
+      "page": 1
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electron beam",
+      "page": 1
+    }
+  },
+  "coding": {
+    "coded_on": "10.1063/1.115104",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

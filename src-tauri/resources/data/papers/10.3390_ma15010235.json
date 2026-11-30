@@ -23,8 +23,8 @@
   },
   "instrument": {
     "detection_method": [
-      "FTIR",
-      "Bruker Vertex 70"
+      "FTIR Bruker Vertex 70 with uncooled DTGS pyroelectric detector (1 mm², 1-20 µm), rapid-scan 60 kHz",
+      "LP4 standard linear photoelectric reference radiation thermometer at 0.65 µm (surface temperature drop)"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -33,8 +33,9 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "thermocouple",
-      "calculated"
+      "S-type thermocouple at the cavity bottom touching the back of the sample (nominal integrated-blackbody temperature)",
+      "LP4 reference radiation thermometer at 0.65 µm measuring the surface temperature drop",
+      "surface temperature calculated as T_ibb minus the measured drop"
     ],
     "temperature_control_method": [
       "electric heater"
@@ -46,7 +47,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -67,8 +68,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -159,5 +169,72 @@
       "10.1088/1742-6596/13/1/015",
       "10.1117/12.542224"
     ]
+  },
+  "instrument_key": "beijing-nim-biam-integrated-blackbody",
+  "scope": {
+    "value": "in scope",
+    "reason": "Integrated-blackbody FTIR facility for the normal spectral emissivity of coatings."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "ZrO2 (CeO2-doped) thermal barrier coating artefacts, about 60 µm, on Ni-based superalloy"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 5,
+      "v1": [
+        "FTIR",
+        "Bruker Vertex 70"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "thermocouple",
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

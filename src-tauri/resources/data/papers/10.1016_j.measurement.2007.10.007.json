@@ -18,24 +18,25 @@
     ],
     "spectral": true,
     "spectral_range_um": [
-      0.5,
+      1.3,
       8.3
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "pyrometer"
+      "pyrometer (Linearpyrometer LP2, PTB-traceable, sighting a radial black-body hole 1.2 mm in diameter and 7 mm deep)",
+      "surface temperature corrected from the measured axial temperature gradient"
     ],
     "temperature_control_method": [
       "induction heating"
     ],
     "temperature_range_K": [
-      1000.0,
-      3000.0
+      973.0,
+      1586.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -56,8 +57,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -93,5 +107,85 @@
       "10.1109/TIM.2019.2944504"
     ],
     "cited_by": []
+  },
+  "instrument_key": "stuttgart-ike-lp2-facility",
+  "scope": {
+    "value": "in scope",
+    "reason": "Reports emissivity of reference paints measured with an identified radiation-comparison emissometer (LP2 pyrometer and filtered thermal detector against blackbody radiation)."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "Si",
+        "other"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "not stated",
+      "page": null
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "Rolls-Royce high-emissivity paint HE6",
+        "Rolls-Royce high-emissivity paint HE23",
+        "on grit-blasted Nimonic 75 substrates"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "metrology"
+      ],
+      "page": 4
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "reuse",
+    "role": "application",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.spectral_range_um": {
+      "verdict": "corrected",
+      "page": 3,
+      "v1": [
+        0.5,
+        8.3
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "pyrometer"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": [
+        1000.0,
+        3000.0
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

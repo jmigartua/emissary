@@ -1,0 +1,668 @@
+{
+ "version": "2.0.0",
+ "source": "Emissary 0.6.1 places.js, plus manual coordinates for the corrected cities",
+ "places": [
+  {
+   "city": "Almeria",
+   "country": "ES",
+   "lat": 36.87,
+   "lon": -2.31,
+   "records": [
+    "10.1063/1.4949213"
+   ]
+  },
+  {
+   "city": "Arnhem",
+   "country": "NL",
+   "lat": 51.98,
+   "lon": 5.91,
+   "records": [
+    "10.1016/s0031-8914(54)80182-0"
+   ]
+  },
+  {
+   "city": "Atlanta",
+   "country": "US",
+   "lat": 33.75,
+   "lon": -84.39,
+   "records": [
+    "10.1115/1.4006088"
+   ]
+  },
+  {
+   "city": "Barcelona",
+   "country": "ES",
+   "lat": 41.38,
+   "lon": 2.18,
+   "records": [
+    "10.1023/A:1024193515227"
+   ]
+  },
+  {
+   "city": "Beijing",
+   "country": "CN",
+   "lat": 39.91,
+   "lon": 116.39,
+   "records": [
+    "10.1007/s10765-015-1969-1",
+    "10.1007/s10765-018-2404-1",
+    "10.1007/s10765-024-03393-5",
+    "10.1016/j.applthermaleng.2016.11.022",
+    "10.1016/j.cryogenics.2023.103671",
+    "10.1016/j.fuproc.2020.106423",
+    "10.1016/j.ijheatmasstransfer.2015.07.064",
+    "10.1016/j.ijheatmasstransfer.2021.122092",
+    "10.1016/j.infrared.2015.10.001",
+    "10.1016/j.infrared.2018.06.031",
+    "10.1109/ICEOE.2011.6013317",
+    "10.3390/app142210369",
+    "10.3390/ma15010235"
+   ]
+  },
+  {
+   "city": "Boston",
+   "country": "US",
+   "lat": 42.36,
+   "lon": -71.06,
+   "records": [
+    "10.1016/j.expthermflusci.2019.110017"
+   ]
+  },
+  {
+   "city": "Boulder",
+   "country": "US",
+   "lat": 40.01,
+   "lon": -105.27,
+   "records": [
+    "10.1029/96JE01089",
+    "10.1109/LGRS.2017.2772783"
+   ]
+  },
+  {
+   "city": "Bourges",
+   "country": "FR",
+   "lat": 47.08,
+   "lon": 2.4,
+   "records": [
+    "10.1088/0957-0233/9/12/005"
+   ]
+  },
+  {
+   "city": "Braunschweig",
+   "country": "DE",
+   "lat": 52.26,
+   "lon": 10.52,
+   "records": [
+    "10.1007/BF01539529",
+    "10.1007/s10765-008-0442-9",
+    "10.1007/s10765-014-1745-7",
+    "10.1007/s10765-015-1866-7",
+    "10.1007/s10765-017-2339-y",
+    "10.1007/s11018-012-0103-z",
+    "10.1016/j.jqsrt.2020.107316",
+    "10.1088/0026-1394/47/2/S14",
+    "scopus_77957053134"
+   ]
+  },
+  {
+   "city": "Brussels",
+   "country": "BE",
+   "lat": 50.85,
+   "lon": 4.35,
+   "records": [
+    "10.1016/j.tca.2017.03.004"
+   ]
+  },
+  {
+   "city": "Cambridge",
+   "country": "GB",
+   "lat": 52.2,
+   "lon": 0.14,
+   "records": [
+    "10.1063/1.115104"
+   ]
+  },
+  {
+   "city": "Canberra",
+   "country": "AU",
+   "lat": -35.3,
+   "lon": 149.1,
+   "records": [
+    "10.1366/0003702953963607"
+   ]
+  },
+  {
+   "city": "Chania",
+   "country": "GR",
+   "lat": 35.51,
+   "lon": 24.02,
+   "records": [
+    "10.1023/A:1013103419949"
+   ]
+  },
+  {
+   "city": "Chemnitz",
+   "country": "DE",
+   "lat": 50.83,
+   "lon": 12.92,
+   "records": [
+    "10.1007/s10765-024-03433-0"
+   ]
+  },
+  {
+   "city": "Chongqing",
+   "country": "CN",
+   "lat": 30.06,
+   "lon": 107.87,
+   "records": [
+    "10.1016/j.ijheatmasstransfer.2024.125975"
+   ]
+  },
+  {
+   "city": "Cleveland",
+   "country": "US",
+   "lat": 41.5,
+   "lon": -81.69,
+   "records": [
+    "10.1103/PhysRev.10.377"
+   ]
+  },
+  {
+   "city": "Creteil",
+   "country": "FR",
+   "lat": 48.78,
+   "lon": 2.45,
+   "records": [
+    "10.1016/S1350-4495(96)00017-5"
+   ]
+  },
+  {
+   "city": "Duisburg",
+   "country": "DE",
+   "lat": 51.43,
+   "lon": 6.76,
+   "records": [
+    "10.1117/12.560602"
+   ]
+  },
+  {
+   "city": "East Hartford",
+   "country": "US",
+   "lat": 41.77,
+   "lon": -72.64,
+   "records": [
+    "10.1063/1.1141538",
+    "10.1063/1.1143913"
+   ]
+  },
+  {
+   "city": "Florence",
+   "country": "IT",
+   "lat": 43.77,
+   "lon": 11.26,
+   "records": [
+    "10.1117/12.2208334",
+    "10.1364/AO.54.008700"
+   ]
+  },
+  {
+   "city": "Gaithersburg",
+   "country": "US",
+   "lat": 39.14,
+   "lon": -77.19,
+   "records": [
+    "10.1007/s10765-007-0183-1",
+    "10.1088/0026-1394/49/6/737",
+    "10.1117/12.542224"
+   ]
+  },
+  {
+   "city": "Hamburg",
+   "country": "DE",
+   "lat": 53.55,
+   "lon": 10.0,
+   "records": [
+    "10.1023/A:1012817726103"
+   ]
+  },
+  {
+   "city": "Harbin",
+   "country": "CN",
+   "lat": 45.76,
+   "lon": 126.63,
+   "records": [
+    "10.1007/s10765-018-2472-2",
+    "10.1016/j.cap.2011.04.011",
+    "10.1016/j.ijthermalsci.2024.109454",
+    "10.1016/j.infrared.2023.105060",
+    "10.1016/j.measurement.2024.115591",
+    "10.1088/1674-1056/25/4/047801",
+    "10.1088/1742-6596/13/1/015"
+   ]
+  },
+  {
+   "city": "Hefei",
+   "country": "CN",
+   "lat": 31.87,
+   "lon": 117.28,
+   "records": [
+    "10.1007/BF01439254",
+    "10.1016/j.nme.2022.101182"
+   ]
+  },
+  {
+   "city": "Kyoto",
+   "country": "JP",
+   "lat": 35.01,
+   "lon": 135.77,
+   "records": [
+    "10.1088/0957-0233/12/12/312"
+   ]
+  },
+  {
+   "city": "Laurel",
+   "country": "US",
+   "lat": 37.1,
+   "lon": -84.11,
+   "records": [
+    "10.1016/S1350-4495(98)00011-5"
+   ]
+  },
+  {
+   "city": "Leioa",
+   "country": "ES",
+   "lat": 43.33,
+   "lon": -2.98,
+   "records": [
+    "10.1063/1.2393157",
+    "10.1088/1681-7575/ab84ff"
+   ]
+  },
+  {
+   "city": "Lille",
+   "country": "FR",
+   "lat": 50.64,
+   "lon": 3.06,
+   "records": [
+    "10.1016/j.applthermaleng.2009.12.005"
+   ]
+  },
+  {
+   "city": "Ljubljana",
+   "country": "SI",
+   "lat": 46.05,
+   "lon": 14.51,
+   "records": [
+    "10.1007/s00339-008-4601-4"
+   ]
+  },
+  {
+   "city": "Logan",
+   "country": "US",
+   "lat": 40.11,
+   "lon": -89.38,
+   "records": [
+    "10.1063/1.4819635"
+   ]
+  },
+  {
+   "city": "Lyngby",
+   "country": "DK",
+   "lat": 55.77,
+   "lon": 12.51,
+   "records": [
+    "10.1364/AO.35.005683"
+   ]
+  },
+  {
+   "city": "Madison",
+   "country": "US",
+   "lat": 43.07,
+   "lon": -89.38,
+   "records": [
+    "10.1103/PhysRev.50.735"
+   ]
+  },
+  {
+   "city": "Manville",
+   "country": "US",
+   "lat": 40.54,
+   "lon": -74.59,
+   "records": [
+    "10.1063/1.1752284"
+   ]
+  },
+  {
+   "city": "Marne-la-Vallee",
+   "country": "FR",
+   "lat": 48.85,
+   "lon": 2.67,
+   "records": [
+    "10.1016/j.measurement.2016.04.006"
+   ]
+  },
+  {
+   "city": "Middlesex",
+   "country": "GB",
+   "lat": 51.55,
+   "lon": -0.25,
+   "records": [
+    "10.1023/B:IJOT.0000028479.90667.8a"
+   ]
+  },
+  {
+   "city": "Milton Keynes",
+   "country": "GB",
+   "lat": 52.04,
+   "lon": -0.76,
+   "records": [
+    "10.1088/0022-3727/20/9/002",
+    "10.1088/0957-0233/3/5/012"
+   ]
+  },
+  {
+   "city": "Moscow",
+   "country": "RU",
+   "lat": 55.63,
+   "lon": 37.61,
+   "records": [
+    "10.1016/0020-0891(79)90060-5"
+   ]
+  },
+  {
+   "city": "Mumbai",
+   "country": "IN",
+   "lat": 19.05,
+   "lon": 72.87,
+   "records": [
+    "10.1016/j.ijthermalsci.2017.01.016"
+   ]
+  },
+  {
+   "city": "Nanjing",
+   "country": "CN",
+   "lat": 32.04,
+   "lon": 118.78,
+   "records": [
+    "10.1007/s10765-016-2058-9",
+    "10.1016/j.solener.2022.01.050"
+   ]
+  },
+  {
+   "city": "Naples",
+   "country": "IT",
+   "lat": 40.84,
+   "lon": 14.25,
+   "records": [
+    "10.1016/j.measurement.2016.01.018"
+   ]
+  },
+  {
+   "city": "Neubiberg",
+   "country": "DE",
+   "lat": 48.08,
+   "lon": 11.66,
+   "records": [
+    "10.1007/BF01589994",
+    "10.1007/s10765-013-1531-y"
+   ]
+  },
+  {
+   "city": "Novedrate",
+   "country": "IT",
+   "lat": 45.7,
+   "lon": 9.12,
+   "records": [
+    "10.3390/s25020487"
+   ]
+  },
+  {
+   "city": "Obninsk",
+   "country": "RU",
+   "lat": 55.1,
+   "lon": 36.61,
+   "records": [
+    "10.1007/s00340-024-08331-9"
+   ]
+  },
+  {
+   "city": "Orlando",
+   "country": "US",
+   "lat": 28.54,
+   "lon": -81.38,
+   "records": [
+    "10.1088/0022-3727/42/15/155412"
+   ]
+  },
+  {
+   "city": "Orleans",
+   "country": "FR",
+   "lat": 47.9,
+   "lon": 1.91,
+   "records": [
+    "10.1016/j.infrared.2015.01.011",
+    "10.1063/1.1150028"
+   ]
+  },
+  {
+   "city": "Oxford",
+   "country": "GB",
+   "lat": 51.75,
+   "lon": -1.26,
+   "records": [
+    "10.1063/1.4769084"
+   ]
+  },
+  {
+   "city": "Paris",
+   "country": "FR",
+   "lat": 48.86,
+   "lon": 2.32,
+   "records": [
+    "10.1007/s10765-013-1400-8"
+   ]
+  },
+  {
+   "city": "Pittsburgh",
+   "country": "US",
+   "lat": 40.44,
+   "lon": -80.0,
+   "records": [
+    "10.1088/0022-3735/1/3/310"
+   ]
+  },
+  {
+   "city": "Plzen",
+   "country": "CZ",
+   "lat": 49.75,
+   "lon": 13.38,
+   "records": [
+    "10.1088/0957-0233/25/9/095501"
+   ]
+  },
+  {
+   "city": "Sagamihara",
+   "country": "JP",
+   "lat": 35.57,
+   "lon": 139.37,
+   "records": [
+    "10.1007/s10765-010-0847-0"
+   ]
+  },
+  {
+   "city": "Sestao",
+   "country": "ES",
+   "lat": 43.31,
+   "lon": -3.01,
+   "records": [
+    "10.1109/ACCESS.2021.3096599"
+   ]
+  },
+  {
+   "city": "Shanghai",
+   "country": "CN",
+   "lat": 31.23,
+   "lon": 121.47,
+   "records": [
+    "10.1016/j.icheatmasstransfer.2024.107695",
+    "10.1016/j.matlet.2011.01.067",
+    "10.1364/OE.547412",
+    "10.3390/ma12071141"
+   ]
+  },
+  {
+   "city": "Sheffield",
+   "country": "GB",
+   "lat": 53.38,
+   "lon": -1.47,
+   "records": [
+    "10.1088/1361-6501/ab5e9b",
+    "10.1109/TIM.2019.2944504"
+   ]
+  },
+  {
+   "city": "Shenyang",
+   "country": "CN",
+   "lat": 41.8,
+   "lon": 123.43,
+   "records": [
+    "10.1007/s10765-016-2142-1",
+    "10.1063/1.5007225",
+    "10.1109/TIM.2025.3551925"
+   ]
+  },
+  {
+   "city": "Stuttgart",
+   "country": "DE",
+   "lat": 48.78,
+   "lon": 9.18,
+   "records": [
+    "10.1007/BF01443671",
+    "10.1016/j.measurement.2007.10.007"
+   ]
+  },
+  {
+   "city": "Tokyo",
+   "country": "JP",
+   "lat": 35.68,
+   "lon": 139.76,
+   "records": [
+    "10.1063/1.1150701"
+   ]
+  },
+  {
+   "city": "Toulouse",
+   "country": "FR",
+   "lat": 43.6,
+   "lon": 1.44,
+   "records": [
+    "10.1063/1.5116425"
+   ]
+  },
+  {
+   "city": "Tsukuba",
+   "country": "JP",
+   "lat": 36.08,
+   "lon": 140.08,
+   "records": [
+    "10.1023/A:1021415305603",
+    "10.1063/1.1627210",
+    "10.1088/0957-0233/12/12/311"
+   ]
+  },
+  {
+   "city": "University Park",
+   "country": "US",
+   "lat": 32.86,
+   "lon": -96.79,
+   "records": [
+    "10.2514/3.558"
+   ]
+  },
+  {
+   "city": "West Lafayette",
+   "country": "US",
+   "lat": 40.43,
+   "lon": -86.91,
+   "records": [
+    "10.1016/j.ijheatmasstransfer.2004.10.003",
+    "10.1063/1.1139125",
+    "10.2514/3.50929"
+   ]
+  },
+  {
+   "city": "Wuhan",
+   "country": "CN",
+   "lat": 30.58,
+   "lon": 114.29,
+   "records": [
+    "10.1016/j.infrared.2019.102974",
+    "10.1016/j.proci.2010.07.042"
+   ]
+  },
+  {
+   "city": "Wurzburg",
+   "country": "DE",
+   "lat": 49.78,
+   "lon": 9.94,
+   "records": [
+    "10.1088/1742-6596/395/1/012152",
+    "10.3390/s21186252"
+   ]
+  },
+  {
+   "city": "Xinxiang",
+   "country": "CN",
+   "lat": 35.31,
+   "lon": 114.05,
+   "records": [
+    "10.1007/s10765-021-02813-0",
+    "10.1007/s10765-022-03129-3",
+    "10.1016/j.applthermaleng.2019.114854",
+    "10.1016/j.applthermaleng.2025.127648",
+    "10.1016/j.expthermflusci.2021.110379",
+    "10.1016/j.ijheatmasstransfer.2012.02.055",
+    "10.1016/j.ijheatmasstransfer.2017.06.133",
+    "10.1016/j.ijthermalsci.2025.109740",
+    "10.1016/j.ijthermalsci.2025.109809",
+    "10.1016/j.ijthermalsci.2025.110629",
+    "10.1016/j.infrared.2014.07.004",
+    "10.1016/j.infrared.2020.103572",
+    "10.1016/j.infrared.2022.104515",
+    "10.1016/j.jqsrt.2022.108277",
+    "10.1016/j.measurement.2023.113999",
+    "10.1063/5.0073459",
+    "10.1109/TIM.2023.3268656",
+    "10.1109/TIM.2024.3457934"
+   ]
+  },
+  {
+   "city": "Xuzhou",
+   "country": "CN",
+   "lat": 34.27,
+   "lon": 117.18,
+   "records": [
+    "10.1021/acs.energyfuels.9b03188"
+   ]
+  },
+  {
+   "city": "Yusong",
+   "country": "KR",
+   "lat": 37.0,
+   "lon": 127.9,
+   "records": [
+    "10.1007/s10765-011-0986-y"
+   ]
+  },
+  {
+   "city": "Zhukovskiy",
+   "country": "RU",
+   "lat": 53.89,
+   "lon": 59.01,
+   "records": [
+    "10.1134/S0040601509030100"
+   ]
+  }
+ ],
+ "unplaced": []
+}

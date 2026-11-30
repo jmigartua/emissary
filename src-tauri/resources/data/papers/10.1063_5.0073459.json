@@ -17,7 +17,9 @@
   },
   "instrument": {
     "detection_method": [
-      "InGaAs detector with filters with locking anplifier"
+      "InGaAs photodetector (Zolix DInGaAs2200-TE, 800–2200 nm) with six Fabry-Pérot narrow-bandpass filters (1200–1600 nm)",
+      "two choppers (300 Hz blackbody, 400 Hz sample) and two lock-in amplifiers (Stanford Research Systems SR830)",
+      "gold-coated integrating sphere (Labsphere RTC-060-IG) mixing both beams onto one detector"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -39,7 +41,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,8 +62,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -127,5 +134,63 @@
       "10.1117/12.542224",
       "scopus_77957053134"
     ]
+  },
+  "instrument_key": "xinxiang-hnu-two-chopper-ingaas-filter-radiometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "New directional filter-radiometer emissometer collecting blackbody and sample radiation simultaneously."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "InGaAs"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper and lock-in",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "n-type silicon wafer",
+        "Armco iron",
+        "pure copper (during oxidation)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "solar",
+        "aerospace",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "InGaAs detector with filters with locking anplifier"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

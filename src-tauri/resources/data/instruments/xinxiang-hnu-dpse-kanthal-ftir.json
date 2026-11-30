@@ -1,0 +1,149 @@
+{
+  "instrument_key": "xinxiang-hnu-dpse-kanthal-ftir",
+  "name": "Henan Normal University directional (polarized) spectral emissivity apparatus, 4-20 um (Kanthal A-1/APM 4 mm double-helix heater in a ceramic plate, S thermocouples, Isotech R970, rotatable off-axis parabolic mirror, Bruker Vertex 70V with DLaTGS)",
+  "institution": "Henan Key Laboratory of Infrared Materials & Spectrum Measures and Applications, School of Physics, Henan Normal University",
+  "city": "Xinxiang",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1016/j.expthermflusci.2021.110379",
+      "year": 2021,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    },
+    {
+      "id": "10.1016/j.infrared.2022.104515",
+      "year": 2023,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": false
+    }
+  ],
+  "lineage": {
+    "state": "probable",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1016/j.expthermflusci.2021.110379": "in scope",
+    "10.1016/j.infrared.2022.104515": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "SiC ceramic (smooth, 50 mm diameter, 2 mm)",
+        "high-emissivity coating F952 (the shutter)"
+      ],
+      "page": 6
+    },
+    "domain": {
+      "value": [
+        "fundamental",
+        "metrology",
+        "other"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "Components are named (Thorlabs WP50H-Z polarizers, Sevenstar DO7-7 mass-flow controller, Doluyo DIC030ASS-LA2 circulator, Isotech R970) but no acquisition or control software.",
+      "page": null
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 3
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 8
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 4.1,
+      "k": null,
+      "relative": true,
+      "wavelength_um": "4 to 20 (4.02 % at 4 µm, S-polarised, 80°, 700 °C; 0.34 % at 20 µm, 300 °C)",
+      "temperature_K": "573 to 973",
+      "page": 1
+    },
+    "V07": {
+      "value": "modified two-temperature (one room-temperature reference)",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "page": 5
+    },
+    "V08": {
+      "value": "silicon carbide",
+      "compared_against": "an NMI",
+      "page": 7
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 4
+    },
+    "V10": {
+      "value": "controlled or several",
+      "page": 3
+    },
+    "V11": {
+      "largest_mm": 50.0,
+      "spot_mm": null,
+      "shape": "disc",
+      "page": 6
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 3
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.expthermflusci.2021.110379",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

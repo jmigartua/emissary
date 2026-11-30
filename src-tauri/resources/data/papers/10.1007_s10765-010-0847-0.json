@@ -23,11 +23,11 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "thermopile",
-      "calculated"
+      "thermopile module (A1TPMI; Perkin Elmer) behind a narrow bandpass filter at the Christiansen wavelength (11.96 µm), at 30°",
+      "for the ZrO2 results, the FTIR radiance at the Christiansen wavelength compared with the blackbody"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "tantalum-wire resistance heater of the reference blackbody furnace; the specimen set in front of it is heated by the blackbody's radiation"
     ],
     "temperature_range_K": [
       373.0,
@@ -36,7 +36,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -57,8 +57,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "JP",
@@ -91,5 +100,71 @@
       "10.1109/TIM.2023.3268656"
     ],
     "cited_by": []
+  },
+  "instrument_key": "sagamihara-jaxa-simultaneous-ftir",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new vacuum FTIR system measuring normal spectral emissivity together with optical constants at high temperature."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "ZrO2 (normal spectral emissivity, 773-973 K)",
+        "Al2O3 and Si3N4 (reflectivity at room temperature, Christiansen wavelengths)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "thermopile",
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

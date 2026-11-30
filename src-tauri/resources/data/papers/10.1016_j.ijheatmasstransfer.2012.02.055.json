@@ -23,12 +23,13 @@
       1.5,
       1.5
     ],
-    "direction": null,
+    "direction": "normal",
     "temperature_measurement_method": [
       "thermocouple"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "electric resistive spiral-wire heater with microcomputer PID control",
+      "a whirlpool (eddy-current) heating set as an alternative below 1200 K"
     ],
     "temperature_range_K": [
       700.0,
@@ -37,7 +38,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -58,8 +59,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "direction corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -113,5 +123,69 @@
       "10.1023/A:1013103419949",
       "10.1088/1674-1056/25/4/047801"
     ]
+  },
+  "instrument_key": "xinxiang-hnu-reflector-modulating-disk-1p5um",
+  "scope": {
+    "value": "in scope",
+    "reason": "New single-wavelength radiometric emissometer using a reflector as dummy light source, for opaque solids."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "none",
+      "page": 1
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "polished aluminum sheet",
+        "roughened steel",
+        "polished steel (1Cr18Ni9Ti, 1Cr17Mn6Ni5N, 06Cr19Ni10)"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.direction": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": null,
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "incomplete",
+      "page": 3,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

@@ -35,7 +35,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -53,12 +53,18 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "citations": {
     "total": null,
     "total_updated": null,
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "washington-nbs-fussell-caf2",
+  "scope": {
+    "value": "in scope",
+    "reason": "Provisional, from the title only (no text): normal emissivity spectra of CaF2 at elevated temperature measured at NBS; to be confirmed when the text is found."
   }
 }

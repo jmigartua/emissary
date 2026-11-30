@@ -27,7 +27,8 @@
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "thermocouple"
+      "thermocouple (two Type K, spot-welded to the surface or pressed in drilled holes)",
+      "radiometric at the Christiansen wavelength (ceramics)"
     ],
     "temperature_control_method": [
       "electic heater"
@@ -39,7 +40,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -60,8 +61,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "ES",
@@ -127,5 +133,63 @@
       "10.1016/j.applthermaleng.2016.11.022",
       "10.1016/j.ijheatmasstransfer.2017.06.133"
     ]
+  },
+  "instrument_key": "leioa-upvehu-hairl",
+  "scope": {
+    "value": "in scope",
+    "reason": "Upgrade and new uncertainty budget of the HAIRL emissometer."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS",
+        "InGaAs"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "nickel",
+        "sapphire (single-crystal Al2O3)",
+        "ARMCO iron (thermocouple-mounting test)",
+        "V-4Cr-4Ti alloy (integration example, data from an earlier study)"
+      ],
+      "page": 15
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "upgrade",
+    "role": "upgrade",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

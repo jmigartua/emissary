@@ -13,7 +13,7 @@
   },
   "instrument": {
     "detection_method": [
-      "Scanning spectrometer"
+      "double-beam infrared prism spectrophotometer (sodium chloride prism, 10 Hz mirror chopper, optical-null attenuator comb, vacuum thermocouple detector)"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -22,7 +22,8 @@
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "thermocouple"
+      "thermocouple (Pt:Pt-10Rh, calibrated by the NBS Temperature Physics Laboratory, in the centre of the specimen cavity)",
+      "micro-optical pyrometer (blackbody optical temperature for positioning the thermocouple; axial gradients of the specimen)"
     ],
     "temperature_control_method": [
       "electic heater"
@@ -34,7 +35,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -51,13 +52,92 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 7 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "citations": {
     "total": null,
     "total_updated": null,
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "washington-nbs-rotating-cylinder",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new rotating-cylinder, blackbody-referenced spectral emittance apparatus for ceramic oxides."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "thermopile"
+      ],
+      "page": 7
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 7
+    },
+    "materials_measured": {
+      "value": [
+        "alumina",
+        "thoria",
+        "magnesia",
+        "lime-stabilized zirconia",
+        "platinum-13 % rhodium alloy",
+        "polished and grit-blasted platinum (stray-radiation test)"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "aerospace",
+        "fundamental"
+      ],
+      "page": 2
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 7,
+      "v1": [
+        "Scanning spectrometer"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 5,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

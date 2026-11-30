@@ -14,29 +14,29 @@
   },
   "instrument": {
     "detection_method": [
-      "Scanning spectrometer",
-      "Perkin-Elmer Model 13"
+      "single-beam monochromator with a sodium chloride prism and a thermocouple detector, modified for this work (maker and model not stated in the text)"
     ],
     "spectral": true,
     "spectral_range_um": [
-      1.0,
+      1.5,
       15.0
     ],
     "direction": "normal",
     "temperature_measurement_method": [
-      "thermocouple"
+      "thermocouple (platinum versus platinum-10 percent rhodium, 5 mil wire welded to the back of the strip behind the viewed area)",
+      "optical pyrometer (to check the temperature gradient over the viewed surface)"
     ],
     "temperature_control_method": [
       "current through sample"
     ],
     "temperature_range_K": [
-      800.0,
+      780.0,
       1400.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -53,13 +53,118 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "citations": {
     "total": null,
     "total_updated": null,
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "washington-nbs-maki-spectroradiometer",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new NBS blackbody-referenced prism spectroradiometer for normal spectral emissivity (same paper as noid-maki1960normalspectralemissivityinfrared)."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "thermopile"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "chopper only",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "platinum (commercial grade, annealed strip)",
+        "oxidized Inconel"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "corrected",
+      "page": 2,
+      "v1": [
+        "Scanning spectrometer",
+        "Perkin-Elmer Model 13"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.spectral_range_um": {
+      "verdict": "corrected",
+      "page": 1,
+      "v1": [
+        1.0,
+        15.0
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 2,
+      "v1": [
+        "thermocouple"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 3,
+      "v1": [
+        800.0,
+        1400.0
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

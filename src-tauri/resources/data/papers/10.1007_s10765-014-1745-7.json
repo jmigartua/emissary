@@ -39,7 +39,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -61,7 +61,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -122,5 +123,50 @@
       "10.1364/AO.54.008700",
       "scopus_77957053134"
     ]
+  },
+  "instrument_key": "braunschweig-ptb-rbcf",
+  "scope": {
+    "value": "in scope",
+    "reason": "First emissivity results of the PTB vacuum emissometer at the RBCF, 4-100 µm and -40 to 450 °C."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "silicon carbide",
+        "gold mirror"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "solar",
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
   }
 }

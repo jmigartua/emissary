@@ -1,0 +1,144 @@
+{
+  "instrument_key": "atlanta-georgiatech-emissometer",
+  "name": "Georgia Tech high-temperature emissometer (ABB FTLA2000 FTIR, MIKRON M360 blackbody, rotary heater)",
+  "institution": "George W. Woodruff School of Mechanical Engineering, Georgia Institute of Technology",
+  "city": "Atlanta",
+  "country": "US",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1115/1.4006088",
+      "year": 2012,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Zhang, Hanssen, Datla, Drew 1996, Int. J. Thermophys. 17, 1441 (optical layout similar)"
+    ]
+  },
+  "scope": {
+    "10.1115/1.4006088": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "DTGS",
+        "InSb"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "6H-SiC wafer (doped, reference)",
+        "asymmetric Fabry-Perot cavity resonator (SiO2 cavity between Au films on Si, SiO2 protection layer)"
+      ],
+      "page": 3
+    },
+    "domain": {
+      "value": [
+        "energy"
+      ],
+      "page": 8
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "named, proprietary",
+      "note": "LabVIEW drives the rotary stage; the FTIR acquisition software is not named.",
+      "page": 2
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "qualitative discussion of sources",
+      "note": "The surface-temperature offset is modelled (1D heat balance, ΔT < 1.6 K at 800 K) and its effect quantified (< 1.5 %); the overall 0.03 is stated without a budget or combination.",
+      "page": 3
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.03,
+      "k": null,
+      "relative": false,
+      "wavelength_um": "2.5 to 20",
+      "temperature_K": "600 and 800",
+      "note": "Absolute, emissivity units; no coverage factor.",
+      "page": 3
+    },
+    "V07": {
+      "value": "one blackbody",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "page": 3
+    },
+    "V08": {
+      "value": "silicon carbide",
+      "compared_against": "literature",
+      "page": 3
+    },
+    "V09": {
+      "value": "not mentioned",
+      "page": null
+    },
+    "V10": {
+      "value": "air",
+      "page": 3
+    },
+    "V11": {
+      "largest_mm": 25.4,
+      "spot_mm": null,
+      "shape": "square",
+      "page": 3
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 2
+    }
+  },
+  "coding": {
+    "coded_on": "10.1115/1.4006088",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

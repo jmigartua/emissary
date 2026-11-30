@@ -21,24 +21,24 @@
     ],
     "spectral": true,
     "spectral_range_um": [
-      0.8,
-      1.1
+      1.5,
+      1.5
     ],
     "direction": "normal",
     "temperature_measurement_method": [
       "thermocouple"
     ],
     "temperature_control_method": [
-      "electric heater"
+      "induction (eddy current heater) with a microcomputer-controlled PID device on two spot-welded R-type thermocouples; the resistance-wire heater was considered and rejected"
     ],
     "temperature_range_K": [
-      null,
-      1200.0
+      800.0,
+      1100.0
     ]
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -59,8 +59,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "spectral_range_um corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_control_method corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_range_K corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "CN",
@@ -111,5 +124,81 @@
       "10.1063/1.2393157"
     ],
     "cited_by": []
+  },
+  "instrument_key": "xinxiang-hnu-reflector-modulating-disk-1p5um",
+  "scope": {
+    "value": "in scope",
+    "reason": "Measurements of steel 201 with a blackbody-calibrated 1.5 um radiometer and spot-welded thermocouples (the Liu/Shi apparatus)."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "InGaAs"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "not stated",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "steel 201 (specular, bright plates; oxidising in air)"
+      ],
+      "page": 2
+    },
+    "domain": {
+      "value": [
+        "materials processing"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "read_fully": true,
+    "is_new_apparatus": "unclear",
+    "role": "application",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.spectral_range_um": {
+      "verdict": "corrected",
+      "page": 3,
+      "v1": [
+        0.8,
+        1.1
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_control_method": {
+      "verdict": "corrected",
+      "page": 3,
+      "v1": [
+        "electric heater"
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "instrument.temperature_range_K": {
+      "verdict": "corrected",
+      "page": 4,
+      "v1": [
+        null,
+        1200.0
+      ],
+      "coder": "assistant (Claude Opus 5.5), second pass",
+      "date": "2026-11-30",
+      "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    }
   }
 }

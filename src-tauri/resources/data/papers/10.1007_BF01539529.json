@@ -37,7 +37,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -59,7 +59,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -89,5 +90,51 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "braunschweig-ptb-emaf",
+  "scope": {
+    "value": "in scope",
+    "reason": "First description of PTB's FTIR directional spectral emissometer in air with an oil-thermostatted blackbody reference."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "DTGS",
+        "MCT"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 2
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "coated glass, Glaverbel Comfort (doped tin dioxide, 800 nm)",
+        "coated glass, Saint Gobain EKO (doped tin dioxide, 180 nm)",
+        "coated glass, SIV Solarsiv Blue 30/37 (titanium oxynitride, 30 nm)"
+      ],
+      "page": 1
+    },
+    "domain": {
+      "value": [
+        "energy",
+        "solar"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
   }
 }

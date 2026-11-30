@@ -1,0 +1,138 @@
+{
+  "instrument_key": "hefei-hfut-ir-camera-graphite",
+  "name": "HFUT infrared-camera emissivity device (vacuum furnace with ZnSe window, FLIR A40M, 10.2 and 10.8 um filters, Isotech 878 blackbody)",
+  "institution": "Anhui Province Key Laboratory of Measuring Theory and Precision Instrument, School of Instrument Science and Opto-electronics Engineering, Hefei University of Technology",
+  "city": "Hefei",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1016/j.nme.2022.101182",
+      "year": 2022,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1016/j.nme.2022.101182": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "other"
+      ],
+      "page": 2
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": null
+    },
+    "materials_measured": {
+      "value": [
+        "graphite (four surface roughness grades, Ra 1.41 to 6.907 µm)"
+      ],
+      "page": 8
+    },
+    "domain": {
+      "value": [
+        "nuclear"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "note": "A temperature controller and a data processing system connected to the camera are mentioned; no software, bus or programming environment is named.",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "GUM-type budget (sources, sensitivities, combination)",
+      "page": 5
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 0.0211,
+      "k": null,
+      "relative": false,
+      "wavelength_um": "7.5 to 13 (band), 10.2 and 10.8 (filters)",
+      "temperature_K": "423 to 773",
+      "page": 6
+    },
+    "V07": {
+      "value": "regression over several temperatures",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "page": 4
+    },
+    "V08": {
+      "value": "none",
+      "compared_against": "nothing",
+      "page": null
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 4
+    },
+    "V10": {
+      "value": "vacuum",
+      "page": 2
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": null,
+      "shape": "not stated",
+      "page": null
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "band-integrated",
+      "page": 1
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 3
+    }
+  },
+  "coding": {
+    "coded_on": "10.1016/j.nme.2022.101182",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

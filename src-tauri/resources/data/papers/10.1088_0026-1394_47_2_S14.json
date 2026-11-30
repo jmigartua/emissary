@@ -23,8 +23,9 @@
     ],
     "direction": "directional",
     "temperature_measurement_method": [
-      "probe",
-      "calculated"
+      "temperature sensor (resistance measurement) in the heating plate",
+      "sample surface temperature calculated from the balance of heat fluxes (conduction, convection, radiation), solved iteratively",
+      "optional temperature sensor in the sample"
     ],
     "temperature_control_method": [
       "electric heater"
@@ -36,7 +37,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -57,8 +58,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -108,5 +114,62 @@
       "10.1109/TIM.2025.3551925",
       "10.1364/AO.54.008700"
     ]
+  },
+  "instrument_key": "braunschweig-ptb-emaf",
+  "scope": {
+    "value": "in scope",
+    "reason": "Uncertainty budget of an identified radiometric emissometer, the PTB air facility (EMAF)."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 7
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 3
+    },
+    "materials_measured": {
+      "value": [
+        "oxidized aluminium",
+        "silicon carbide (SiC)",
+        "gold (low-emissivity sample used to determine the enclosure and detector emissivities)"
+      ],
+      "page": 9
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 9
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "reuse",
+    "role": "application",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.temperature_measurement_method": {
+      "verdict": "incomplete",
+      "page": 4,
+      "v1": [
+        "probe",
+        "calculated"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

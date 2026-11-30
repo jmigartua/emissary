@@ -1,0 +1,146 @@
+{
+  "instrument_key": "harbin-hit-semitransparent-ftir6100",
+  "name": "HIT apparent spectral emissivity system for semitransparent materials (FTIR-6100, RT1500 blackbody, SGM silicon-molybdenum furnace, rotating platform)",
+  "institution": "School of Energy Science and Engineering, Harbin Institute of Technology",
+  "city": "Harbin",
+  "country": "CN",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1088/1674-1056/25/4/047801",
+      "year": 2016,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "single",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": []
+  },
+  "scope": {
+    "10.1088/1674-1056/25/4/047801": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 5
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 4
+    },
+    "materials_measured": {
+      "value": [
+        "infrared-grade sapphire (15 mm × 1.0 mm, 975 K)",
+        "sapphire wafer (50 mm × 0.4 mm, 773 K)"
+      ],
+      "page": 9
+    },
+    "domain": {
+      "value": [
+        "solar",
+        "aerospace"
+      ],
+      "page": 2
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "The own code is the inversion (PSAD forward model, SPSO optimiser) that turns normal emissivity and transmissivity into n and κ and then directional emissivity; no acquisition software named.",
+      "page": 10
+    },
+    "V02": {
+      "value": "qualitative",
+      "note": "PID named, no gains, periods or stability; the blackbody is switched on 30 min before use.",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "Measured results only as figures (Figs. 4, 9-13); Table 2 holds simulated retrievals.",
+      "page": null
+    },
+    "V05": {
+      "value": "none",
+      "note": "Only the FTIR nonlinearity (about 0.5 %, from the literature) is mentioned, and the effect of simulated 1 % and 3 % errors on the retrieved n and κ (Table 2, sensitivity coefficients Figs. 7-8); no uncertainty of the measured emissivity.",
+      "page": null
+    },
+    "V06": {
+      "stated": "no",
+      "U": null,
+      "k": null,
+      "relative": null,
+      "wavelength_um": null,
+      "temperature_K": null,
+      "page": null
+    },
+    "V07": {
+      "value": "two blackbodies (two-temperature method)",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "yes",
+      "note": "One blackbody furnace (RT1500, UK, up to 1450 °C, effective emissivity 0.995) at two temperatures gives the response and the instrument background; it is then viewed again at the test temperature.",
+      "page": 5
+    },
+    "V08": {
+      "value": "alumina or other ceramic",
+      "compared_against": "literature",
+      "note": "Sapphire at 975 K against Sova et al. 1998; the inverse directional results are also checked against direct measurements at 30° and 60° on the same system, and the PSAD model against a vector Monte Carlo calculation.",
+      "page": 9
+    },
+    "V09": {
+      "value": "not mentioned",
+      "note": "The corrections are for the instrument's own background (two-temperature calibration) and for furnace radiation transmitted through the semitransparent sample (steps 2-5); reflected surroundings radiation is not discussed.",
+      "page": null
+    },
+    "V10": {
+      "value": "not stated",
+      "page": null
+    },
+    "V11": {
+      "largest_mm": 50,
+      "spot_mm": null,
+      "shape": "disc",
+      "page": 11
+    },
+    "V12": {
+      "value": "university",
+      "page": 2
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 2
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1088/1674-1056/25/4/047801",
+    "coder": "assistant (Claude Opus 5.5), second pass",
+    "date": "2026-11-30",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

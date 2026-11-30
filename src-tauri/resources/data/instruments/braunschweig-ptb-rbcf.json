@@ -1,0 +1,167 @@
+{
+  "instrument_key": "braunschweig-ptb-rbcf",
+  "name": "PTB Reduced Background Calibration Facility (RBCF, also called LBCF): vacuum emissometer with vacuum FTIR, LTBB/MTBB vacuum blackbodies and spherical sample enclosure (Berlin)",
+  "institution": "Physikalisch-Technische Bundesanstalt (PTB)",
+  "city": "Berlin",
+  "country": "DE",
+  "lab_type": "national metrology institute",
+  "records": [
+    {
+      "id": "10.1007/s10765-008-0442-9",
+      "year": 2009,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": false
+    },
+    {
+      "id": "10.1007/s11018-012-0103-z",
+      "year": 2013,
+      "role": "application",
+      "is_new_apparatus": "reuse",
+      "coded_on": false
+    },
+    {
+      "id": "10.1007/s10765-014-1745-7",
+      "year": 2015,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "confirmed",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "Monte, Gutschwager, Morozova, Hollandt 2009, Int. J. Thermophys. 30, 203 (the RBCF)",
+      "Adibekyan et al. 2013, Meas. Tech. 55, 1163 (the uncertainties)",
+      "Monte and Hollandt 2010, High Temp. High Press. 39, 151 and Metrologia 47, 172 (the setup in air it is compared with)"
+    ]
+  },
+  "scope": {
+    "10.1007/s10765-008-0442-9": "in scope",
+    "10.1007/s11018-012-0103-z": "in scope",
+    "10.1007/s10765-014-1745-7": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "DTGS"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 3
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "silicon carbide",
+        "gold mirror"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "metrology",
+        "solar",
+        "aerospace"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "not named",
+      "page": null
+    },
+    "V02": {
+      "value": "qualitative",
+      "note": "Only the temperature stabilisation of the enclosure is mentioned; how the sample is heated or cooled and controlled is not described.",
+      "page": 2
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "note": "Results only as figures 2 to 5.",
+      "page": null
+    },
+    "V05": {
+      "value": "qualitative discussion of sources",
+      "note": "Standard-uncertainty ranges are plotted in figures 2, 4 and 5; the budget is referred to [7] (Adibekyan et al. 2013).",
+      "page": 5
+    },
+    "V06": {
+      "stated": "yes",
+      "U": null,
+      "k": null,
+      "relative": false,
+      "wavelength_um": "4 to 100",
+      "temperature_K": "233 to 723",
+      "note": "A «less than» figure, so U is left null per the guide.",
+      "page": 1
+    },
+    "V07": {
+      "value": "two blackbodies (two-temperature method)",
+      "traceability_stated": "no",
+      "reference_emissivity_stated": "no",
+      "note": "The second blackbody is liquid-nitrogen cooled and imaged onto the axis by the chopper, eliminating background and detector radiance; the blackbody emissivity appears only as a symbol in Eq. 2.",
+      "page": 1
+    },
+    "V08": {
+      "value": "silicon carbide",
+      "compared_against": "another instrument",
+      "note": "The gold mirror is also compared with the setup in air and with an indirect specular reflectance measurement (12°/12°) on the RBCF FTIR.",
+      "page": 5
+    },
+    "V09": {
+      "value": "measured or modelled with a stated term",
+      "page": 3
+    },
+    "V10": {
+      "value": "vacuum",
+      "page": 7
+    },
+    "V11": {
+      "largest_mm": null,
+      "spot_mm": null,
+      "shape": "not stated",
+      "page": null
+    },
+    "V12": {
+      "value": "national metrology institute",
+      "page": 1
+    },
+    "V13": {
+      "value": "none",
+      "page": null
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 1
+    },
+    "V15": {
+      "value": "not stated",
+      "note": "Recoded 29 Nov 2026 when «not stated» entered the list; first pass had «other or several» because the list had no silence value: Heating and cooling of the sample are implied by the range but the method is not described; the list has no silence value.",
+      "page": null
+    }
+  },
+  "coding": {
+    "coded_on": "10.1007/s10765-014-1745-7",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "instrument_key": "leioa-upvehu-hairl",
+  "name": "HAIRL emissometer (High Accuracy InfraRed, Leioa), UPV/EHU vacuum emissometer with Bruker IFS 66v/S FTIR",
+  "institution": "Applied Physics II, University of the Basque Country UPV/EHU",
+  "city": "Leioa",
+  "country": "ES",
+  "lab_type": "university",
+  "records": [
+    {
+      "id": "10.1063/1.2393157",
+      "year": 2006,
+      "role": "first description",
+      "is_new_apparatus": "yes",
+      "coded_on": false
+    },
+    {
+      "id": "10.1088/1681-7575/ab84ff",
+      "year": 2020,
+      "role": "upgrade",
+      "is_new_apparatus": "upgrade",
+      "coded_on": true
+    }
+  ],
+  "lineage": {
+    "state": "confirmed",
+    "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E11)",
+    "reviewer": "assistant (Claude Opus 5.5), lineage review 30 Nov 2026",
+    "refs": [
+      "del Campo et al. 2006, Rev. Sci. Instrum. 77, 113111 (10.1063/1.2393157) — first description",
+      "del Campo et al. 2010, J. Appl. Phys. 107, 113510 (10.1063/1.3431541) — previous uncertainty budget"
+    ]
+  },
+  "scope": {
+    "10.1063/1.2393157": "in scope",
+    "10.1088/1681-7575/ab84ff": "in scope"
+  },
+  "hardware": {
+    "detectors": {
+      "value": [
+        "DTGS",
+        "InGaAs"
+      ],
+      "page": 3
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 4
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 2
+    },
+    "materials_measured": {
+      "value": [
+        "nickel",
+        "sapphire (single-crystal Al2O3)",
+        "ARMCO iron (thermocouple-mounting test)",
+        "V-4Cr-4Ti alloy (integration example, data from an earlier study)"
+      ],
+      "page": 15
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "layers": {
+    "V01": {
+      "value": "own code described",
+      "note": "The own code is the uncertainty-propagation Monte Carlo (Python 3.7, NumPy, SciPy, MT19937, M = 100 and 2·10^5 trials, run serially). The spectrometer's acquisition and control software is not named.",
+      "page": 24
+    },
+    "V02": {
+      "value": "with parameters (controller type, period, setpoints)",
+      "note": "The PID controller is the high-temperature blackbody's; the sample heater (Kanthal APM or Ta resistive wire) is described with its materials and limits, the stabilization time (20 min), the water-cooled enclosure (about 285 K) and the room-temperature band (1–2 K), but the sample's controller is not named.",
+      "page": 4
+    },
+    "V03": {
+      "value": "none",
+      "page": null
+    },
+    "V04": {
+      "value": "none",
+      "page": null
+    },
+    "V05": {
+      "value": "Monte Carlo propagation",
+      "note": "Both levels are present: a GUM-type budget for the spectral emissivity (Table 2, sensitivity coefficients Eqs. 8–14, combination Eq. 17, numerical budgets in Tables 4 and 5) and a GUM Supplement 1 Monte Carlo propagation for the total emissivities (Section 5.2). Coded at the higher level.",
+      "page": 1
+    },
+    "V06": {
+      "stated": "yes",
+      "U": 3.1,
+      "k": 2,
+      "relative": true,
+      "wavelength_um": 5,
+      "temperature_K": 673,
+      "page": 28
+    },
+    "V07": {
+      "value": "modified two-temperature (one room-temperature reference)",
+      "traceability_stated": "yes",
+      "reference_emissivity_stated": "yes",
+      "page": 5
+    },
+    "V08": {
+      "value": "alumina or other ceramic",
+      "compared_against": "literature",
+      "page": 17
+    },
+    "V09": {
+      "value": "blacksur or enclosure approximation",
+      "page": 5
+    },
+    "V10": {
+      "value": "controlled or several",
+      "page": 4
+    },
+    "V11": {
+      "largest_mm": 60,
+      "spot_mm": 3.6,
+      "shape": "disc",
+      "page": 4
+    },
+    "V12": {
+      "value": "university",
+      "page": 1
+    },
+    "V13": {
+      "value": "round robin",
+      "page": 2
+    },
+    "V14": {
+      "value": "spectral",
+      "page": 19
+    },
+    "V15": {
+      "value": "electric furnace or heater",
+      "page": 4
+    }
+  },
+  "coding": {
+    "coded_on": "10.1088/1681-7575/ab84ff",
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "meta": {
+    "created": "2026-11-30",
+    "schema_version": "2.0.0"
+  }
+}
