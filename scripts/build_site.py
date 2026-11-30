@@ -66,7 +66,8 @@ def main():
   <div class="eyebrow">Emissary · a desktop app for the radiometric emissometers database</div>
   <h1>The instrument database, one card per instrument</h1>
   <div class="dlrow">
-    <a class="dlbtn" href="{rel}_x64.dmg" rel="noopener">Download for macOS ↓</a>
+    <a class="dlbtn" href="{rel}_aarch64.dmg" rel="noopener">macOS, Apple silicon ↓</a>
+    <a class="dlbtn" href="{rel}_x64.dmg" rel="noopener">macOS, Intel ↓</a>
     <a class="dlbtn" href="{rel}_x64-setup.exe" rel="noopener">Download for Windows ↓</a>
     <span class="dlnote">v{v} · reads the dataset v{html.escape(str(dp.get('version')))} (and v1.0.0) · free, open data (CC-BY-4.0)</span>
   </div>
