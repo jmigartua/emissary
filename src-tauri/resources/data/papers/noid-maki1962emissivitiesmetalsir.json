@@ -61,6 +61,10 @@
       {
         "date": "2026-11-30",
         "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "location: Washington, US (National Bureau of Standards; the coding of the paper) (v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -70,6 +74,17 @@
     "total_updated": null,
     "cites": [],
     "cited_by": []
+  },
+  "location": {
+    "affiliations": [
+      {
+        "name": "National Bureau of Standards",
+        "country": "US",
+        "city": "Washington",
+        "author_position": "corresponding"
+      }
+    ],
+    "corresponding_country": "US"
   },
   "instrument_key": "washington-nbs-maki-spectroradiometer",
   "scope": {
@@ -143,6 +158,12 @@
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",
       "accepted": "30 Nov 2026, Josu: «E09, 10 and 11, go ahead» (E10, the second pass's repairs as a block)"
+    },
+    "location": {
+      "verdict": "corrected",
+      "v1": null,
+      "note": "Washington, US (National Bureau of Standards; the coding of the paper)",
+      "source": "lineage review and coding, 30 Nov 2026"
     }
   }
 }

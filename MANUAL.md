@@ -1,6 +1,6 @@
 # Emissary — User Manual
 
-*Version 0.7.0 · also available inside the app under **Help***
+*Version 0.7.1 · also available inside the app under **Help***
 
 Emissary is a macOS-native reader and curation instrument for the
 [radiometric-emissometers-db](https://github.com/jongablop/radiometric-emissometers-db)

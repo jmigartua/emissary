@@ -64,7 +64,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "location corrected: Arnhem, NL (Research Department of the N.V. KEMA) (v2.0.0)"
+        "change": "location: Arnhem, NL (Research Department of the N.V. KEMA) (v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -149,7 +149,7 @@
       "verdict": "corrected",
       "v1": "US",
       "note": "Arnhem, NL (Research Department of the N.V. KEMA)",
-      "source": "lineage review, 30 Nov 2026"
+      "source": "lineage review and coding, 30 Nov 2026"
     }
   }
 }

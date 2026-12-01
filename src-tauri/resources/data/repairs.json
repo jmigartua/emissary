@@ -5276,7 +5276,9 @@
    "database": "US",
    "text": "Arnhem, NL (Research Department of the N.V. KEMA)",
    "status": "accepted",
-   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)",
+   "country": "NL",
+   "city": "Arnhem"
   },
   {
    "record": "10.1103/PhysRev.10.377",
@@ -5299,6 +5301,66 @@
    "field": "record",
    "database": "a second record of noid-maki1960emissivity",
    "text": "duplicate: remove, keep noid-maki1960emissivity",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  },
+  {
+   "record": "noid-maki1960emissivity",
+   "field": "location",
+   "database": null,
+   "text": "Washington, US (National Bureau of Standards; the coding of the paper)",
+   "country": "US",
+   "city": "Washington",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  },
+  {
+   "record": "noid-maki1960normalspectralemissivityinfrared",
+   "field": "location",
+   "database": null,
+   "text": "Washington, US (National Bureau of Standards; the coding of the paper)",
+   "country": "US",
+   "city": "Washington",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  },
+  {
+   "record": "noid-maki1962emissivitiesmetalsir",
+   "field": "location",
+   "database": null,
+   "text": "Washington, US (National Bureau of Standards; the coding of the paper)",
+   "country": "US",
+   "city": "Washington",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  },
+  {
+   "record": "noid-clark1966rotatingcylinderemittance",
+   "field": "location",
+   "database": null,
+   "text": "Washington, US (National Bureau of Standards; the coding of the paper)",
+   "country": "US",
+   "city": "Washington",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  },
+  {
+   "record": "noid-fussell1967approximatenormalemissivitycaf2",
+   "field": "location",
+   "database": null,
+   "text": "Washington, US (National Bureau of Standards; the instrument card, the paper not yet read)",
+   "country": "US",
+   "city": "Washington",
+   "status": "accepted",
+   "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
+  },
+  {
+   "record": "scopus_26884580",
+   "field": "location",
+   "database": null,
+   "text": "Laurel, US (Applied Physics Laboratory, Johns Hopkins University; the coding of the paper)",
+   "country": "US",
+   "city": "Laurel",
    "status": "accepted",
    "accepted": "30 Nov 2026, under E12 (assistant, delegated by Josu)"
   }

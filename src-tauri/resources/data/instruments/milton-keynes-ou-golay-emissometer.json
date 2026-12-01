@@ -97,11 +97,12 @@
     },
     "V06": {
       "stated": "yes",
-      "U": 0.02,
+      "U": 2.0,
       "k": null,
       "relative": true,
       "wavelength_um": "total",
       "temperature_K": 368,
+      "note": "Corrected 30 Nov 2026: the passage states the systematic error as ~±2 % of ε' (relative, in percent); the first pass had written 0.02.",
       "page": 4
     },
     "V07": {

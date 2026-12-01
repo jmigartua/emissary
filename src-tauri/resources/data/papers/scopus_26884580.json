@@ -57,6 +57,10 @@
       {
         "date": "2026-11-30",
         "change": "temperature_measurement_method corrected from the paper's text, p. 6 (coding pass, v2.0.0)"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "location: Laurel, US (Applied Physics Laboratory, Johns Hopkins University; the coding of the paper) (v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -66,6 +70,17 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "location": {
+    "affiliations": [
+      {
+        "name": "Applied Physics Laboratory, Johns Hopkins University",
+        "country": "US",
+        "city": "Laurel",
+        "author_position": "corresponding"
+      }
+    ],
+    "corresponding_country": "US"
   },
   "instrument_key": "laurel-apl-laser-emissometer",
   "scope": {
@@ -125,6 +140,12 @@
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",
       "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    },
+    "location": {
+      "verdict": "corrected",
+      "v1": null,
+      "note": "Laurel, US (Applied Physics Laboratory, Johns Hopkins University; the coding of the paper)",
+      "source": "lineage review and coding, 30 Nov 2026"
     }
   }
 }

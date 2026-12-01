@@ -189,7 +189,7 @@
    "path": "repairs.json",
    "format": "json",
    "schema": "schema/repairs.schema.json",
-   "count": 274
+   "count": 280
   },
   {
    "name": "graph",
@@ -206,7 +206,7 @@
    "name": "places",
    "path": "places.json",
    "format": "json",
-   "count": 66
+   "count": 67
   }
  ],
  "version": "2.0.0",
@@ -217,13 +217,13 @@
   "instruments_with_several_records": 16,
   "records_coded": 137,
   "repaired_fields": 270,
-  "location_and_record_repairs": 4,
+  "location_and_record_repairs": 10,
   "scope": {
    "in scope": 120,
    "marginal": 14,
    "out of scope": 5
   },
   "graph_links": 605,
-  "places": 66
+  "places": 67
  }
 }

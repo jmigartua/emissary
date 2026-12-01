@@ -262,10 +262,11 @@
   {
    "city": "Laurel",
    "country": "US",
-   "lat": 37.1,
-   "lon": -84.11,
+   "lat": 39.1,
+   "lon": -76.85,
    "records": [
-    "10.1016/S1350-4495(98)00011-5"
+    "10.1016/S1350-4495(98)00011-5",
+    "scopus_26884580"
    ]
   },
   {
@@ -577,6 +578,19 @@
    "lon": -96.79,
    "records": [
     "10.2514/3.558"
+   ]
+  },
+  {
+   "city": "Washington",
+   "country": "US",
+   "lat": 38.9,
+   "lon": -77.04,
+   "records": [
+    "noid-clark1966rotatingcylinderemittance",
+    "noid-fussell1967approximatenormalemissivitycaf2",
+    "noid-maki1960emissivity",
+    "noid-maki1960normalspectralemissivityinfrared",
+    "noid-maki1962emissivitiesmetalsir"
    ]
   },
   {

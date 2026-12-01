@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Emissary — the emissometer database, as an app</title>
-<meta name="description" content="Emissary 0.7.0, a free desktop app (macOS and Windows) for the radiometric emissometers database v2.0.0: 139 records, 117 instruments, every repaired value traceable to its page.">
+<meta name="description" content="Emissary 0.7.1, a free desktop app (macOS and Windows) for the radiometric emissometers database v2.0.0: 139 records, 117 instruments, every repaired value traceable to its page.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Emissary — the emissometer database, as an app">
-<meta property="og:description" content="Emissary 0.7.0, a free desktop app (macOS and Windows) for the radiometric emissometers database v2.0.0: 139 records, 117 instruments, every repaired value traceable to its page.">
+<meta property="og:description" content="Emissary 0.7.1, a free desktop app (macOS and Windows) for the radiometric emissometers database v2.0.0: 139 records, 117 instruments, every repaired value traceable to its page.">
 <meta property="og:image" content="https://jmigartua.github.io/emissary/shots/plane.png">
 <style>
   :root{
@@ -175,118 +175,42 @@
   <div class="eyebrow">Emissary · a desktop app for the radiometric emissometers database</div>
   <h1>The instrument database, one card per instrument</h1>
   <div class="dlrow">
-    <a class="dlbtn" href="https://github.com/jmigartua/emissary/releases/download/v0.7.0/Emissary_0.7.0_aarch64.dmg" rel="noopener">macOS, Apple silicon ↓</a>
-    <a class="dlbtn" href="https://github.com/jmigartua/emissary/releases/download/v0.7.0/Emissary_0.7.0_x64.dmg" rel="noopener">macOS, Intel ↓</a>
-    <a class="dlbtn" href="https://github.com/jmigartua/emissary/releases/download/v0.7.0/Emissary_0.7.0_x64-setup.exe" rel="noopener">Download for Windows ↓</a>
-    <span class="dlnote">v0.7.0 · reads the dataset v2.0.0 (and v1.0.0) · free, open data (CC-BY-4.0)</span>
+    <a class="dlbtn" href="https://github.com/jmigartua/emissary/releases/download/v0.7.1/Emissary_0.7.1_aarch64.dmg" rel="noopener">macOS, Apple silicon ↓</a>
+    <a class="dlbtn" href="https://github.com/jmigartua/emissary/releases/download/v0.7.1/Emissary_0.7.1_x64.dmg" rel="noopener">macOS, Intel ↓</a>
+    <a class="dlbtn" href="https://github.com/jmigartua/emissary/releases/download/v0.7.1/Emissary_0.7.1_x64-setup.exe" rel="noopener">Download for Windows ↓</a>
+    <span class="dlnote">v0.7.1 · reads the dataset v2.0.0 (and v1.0.0) · free, open data (CC-BY-4.0)</span>
   </div>
   <p class="meta">Below is the app itself, running in your browser on the dataset v2.0.0: 139 records and 117 instruments of <code>radiometric-emissometers-db</code> (Gabirondo-López, Arredondo &amp; Igartua). The desktop app is the same code with the dataset bundled.</p>
 </header>
-<section id="live"><h2>The app</h2><iframe class="live" src="app/index.html" title="Emissary 0.7.0 running in the browser"></iframe></section>
-<section id="data"><h2>The data, v2.0.0</h2><table class="counts"><tr><th>Records</th><td>139</td></tr><tr><th>Instruments</th><td>117 (16 described in several papers)</td></tr><tr><th>Papers read and coded</th><td>137</td></tr><tr><th>Repaired instrument fields</th><td>270, each with its page</td></tr><tr><th>Location and record repairs</th><td>4</td></tr><tr><th>Scope</th><td>120 in scope, 14 marginal, 5 out of scope</td></tr><tr><th>Citation links</th><td>605, read from the papers&#x27; reference lists</td></tr><tr><th>Geocoded cities</th><td>66</td></tr></table>
+<section id="live"><h2>The app</h2><iframe class="live" src="app/index.html" title="Emissary 0.7.1 running in the browser"></iframe></section>
+<section id="data"><h2>The data, v2.0.0</h2><table class="counts"><tr><th>Records</th><td>139</td></tr><tr><th>Instruments</th><td>117 (16 described in several papers)</td></tr><tr><th>Papers read and coded</th><td>137</td></tr><tr><th>Repaired instrument fields</th><td>270, each with its page</td></tr><tr><th>Location and record repairs</th><td>10</td></tr><tr><th>Scope</th><td>120 in scope, 14 marginal, 5 out of scope</td></tr><tr><th>Citation links</th><td>605, read from the papers&#x27; reference lists</td></tr><tr><th>Geocoded cities</th><td>67</td></tr></table>
 <p class="meta">The values coded from the papers are a first, assisted reading, checked against the papers' text; a second reader's verification is pending, and the app says so wherever it shows them.</p></section>
-<section id="notes" class="notes"><h2 id="section">0.7.0 — 2026-11-30</h2>
-<p>Emissary becomes the reader of the dataset <strong>v2.0.0</strong>
-and stays a reader of v1.0.0. A v2 folder adds the instrument cards
-(<code>instruments/</code>), the vocabularies and the codebook
-(<code>vocab/</code>), the field repairs (<code>repairs.json</code>),
-the places (<code>places.json</code>), a rebuilt citation graph
-(<code>graph.json</code>, with v1’s kept as <code>graph_v1.json</code>)
-and a <code>datapackage.json</code> that carries the version and the
-counts. The app reads the version from the data and switches its views
-accordingly; nothing in the code knows how many records there are.</p>
-<h3 id="added">Added</h3>
+<section id="notes" class="notes"><h2 id="section">0.7.1 — 2026-12-01</h2>
+<p>A data update, no change to the app’s code.</p>
 <ul>
-<li><strong>Instruments</strong> (first view, ⌘1) — the instrument
-cards: name, institution, city, lab type, years, number of records,
-lineage state (confirmed / probable / single), with search and sorting.
-The card in the right panel shows the instrument’s papers on a year line
-with their roles (first description, upgrade, application), the hardware
-(detectors, reference, signal recovery, materials, domain) and the
-fifteen coded variables V01–V15 with value and page (names and closed
-lists from the codebook; V06 as U, k, relative or absolute, wavelength
-and temperature), the coder and «verified by: not yet». <em>Show
-passages</em> opens the verbatim quotes when the folder carries the
-private <code>evidence-quotes.json</code>; the public dataset never
-does. Clicking a record opens it in the Library.</li>
-<li><strong>Layers</strong> (⌘6) — for thirteen of the variables
-(V01–V05, V07–V10, V12–V15) the share of instruments in each value, as
-stacked bars in the codebook’s order with counts and percentages, over
-the coded instruments whose scope is shown. Filters by era (year of the
-instrument’s first paper: before 1990, the 1990s, 2000s, 2010s, 2020 to
-the last year), country and lab type; clicking a segment lists the
-instruments behind it.</li>
-<li><strong>Repairs</strong> (⌘7) — the v1 → v2 difference: field
-repairs counted by field and verdict (click a count to filter), one row
-per repair with the record, the v1 and v2 values, the verdict, the page
-and, when present, the passage; then the location and record
-repairs.</li>
-<li><strong>Values: v2 repaired | v1 as released</strong> (sidebar) —
-every view switches to the v1 values of the repaired fields. Repaired
-records carry a small ember ring in the Library and the inspector
-(filled while v1 values are shown); the inspector lists each repaired
-field with both values, the verdict (corrected / incomplete), the page
-and the passage when available.</li>
-<li><strong>Scope</strong> chips (sidebar): in scope / marginal / out of
-scope. Out of scope is hidden by default and always counted; the
-inspector shows the scope, its reason and a duplicate’s original.</li>
-<li><strong>Count: records | instruments</strong> in the capability
-plane, the timeline and the atlas (with v2 the instruments are the
-cards; with v1 the 0.6 lineage guess). In the plane an instrument is the
-envelope of its papers’ ranges; in the timeline it sits at the year of
-its first paper.</li>
-<li><strong>Browser mode</strong> — without the Tauri bridge the page
-loads <code>data/bundle.json</code> (written by
-<code>scripts/make_web_bundle.py</code>, the same shape as the Rust
-loader’s dataset). The website demo and the headless tests run this
-code.</li>
-<li><strong>Self-test</strong> — <code>tests/selftest.mjs</code>
-(Playwright): every view at 1280×820 and 980×620 with v2 and with the v1
-fixture, no console errors, nothing scrolling sideways, the Library and
-Instruments counts, the unit and values switches, Repairs and Layers
-totals checked against the data; screenshots of every view.</li>
+<li><strong>Places.</strong> Six papers that carried no address in the
+dataset are placed from their text or instrument card: five at the
+National Bureau of Standards, Washington (among them Maki’s
+spectroradiometer of 1960–1962), one at the Applied Physics Laboratory,
+Laurel. With the three corrections of 0.7.0 (De Vos 1954 in Arnhem,
+Worthing 1917 in Cleveland, Houtz 2018 in Boulder) every record now has
+a country; the atlas shows 67 cities and none unplaced.</li>
+<li><strong>One coded value corrected.</strong> The Open University
+emissometer’s stated uncertainty reads «~±2 % of ε»; it had been coded
+0.02 % and is now 2 %.</li>
+<li><strong>The dataset</strong> is v2.0.0 as proposed to its authors
+(pull request 1 on radiometric-emissometers-db): 10 location and record
+repairs instead of 4; every other value unchanged. The package now has
+14 checks, among them one that every repair and coded value keeps its
+page.</li>
 </ul>
-<h3 id="changed">Changed</h3>
-<ul>
-<li>With v2, the detection families are the review’s six (from
-<code>vocab/families.json</code>, highest precedence wins), the
-instrument of a record is its <code>instrument_key</code> (the lineage
-guess is retired), places come from <code>places.json</code> (records
-without a place are listed in Health), axis limits follow the data with
-margins, the first record by year is selected at launch, and Help draws
-its counts from the loaded dataset.</li>
-<li><strong>Health</strong> with v2: records, instruments, citation
-links (v2 and v1), repaired fields, scope counts, records without a
-place, coding state (coded, verified by a second reader) and loader
-warnings. v1 folders keep the 0.6 tiles.</li>
-<li><strong>Vocabulary</strong> with v2: every raw detection, heating
-and thermometry word mapped to its family, with the number of records
-using it. v1 folders keep the grouping by collapsed key.</li>
-<li>⌘1…⌘9 follow the new sidebar order (Instruments · Library · Plane ·
-Timeline · Atlas · Layers · Repairs · Health · Vocabulary).</li>
-<li>The version shown in the sidebar and Help comes from the app (one
-constant for browser mode); no other version string sits in the
-code.</li>
-</ul>
-<h3 id="fixed">Fixed</h3>
-<ul>
-<li>Record labels for authors written «Surname, Given» (e.g. «Wilthan
-2013», not «Boris 2013»).</li>
-<li>Fingerprint: end labels of a narrow span no longer overprint each
-other; a temperature known only as an upper or lower bound is drawn as a
-point.</li>
-</ul>
-<h3 id="first-pass">First pass</h3>
-<p>The repairs, the instrument cards and the coding come from a first,
-assisted reading of every paper, checked by validators but not yet by a
-second human reader. The app says so wherever it shows them.</p>
 </section>
 <section id="build"><h2>Build from source</h2><pre>git clone https://github.com/jmigartua/emissary &amp;&amp; cd emissary
-npx @tauri-apps/cli build          # → src-tauri/target/release/bundle/…/Emissary_0.7.0_*
+npx @tauri-apps/cli build          # → src-tauri/target/release/bundle/…/Emissary_0.7.1_*
 NODE_PATH=… node tests/selftest.mjs  # the frontend's self-test (Playwright)
 cd src-tauri &amp;&amp; cargo test           # the loader's tests</pre>
 <p class="meta">The 0.6 landing page, with its hand-made demo, is kept at <a href="v0.6.html">v0.6.html</a>.</p></section>
-<footer>Emissary v0.7.0 · built on radiometric-emissometers-db (Gabirondo-López, Arredondo &amp; Igartua · CC-BY-4.0) · app MIT</footer>
+<footer>Emissary v0.7.1 · built on radiometric-emissometers-db (Gabirondo-López, Arredondo &amp; Igartua · CC-BY-4.0) · app MIT</footer>
 </div>
 </body>
 </html>

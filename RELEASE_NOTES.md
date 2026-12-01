@@ -1,5 +1,19 @@
 # Release Notes
 
+## 0.7.1 — 2026-12-01
+
+A data update, no change to the app's code.
+
+- **Places.** Six papers that carried no address in the dataset are placed from their text or instrument card: five
+  at the National Bureau of Standards, Washington (among them Maki's spectroradiometer of 1960–1962), one at the
+  Applied Physics Laboratory, Laurel. With the three corrections of 0.7.0 (De Vos 1954 in Arnhem, Worthing 1917 in
+  Cleveland, Houtz 2018 in Boulder) every record now has a country; the atlas shows 67 cities and none unplaced.
+- **One coded value corrected.** The Open University emissometer's stated uncertainty reads «~±2 % of ε»; it had
+  been coded 0.02 % and is now 2 %.
+- **The dataset** is v2.0.0 as proposed to its authors (pull request 1 on radiometric-emissometers-db): 10 location
+  and record repairs instead of 4; every other value unchanged. The package now has 14 checks, among them one that
+  every repair and coded value keeps its page.
+
 ## 0.7.0 — 2026-11-30
 
 Emissary becomes the reader of the dataset **v2.0.0** and stays a reader of

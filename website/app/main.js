@@ -4,7 +4,7 @@
    (website demo, headless tests); both have the same shape. v1 folders (papers + graph) read as in 0.6;
    v2 folders add instruments, vocabularies, the codebook, repairs and places, and the views use them. */
 
-const APP_VERSION = "0.7.0"; // shown in browser mode only; the desktop app asks Tauri for its version
+const APP_VERSION = "0.7.1"; // shown in browser mode only; the desktop app asks Tauri for its version
 const T = window.__TAURI__ ?? null;
 const invoke = T?.core?.invoke;
 
